@@ -1,0 +1,11 @@
+.godot/
+builds/
+.kiln/
+.kiln_preview/
+addons/
+kiln_samples/
+kiln/builds.json
+kiln/thumbs/
+kiln/web/
+kiln/stage.json
+kiln/played
