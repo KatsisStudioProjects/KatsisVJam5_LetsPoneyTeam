@@ -1,3 +1,0 @@
-# Game
-
-Made with Kiln.
