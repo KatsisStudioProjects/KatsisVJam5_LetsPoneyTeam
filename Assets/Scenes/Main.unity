@@ -1409,6 +1409,7 @@ GameObject:
   - component: {fileID: 1569646072}
   - component: {fileID: 1569646073}
   - component: {fileID: 1569646074}
+  - component: {fileID: 1569646075}
   m_Layer: 0
   m_Name: GameManager
   m_TagString: Untagged
@@ -1457,6 +1458,29 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e5f0c8fe4cf9407438400abd2122ad02, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KatsisVJam.World.ControlManager
+--- !u!114 &1569646075
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1569646071}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbbadfea1aca4c8498346b1bcee15847, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: xwilarg.eu.zirk.sketch.visualnovel::Sketch.VN.VNManager
+  _display: {fileID: 0}
+  _characters: []
+  _characterImage: {fileID: 0}
+  _overlays: []
+  _backgroundImage: {fileID: 0}
+  _backgrounds: []
+  _container: {fileID: 0}
+  _namePanel: {fileID: 0}
+  _nameText: {fileID: 0}
+  _choiceContainer: {fileID: 0}
+  _choicePrefab: {fileID: 0}
 --- !u!1 &2005388824
 GameObject:
   m_ObjectHideFlags: 0

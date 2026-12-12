@@ -326,6 +326,13 @@
       "dependencies": {},
       "hash": "8111dbf70efeca848957c8ea549e67ae04f27946"
     },
+    "eu.zirk.sketch.visualnovel": {
+      "version": "https://github.com/Xwilarg/Sketch.git?path=/eu.zirk.sketch.visualnovel",
+      "depth": 0,
+      "source": "git",
+      "dependencies": {},
+      "hash": "8111dbf70efeca848957c8ea549e67ae04f27946"
+    },
     "com.unity.modules.accessibility": {
       "version": "1.0.0",
       "depth": 0,
