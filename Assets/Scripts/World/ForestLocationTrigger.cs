@@ -2,11 +2,10 @@
 
 namespace KatsisVJam.World
 {
-    public class ForestLocationTrigger : MonoBehaviour
+    public class ForestLocationTrigger : ALocationTrigger
     {
-        private void OnTriggerEnter2D(Collider2D collision)
+        public override void EnterLocation()
         {
-            Debug.Log("trigger");
             LocationManager.Instance.GoInForest();
         }
     }

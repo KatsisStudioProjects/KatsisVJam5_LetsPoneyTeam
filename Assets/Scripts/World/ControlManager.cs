@@ -15,15 +15,26 @@ namespace KatsisVJam.World
         {
             _pInput = GetComponentInChildren<PlayerInput>();
             _cam = Camera.main;
-            _clickTarget = LayerMask.GetMask("ClickTarget");
+            _clickTarget = LayerMask.GetMask("ClickTarget", "WorldTrigger");
         }
 
         public void OnWorldClick(InputAction.CallbackContext value)
         {
             var pos = CursorUtils.GetPosition(_pInput);
-            if (pos is { } p && Physics2D.Raycast(_cam.ScreenToWorldPoint(p), Vector2.zero, 100f, _clickTarget))
+            if (pos is { } p)
             {
-                PlayerController.Instance.GoTo(_cam.ScreenToWorldPoint(p));
+                var hit = Physics2D.Raycast(_cam.ScreenToWorldPoint(p), Vector2.zero, 100f, _clickTarget);
+                if (hit.collider != null)
+                {
+                    if (hit.collider.TryGetComponent<ALocationTrigger>(out var loc))
+                    {
+                        PlayerController.Instance.GoTo(loc.RelatedPosition.position, loc);
+                    }
+                    else
+                    {
+                        PlayerController.Instance.GoTo(_cam.ScreenToWorldPoint(p), null);
+                    }
+                }
             }
         }
     }
