@@ -5,6 +5,8 @@ namespace KatsisVJam.Player
 {
     public class PlayerController : MonoBehaviour
     {
+        private static readonly int IsWalkingHash = Animator.StringToHash("IsWalking");
+
         public static PlayerController Instance { private set; get; }
 
         [SerializeField]
@@ -37,7 +39,7 @@ namespace KatsisVJam.Player
                 _movTarget = null;
                 _location = null;
             }
-            _anim.SetBool("IsWalking", _movTarget.HasValue);
+            _anim.SetBool(IsWalkingHash, _movTarget.HasValue);
         }
 
         public void GoTo(Vector2 pos, ALocationTrigger location)
