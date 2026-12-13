@@ -22,6 +22,7 @@
     "com.unity.visualscripting": "1.9.12",
     "eu.zirk.sketch.common": "https://github.com/Xwilarg/Sketch.git?path=/eu.zirk.sketch.common",
     "eu.zirk.sketch.visualnovel": "https://github.com/Xwilarg/Sketch.git?path=/eu.zirk.sketch.visualnovel",
+    "eu.zirk.sketch.visualnovel.inkleink": "https://github.com/Xwilarg/Sketch.git?path=/eu.zirk.sketch.visualnovel.inkleink",
     "com.unity.modules.accessibility": "1.0.0",
     "com.unity.modules.adaptiveperformance": "1.0.0",
     "com.unity.modules.ai": "1.0.0",

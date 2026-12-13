@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0c35f91dafbbc48498fcab9bb3c88f95, type: 3}
+  m_Name: FishPoney
+  m_EditorClassIdentifier: Assembly-CSharp::KatsisVJam.Poney.PoneyInfo
+  Name: FishPoney
+  DisplayName: Swift Shot
+  Image: {fileID: 0}
+  Overlays: []
+  Story: {fileID: 6231892579173505729, guid: 66eebc15195eba2458c1be9071c9b5ad, type: 3}
