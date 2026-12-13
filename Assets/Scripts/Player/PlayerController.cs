@@ -10,6 +10,7 @@ namespace KatsisVJam.Player
         private float _speed;
 
         private Rigidbody2D _rb;
+        private Animator _anim;
         private Vector2? _movTarget;
 
         private void Awake()
@@ -17,6 +18,7 @@ namespace KatsisVJam.Player
             Instance = this;
 
             _rb = GetComponent<Rigidbody2D>();
+            _anim = GetComponent<Animator>();
         }
 
         private void FixedUpdate()
@@ -26,11 +28,14 @@ namespace KatsisVJam.Player
                 _rb.linearVelocity = Vector2.zero;
                 _movTarget = null;
             }
+            _anim.SetBool("IsWalking", _movTarget.HasValue);
         }
 
         public void GoTo(Vector2 pos)
         {
-            _rb.linearVelocity = (pos - (Vector2)transform.position).normalized * _speed;
+            var dir = (pos - (Vector2)transform.position).normalized;
+            _rb.linearVelocity = dir * _speed;
+            transform.localScale = new Vector3(dir.x > 0f ? -1f : 1f, 1f, 1f);
             _movTarget = pos;
         }
     }
