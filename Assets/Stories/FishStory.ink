@@ -8,11 +8,24 @@ VAR firstMeet = true
 
 === Meet ===
 Heya! You're new around here aren't you? #event meet
-My name is Swift Shot, if you're looking for someone that know about fish, I'm your poney!
-Just bring me a bait and I'll show you the ropes, okay?
+
+* [I'm from the east, my name is Enchanting Charm, nice to meet you!]
+Nice to meet you too, my name is Swift Shot, if you're looking for someone that know about fishes, I'm your poney!
+Oh I know, would you like to come fish with me?
+* [Sure why n-]
+    -> Meet2
+* [I don't real-]
+    -> Meet2
+
+=== Meet2  ===
+Yesyesyes that's a great idea! Okay so we need spears and-
+Oh, but I'm out of those, do you think you could get me some sticks?
+* [Spears?]
+To catch fishes you silly! It would be too sleepery with our hooves
+I will start working on the rest, come back here when you have some!
 -> END
 
 === NothingNew ===
-Found any bait yet?
-I have your fishing cane ready here so just need to get one!
+Found any stick yet?
+Don't worry, take your time, I'll be here all day!
 -> END
