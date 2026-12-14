@@ -8,16 +8,15 @@ VAR firstMeet = true
 
 === Meet ===
 Heya! You're new around here aren't you? #event meet
+* [I'm from the east, my name is Enchanting Charm, nice to meet you!] -> Meet2
 
-* [I'm from the east, my name is Enchanting Charm, nice to meet you!]
+=== Meet2 ===
 Nice to meet you too, my name is Swift Shot, if you're looking for someone that know about fishes, I'm your poney!
 Oh I know, would you like to come fish with me?
-* [Sure why n-]
-    -> Meet2
-* [I don't real-]
-    -> Meet2
+* [Sure why n-] -> Meet3
+* [I don't real-] -> Meet3
 
-=== Meet2  ===
+=== Meet3  ===
 Yesyesyes that's a great idea! Okay so we need spears and-
 Oh, but I'm out of those, do you think you could get me some sticks?
 * [Spears?]
