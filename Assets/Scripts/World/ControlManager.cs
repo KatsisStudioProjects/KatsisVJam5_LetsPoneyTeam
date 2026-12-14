@@ -1,5 +1,6 @@
 ﻿using KatsisVJam.Player;
 using Sketch.Common;
+using Sketch.VN;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -20,6 +21,8 @@ namespace KatsisVJam.World
 
         public void OnWorldClick(InputAction.CallbackContext value)
         {
+            if (VNManager.Instance.IsStoryOngoing) return;
+
             var pos = CursorUtils.GetPosition(_pInput);
             if (pos is { } p)
             {

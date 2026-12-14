@@ -48,5 +48,10 @@ namespace KatsisVJam.Player
             _bodySprite.sprite = _info.Bodies[_filledIndex];
             _eyesSprite.sprite = _info.Eyes[_filledIndex];
         }
+
+        public void Speak()
+        {
+
+        }
     }
 }

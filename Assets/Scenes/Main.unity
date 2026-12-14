@@ -2007,10 +2007,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: NPC
       objectReference: {fileID: 0}
-    - target: {fileID: 6860761704252055428, guid: 8000d895413fc424d8213008a7670f7d, type: 3}
-      propertyPath: _info
-      value: 
-      objectReference: {fileID: 11400000, guid: 6a0d4e3fda38efc46a5e1d352ad6af23, type: 2}
+    - target: {fileID: 8667465710883818894, guid: 8000d895413fc424d8213008a7670f7d, type: 3}
+      propertyPath: m_IsTrigger
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
