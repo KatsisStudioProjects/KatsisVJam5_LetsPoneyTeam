@@ -9,7 +9,7 @@ AnimatorOverrideController:
   m_Name: Player
   m_Controller: {fileID: 9100000, guid: 15afd8ce7ca528e4a918e72cd517f558, type: 2}
   m_Clips:
-  - m_OriginalClip: {fileID: 7400000, guid: c93bd98b516c56440956fa29db0cae73, type: 2}
-    m_OverrideClip: {fileID: 7400000, guid: 39b231f5a2836294c9bd245101995386, type: 2}
-  - m_OriginalClip: {fileID: 7400000, guid: 9b093a2cd70614946b50a4b0b7d398fb, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 5c6fc04ebc5f9db4bbb731f10500f161, type: 2}
     m_OverrideClip: {fileID: 7400000, guid: 5c39275137e10914da4ea851e5f7ca97, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: bc1576d4f87aa994cbf90371132aee1b, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 39b231f5a2836294c9bd245101995386, type: 2}
