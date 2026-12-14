@@ -43,5 +43,12 @@ namespace KatsisVJam.Player
             _legsBWalk1.sprite = _info.BWalk1;
             _legsBWalk2.sprite = _info.BWalk2;
         }
+
+        public void CumInside()
+        {
+            _filledIndex = Mathf.Clamp(_filledIndex + 1, 0, _info.Bodies.Length - 1);
+            _bodySprite.sprite = _info.Bodies[_filledIndex];
+            _eyesSprite.sprite = _info.Eyes[_filledIndex];
+        }
     }
 }
