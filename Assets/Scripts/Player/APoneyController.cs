@@ -6,9 +6,9 @@ namespace KatsisVJam.Player
     {
         protected abstract SpriteRenderer[] Renderers { get; }
 
-        protected virtual void Awake()
+        protected virtual void Start()
         {
-
+            PoneyLayerManager.Instance.Register(this);
         }
 
         public void ApplyLayer(int value)

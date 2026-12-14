@@ -22,9 +22,8 @@ namespace KatsisVJam.Player
 
         private ALocationTrigger _location;
 
-        protected override void Awake()
+        private void Awake()
         {
-            base.Awake();
             Instance = this;
 
             _rb = GetComponent<Rigidbody2D>();

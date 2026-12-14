@@ -18,10 +18,8 @@ namespace KatsisVJam.Player
 
         public bool IsHypnotised => _filledIndex >= 4;
 
-        protected override void Awake()
+        private void Awake()
         {
-            base.Awake();
-
             _renderers = new SpriteRenderer[]
             {
                 _bodySprite,

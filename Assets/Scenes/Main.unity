@@ -1677,6 +1677,7 @@ GameObject:
   - component: {fileID: 1569646074}
   - component: {fileID: 1569646075}
   - component: {fileID: 1569646076}
+  - component: {fileID: 1569646077}
   m_Layer: 0
   m_Name: GameManager
   m_TagString: Untagged
@@ -1760,6 +1761,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4923163ade6a26f49ad215771178862b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KatsisVJam.Story.StoryManager
+--- !u!114 &1569646077
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1569646071}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3c09a27f3321b584fb9ccf0b1d917390, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::KatsisVJam.Player.PoneyLayerManager
 --- !u!1 &1715362417
 GameObject:
   m_ObjectHideFlags: 0
