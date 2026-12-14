@@ -17,3 +17,19 @@ MonoBehaviour:
   Image: {fileID: 0}
   Overlays: []
   Story: {fileID: 6231892579173505729, guid: 66eebc15195eba2458c1be9071c9b5ad, type: 3}
+  FIdle: {fileID: 21300000, guid: 7f705d343a69327478117b3afc2f3fb3, type: 3}
+  FWalk1: {fileID: 21300000, guid: 07732a2f851176c40a3e51c4a11a3be2, type: 3}
+  FWalk2: {fileID: 21300000, guid: c489e3cd1a3ca924e8d2497e7c709576, type: 3}
+  BIdle: {fileID: 21300000, guid: 17a4b3e4cd707b34996a6e99c6db48ff, type: 3}
+  BWalk1: {fileID: 21300000, guid: cf05afda11a497545b6ca10b4419d696, type: 3}
+  BWalk2: {fileID: 21300000, guid: 797d02e8410ecc04394d929bd9367d89, type: 3}
+  Bodies:
+  - {fileID: 21300000, guid: 28e26b9614c7bc54cb69dbb7bec66322, type: 3}
+  - {fileID: 21300000, guid: 713cae86b3d5aa046a0a62f33365115e, type: 3}
+  - {fileID: 21300000, guid: 408a8fe55bc9dd543945a61f7daa9a98, type: 3}
+  - {fileID: 21300000, guid: 555ea7bb15d8c1a42ae1c5a80d1c6277, type: 3}
+  Eyes:
+  - {fileID: 21300000, guid: 8e70721623707514099430fc2ab3d3a9, type: 3}
+  - {fileID: 21300000, guid: 2e71bec9df9c651438b360ee11942cd7, type: 3}
+  - {fileID: 21300000, guid: 30603dd7871571340a51485d97373ed4, type: 3}
+  - {fileID: 21300000, guid: 53a14cc313af38146b26225007bda2e0, type: 3}

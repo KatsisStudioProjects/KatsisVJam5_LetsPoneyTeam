@@ -3,8 +3,12 @@ using UnityEngine;
 
 namespace KatsisVJam.Player
 {
-    public class PlayerController : MonoBehaviour
+    public class PlayerController : APoneyController
     {
+        [SerializeField]
+        private SpriteRenderer[] _bodySprite;
+        protected override SpriteRenderer[] Renderers => _bodySprite;
+
         private static readonly int IsWalkingHash = Animator.StringToHash("IsWalking");
 
         public static PlayerController Instance { private set; get; }
@@ -18,8 +22,9 @@ namespace KatsisVJam.Player
 
         private ALocationTrigger _location;
 
-        private void Awake()
+        protected override void Awake()
         {
+            base.Awake();
             Instance = this;
 
             _rb = GetComponent<Rigidbody2D>();

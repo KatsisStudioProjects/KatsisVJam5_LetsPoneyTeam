@@ -321,6 +321,7 @@ GameObject:
   - component: {fileID: 1084380704922764547}
   - component: {fileID: 5050770725640883106}
   - component: {fileID: 1391852722522638425}
+  - component: {fileID: 6860761704252055428}
   m_Layer: 6
   m_Name: NPC
   m_TagString: Untagged
@@ -396,6 +397,26 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &6860761704252055428
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3103667417149782046}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3458a2636c8d56a48a696709b5db6cd1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::KatsisVJam.Player.NpcController
+  _bodySprite: {fileID: 4014621022473565075}
+  _eyesSprite: {fileID: 5262107777494678463}
+  _legsFIdle: {fileID: 377500598819649356}
+  _legsFWalk1: {fileID: 1346777542511820828}
+  _legsFWalk2: {fileID: 1843889608799179688}
+  _legsBIdle: {fileID: 7886789976424312122}
+  _legsBWalk1: {fileID: 4579545946307134493}
+  _legsBWalk2: {fileID: 5919787859779543511}
 --- !u!1 &4069177214078049003
 GameObject:
   m_ObjectHideFlags: 0

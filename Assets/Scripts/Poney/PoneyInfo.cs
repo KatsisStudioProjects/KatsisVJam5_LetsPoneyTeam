@@ -8,5 +8,10 @@ namespace KatsisVJam.Poney
     public class PoneyInfo : VNCharacterInfo
     {
         public InkFile Story;
+
+        [Header("Sprites")]
+        public Sprite FIdle;
+        public Sprite FWalk1, FWalk2, BIdle, BWalk1, BWalk2;
+        public Sprite[] Bodies, Eyes;
     }
 }

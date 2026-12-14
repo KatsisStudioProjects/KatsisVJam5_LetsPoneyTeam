@@ -1,0 +1,47 @@
+﻿using KatsisVJam.Poney;
+using UnityEngine;
+
+namespace KatsisVJam.Player
+{
+    public class NpcController : APoneyController
+    {
+        [SerializeField]
+        private PoneyInfo _info;
+
+        [SerializeField]
+        private SpriteRenderer _bodySprite, _eyesSprite, _legsFIdle, _legsFWalk1, _legsFWalk2, _legsBIdle, _legsBWalk1, _legsBWalk2;
+
+        private SpriteRenderer[] _renderers;
+        protected override SpriteRenderer[] Renderers => _renderers;
+
+        private int _filledIndex;
+
+        public bool IsHypnotised => _filledIndex >= 4;
+
+        protected override void Awake()
+        {
+            base.Awake();
+
+            _renderers = new SpriteRenderer[]
+            {
+                _bodySprite,
+                _eyesSprite,
+                _legsFIdle,
+                _legsFWalk1,
+                _legsFWalk2,
+                _legsBIdle,
+                _legsBWalk1,
+                _legsBWalk2
+            };
+
+            _bodySprite.sprite = _info.Bodies[0];
+            _eyesSprite.sprite = _info.Eyes[0];
+            _legsFIdle.sprite = _info.FIdle;
+            _legsFWalk1.sprite = _info.FWalk1;
+            _legsFWalk2.sprite = _info.FWalk2;
+            _legsBIdle.sprite = _info.BIdle;
+            _legsBWalk1.sprite = _info.BWalk1;
+            _legsBWalk2.sprite = _info.BWalk2;
+        }
+    }
+}

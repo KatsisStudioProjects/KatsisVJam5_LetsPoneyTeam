@@ -44,8 +44,17 @@ TagManager:
   - name: Default
     uniqueID: 0
     locked: 0
-  - name: Player
+  - name: PoneyLayer1
     uniqueID: 959679935
+    locked: 0
+  - name: PoneyLayer2
+    uniqueID: 2909492845
+    locked: 0
+  - name: PoneyLayer3
+    uniqueID: 1454106937
+    locked: 0
+  - name: PoneyLayer4
+    uniqueID: 3088414799
     locked: 0
   m_RenderingLayers:
   - Default
