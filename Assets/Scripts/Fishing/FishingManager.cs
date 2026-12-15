@@ -82,7 +82,7 @@ namespace KatsisVJam.Fishing
                             if (_fishLeft <= 0)
                             {
                                 StaticGameState.State = GameState.FromMinigame;
-                                SceneManager.LoadScene("Main");
+                                StartCoroutine(UnloadSceneCoroutine());
                             }
                         }
                         _canThrow = true;
@@ -92,6 +92,11 @@ namespace KatsisVJam.Fishing
                 if (_isThrowing) _spear.position = Vector2.Lerp(_throwPos, _spearBasePos, _throwTimer);
                 else _spear.position = Vector2.Lerp(_spearBasePos, _throwPos, _throwTimer);
             }
+        }
+
+        private IEnumerator UnloadSceneCoroutine()
+        {
+            yield return SceneManager.UnloadSceneAsync("FishingMinigame");
         }
 
         public IEnumerator ThrowFishesCoroutine()

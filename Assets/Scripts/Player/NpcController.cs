@@ -77,7 +77,7 @@ namespace KatsisVJam.Player
             {
                 if (name == "minigame" && content == "start")
                 {
-                    SceneManager.LoadScene(_info.MinigameScene);
+                    SceneManager.LoadScene(_info.MinigameScene, LoadSceneMode.Additive);
                     return true;
                 }
                 return false;
