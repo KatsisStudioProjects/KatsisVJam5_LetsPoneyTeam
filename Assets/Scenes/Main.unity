@@ -1308,6 +1308,71 @@ MonoBehaviour:
     MaxWindowSize: 0
     Padding: 0
   m_LegacyMaxWindowSize: -2
+--- !u!1001 &1133067252
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1084380704922764547, guid: 8000d895413fc424d8213008a7670f7d, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 10.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1084380704922764547, guid: 8000d895413fc424d8213008a7670f7d, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -3.85
+      objectReference: {fileID: 0}
+    - target: {fileID: 1084380704922764547, guid: 8000d895413fc424d8213008a7670f7d, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1084380704922764547, guid: 8000d895413fc424d8213008a7670f7d, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1084380704922764547, guid: 8000d895413fc424d8213008a7670f7d, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1084380704922764547, guid: 8000d895413fc424d8213008a7670f7d, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1084380704922764547, guid: 8000d895413fc424d8213008a7670f7d, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1084380704922764547, guid: 8000d895413fc424d8213008a7670f7d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1084380704922764547, guid: 8000d895413fc424d8213008a7670f7d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1084380704922764547, guid: 8000d895413fc424d8213008a7670f7d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3103667417149782046, guid: 8000d895413fc424d8213008a7670f7d, type: 3}
+      propertyPath: m_Name
+      value: PotionNPC
+      objectReference: {fileID: 0}
+    - target: {fileID: 6860761704252055428, guid: 8000d895413fc424d8213008a7670f7d, type: 3}
+      propertyPath: _info
+      value: 
+      objectReference: {fileID: 11400000, guid: 4e2ae6b296ed7eb4999e3798c19b7174, type: 2}
+    - target: {fileID: 8667465710883818894, guid: 8000d895413fc424d8213008a7670f7d, type: 3}
+      propertyPath: m_IsTrigger
+      value: 1
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 8000d895413fc424d8213008a7670f7d, type: 3}
 --- !u!1 &1164742469
 GameObject:
   m_ObjectHideFlags: 0
@@ -1553,6 +1618,71 @@ MonoBehaviour:
   m_DefaultActionMap: 
   m_SplitScreenIndex: -1
   m_Camera: {fileID: 0}
+--- !u!1001 &1211228211
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1084380704922764547, guid: 8000d895413fc424d8213008a7670f7d, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 4.25
+      objectReference: {fileID: 0}
+    - target: {fileID: 1084380704922764547, guid: 8000d895413fc424d8213008a7670f7d, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -3.85
+      objectReference: {fileID: 0}
+    - target: {fileID: 1084380704922764547, guid: 8000d895413fc424d8213008a7670f7d, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1084380704922764547, guid: 8000d895413fc424d8213008a7670f7d, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1084380704922764547, guid: 8000d895413fc424d8213008a7670f7d, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1084380704922764547, guid: 8000d895413fc424d8213008a7670f7d, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1084380704922764547, guid: 8000d895413fc424d8213008a7670f7d, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1084380704922764547, guid: 8000d895413fc424d8213008a7670f7d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1084380704922764547, guid: 8000d895413fc424d8213008a7670f7d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1084380704922764547, guid: 8000d895413fc424d8213008a7670f7d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3103667417149782046, guid: 8000d895413fc424d8213008a7670f7d, type: 3}
+      propertyPath: m_Name
+      value: SmokingNPC
+      objectReference: {fileID: 0}
+    - target: {fileID: 6860761704252055428, guid: 8000d895413fc424d8213008a7670f7d, type: 3}
+      propertyPath: _info
+      value: 
+      objectReference: {fileID: 11400000, guid: f65d775bfe6fccb4f8a2e8152f18245d, type: 2}
+    - target: {fileID: 8667465710883818894, guid: 8000d895413fc424d8213008a7670f7d, type: 3}
+      propertyPath: m_IsTrigger
+      value: 1
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 8000d895413fc424d8213008a7670f7d, type: 3}
 --- !u!1 &1402770143
 GameObject:
   m_ObjectHideFlags: 0
@@ -2025,6 +2155,8 @@ SceneRoots:
   - {fileID: 619394802}
   - {fileID: 2005388825}
   - {fileID: 7651948457227074257}
+  - {fileID: 1211228211}
+  - {fileID: 1133067252}
   - {fileID: 1569646072}
   - {fileID: 1164742471}
   - {fileID: 825742143}

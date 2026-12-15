@@ -1,6 +1,7 @@
 VAR firstMeet = true
 VAR beforeMinigame = true
 VAR haveMinigameReq = false
+VAR sexCount = 0
 
 {
     - firstMeet:
@@ -10,10 +11,6 @@ VAR haveMinigameReq = false
     - else:
         -> NothingNew
 }
-
-=== Meet ===
-Heya! You're new around here aren't you? #event meet
-* [I'm from the east, my name is Enchanting Charm, nice to meet you!] -> Meet2
 
 === BeforeMinigame ===
 { haveMinigameReq:
@@ -28,6 +25,11 @@ You found one? Great, follow me! #minigame
 
 === AfterMinigame ===
 -> END
+
+
+=== Meet ===
+Heya! You're new around here aren't you?
+* [I'm from the east, my name is Enchanting Charm, nice to meet you!] -> Meet2
 
 === Meet2 ===
 Nice to meet you too, my name is Swift Shot, if you're looking for someone that know about fishes, I'm your poney!

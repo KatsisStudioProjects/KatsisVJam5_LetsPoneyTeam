@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0c35f91dafbbc48498fcab9bb3c88f95, type: 3}
+  m_Name: PotionPoney
+  m_EditorClassIdentifier: Assembly-CSharp::KatsisVJam.Poney.PoneyInfo
+  Name: PotionPoney
+  DisplayName: Remedy
+  Image: {fileID: 0}
+  Overlays: []
+  Story: {fileID: 6231892579173505729, guid: 8f87792f41ed4504e950558f33037420, type: 3}
+  MinigameScene: 
+  FIdle: {fileID: 21300000, guid: f10219dce43c2134ba6f9c9231f902e1, type: 3}
+  FWalk1: {fileID: 21300000, guid: 8fc2d45456e7cfb4d8397df0a3d457f5, type: 3}
+  FWalk2: {fileID: 21300000, guid: 2a5c17610c3f5d141bb892bd4b00265c, type: 3}
+  BIdle: {fileID: 21300000, guid: 4c88ab70ed64dc94b9e912b85cde4283, type: 3}
+  BWalk1: {fileID: 21300000, guid: 54b9b8bc95fca204787e8bb1d2458ebf, type: 3}
+  BWalk2: {fileID: 21300000, guid: 118711715bd8e25499b1a2928a3f60d8, type: 3}
+  Bodies:
+  - {fileID: 21300000, guid: 0ec87bc1008ed6e479967ceb24aac85c, type: 3}
+  - {fileID: 21300000, guid: 3a008d816c2a926418d4af3ce424a655, type: 3}
+  - {fileID: 21300000, guid: 54f3ce0ebaf0820489b1f989a3d2f695, type: 3}
+  - {fileID: 21300000, guid: e7958d9fd7f0b5643b6f48ebf087b73a, type: 3}
+  Eyes:
+  - {fileID: 21300000, guid: 68c9adc35496e4f43a0f918982538970, type: 3}
+  BodyTop: {fileID: 21300000, guid: 6b5588f1a765c3b41b4c11da23e76d32, type: 3}

@@ -14,5 +14,6 @@ namespace KatsisVJam.Poney
         public Sprite FIdle;
         public Sprite FWalk1, FWalk2, BIdle, BWalk1, BWalk2;
         public Sprite[] Bodies, Eyes;
+        public Sprite BodyTop;
     }
 }

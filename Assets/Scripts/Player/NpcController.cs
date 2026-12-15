@@ -12,7 +12,7 @@ namespace KatsisVJam.Player
         private PoneyInfo _info;
 
         [SerializeField]
-        private SpriteRenderer _bodySprite, _eyesSprite, _legsFIdle, _legsFWalk1, _legsFWalk2, _legsBIdle, _legsBWalk1, _legsBWalk2;
+        private SpriteRenderer _bodySprite, _eyesSprite, _legsFIdle, _legsFWalk1, _legsFWalk2, _legsBIdle, _legsBWalk1, _legsBWalk2, _front;
 
         private SpriteRenderer[] _renderers;
         protected override SpriteRenderer[] Renderers => _renderers;
@@ -45,6 +45,8 @@ namespace KatsisVJam.Player
             _legsBIdle.sprite = _info.BIdle;
             _legsBWalk1.sprite = _info.BWalk1;
             _legsBWalk2.sprite = _info.BWalk2;
+            if (_info.BodyTop == null) _front.gameObject.SetActive(false);
+            else _front.sprite = _info.BodyTop;
         }
 
         public void CumInside()
