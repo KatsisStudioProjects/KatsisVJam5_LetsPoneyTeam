@@ -1,4 +1,5 @@
-﻿using System.Collections;
+﻿using Sketch.Common;
+using System.Collections;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -16,12 +17,56 @@ namespace KatsisVJam.Fishing
 
         [SerializeField]
         private Transform _spear;
+        private CircleCollider2D _spearColl;
 
+        private PlayerInput _pInput;
+
+        private Camera _cam;
+        private Vector2 _spearBasePos;
+
+        #region SpearThrow
         private bool _canThrow = true;
+        private float _throwTimer;
+        private bool _isThrowing;
+        private Vector2 _throwPos;
+        #endregion SpearThrow
 
         private void Awake()
         {
+            _pInput = GetComponentInChildren<PlayerInput>();
+            _cam = Camera.main;
+            _spearBasePos = _spear.position;
+            _spearColl = _spear.GetComponent<CircleCollider2D>();
             StartCoroutine(ThrowFishesCoroutine());
+        }
+
+        private void Update()
+        {
+            if (!_canThrow)
+            {
+                _throwTimer -= Time.deltaTime * 3f;
+                if (_throwTimer <= 0f)
+                {
+                    if (_isThrowing)
+                    {
+                        _isThrowing = false;
+                        _throwTimer = 1f;
+
+                        var fish = Physics2D.OverlapCircle((Vector2)_spear.position + _spearColl.offset, _spearColl.radius, LayerMask.GetMask("Fish"));
+                        if (fish != null)
+                        {
+                            fish.GetComponent<Fish>().Catch(_spear);
+                        }
+                    }
+                    else
+                    {
+                        _canThrow = true;
+                    }
+                }
+
+                if (_isThrowing) _spear.position = Vector2.Lerp(_throwPos, _spearBasePos, _throwTimer);
+                else _spear.position = Vector2.Lerp(_spearBasePos, _throwPos, _throwTimer);
+            }
         }
 
         public IEnumerator ThrowFishesCoroutine()
@@ -38,19 +83,26 @@ namespace KatsisVJam.Fishing
             var isLeft = Random.Range(0, 2) == 0;
 
             var go = Instantiate(_fishPrefab, (isLeft ? _fishSpawnerLeft : _fishSpawnerRight).position, Quaternion.identity);
-            go.transform.localScale = new Vector3(go.transform.localScale.x * (isLeft ? 1f : -1f), go.transform.localScale.y, go.transform.localScale.z);
+            go.transform.localScale = new Vector3(go.transform.localScale.x * (isLeft ? -1f : 1f), go.transform.localScale.y, go.transform.localScale.z);
 
             var fish = go.GetComponent<Fish>();
             var angle = Random.Range(Mathf.PI / 4f, (Mathf.PI / 4f) + (Mathf.PI / 8f));
             fish.FallSpeed = Random.Range(3f, 8f);
-            fish.Dir = new Vector2(Mathf.Cos(angle) * (isLeft ? -1f : 1f), Mathf.Sin(angle)) * Random.Range(10f, 20f);
+            fish.Dir = new Vector2(Mathf.Cos(angle) * (isLeft ? 1f : -1f), Mathf.Sin(angle)) * Random.Range(10f, 20f);
         }
 
         public void ThrowSpear(InputAction.CallbackContext value)
         {
             if (value.phase == InputActionPhase.Started && _canThrow)
             {
-                _canThrow = false;
+                var pos = CursorUtils.GetPosition(_pInput);
+                if (pos is { } p)
+                {
+                    _canThrow = false;
+                    _throwPos = _cam.ScreenToWorldPoint(p);
+                    _isThrowing = true;
+                    _throwTimer = 1f;
+                }
             }
         }
     }

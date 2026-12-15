@@ -1,7 +1,11 @@
 VAR firstMeet = true
+VAR beforeMinigame = true
+VAR haveMinigameReq = false
 
 { firstMeet:
         -> Meet
+    - beforeMinigame:
+        -> BeforeMinigame
     - else:
         -> NothingNew
 }
@@ -9,6 +13,19 @@ VAR firstMeet = true
 === Meet ===
 Heya! You're new around here aren't you? #event meet
 * [I'm from the east, my name is Enchanting Charm, nice to meet you!] -> Meet2
+
+=== BeforeMinigame ===
+{ haveMinigameReq:
+        -> MinigameIntro
+    - else:
+        -> NothingNew
+}
+
+=== MinigameIntro ===
+You found one? Great, follow me! #start minigame
+
+=== AfterMinigame ===
+
 
 === Meet2 ===
 Nice to meet you too, my name is Swift Shot, if you're looking for someone that know about fishes, I'm your poney!
@@ -26,5 +43,5 @@ I will start working on the rest, come back here when you have some!
 
 === NothingNew ===
 Found any stick yet?
-Don't worry, take your time, I'll be here all day!
+Take your time, I'll be here all day!
 -> END
