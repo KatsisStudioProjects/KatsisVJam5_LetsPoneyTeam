@@ -1,4 +1,5 @@
 ﻿using Ink.UnityIntegration;
+using KatsisVJam.Quest;
 using Sketch.VN;
 using UnityEngine;
 
@@ -7,6 +8,7 @@ namespace KatsisVJam.Poney
     [CreateAssetMenu(menuName = "ScriptableObject/PoneyInfo", fileName = "PoneyInfo")]
     public class PoneyInfo : VNCharacterInfo
     {
+        [Header("Story")]
         public InkFile Story;
         public string MinigameScene;
 
@@ -15,5 +17,8 @@ namespace KatsisVJam.Poney
         public Sprite FWalk1, FWalk2, BIdle, BWalk1, BWalk2;
         public Sprite[] Bodies, Eyes;
         public Sprite BodyTop;
+
+        [Header("Quest")]
+        public QuestType Quest;
     }
 }

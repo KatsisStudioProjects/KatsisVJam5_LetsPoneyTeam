@@ -1,4 +1,5 @@
 ﻿using KatsisVJam.Poney;
+using KatsisVJam.Quest;
 using Sketch.VN;
 using Sketch.VN.InkleInk;
 using UnityEngine;
@@ -58,15 +59,16 @@ namespace KatsisVJam.Player
 
         public void Speak()
         {
-            var isMinigame = true;
+            var hasMinigameReq = QuestManager.Instance.GetQuestProgress(_info.Quest) > 0;
             VNManager.Instance.ShowStory(new InkStory(_info.Story, (state) =>
             {
                 state["firstMeet"] = firstMeet;
                 state["beforeMinigame"] = true;
-                state["haveMinigameReq"] = isMinigame;
+                state["haveMinigameReq"] = hasMinigameReq;
+                state["sexCount"] = _filledIndex;
             }), onDone: () =>
             {
-                if (isMinigame)
+                if (hasMinigameReq)
                 {
                     VNManager.Instance.ShowStory(new InkStory(_info.Story, (state) => { state["firstMeet"] = false; state["beforeMinigame"] = false; }));
                 }

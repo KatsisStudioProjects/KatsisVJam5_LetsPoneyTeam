@@ -35,6 +35,9 @@ namespace KatsisVJam.World
                 var hit = Physics2D.Raycast(_cam.ScreenToWorldPoint(p), Vector2.zero, 100f, _clickTarget);
                 if (hit.collider != null)
                 {
+#if UNITY_EDITOR
+                    Debug.Log($"[MOV] Clicked on {hit.collider.name}");
+#endif
                     if (hit.collider.TryGetComponent<ALocationTrigger>(out var loc))
                     {
                         PlayerController.Instance.GoTo(loc.RelatedPosition.position, loc);

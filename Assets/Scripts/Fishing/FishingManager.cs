@@ -1,7 +1,10 @@
-﻿using Sketch.Common;
+﻿using KatsisVJam.Game;
+using Sketch.Common;
 using System.Collections;
+using TMPro;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.SceneManagement;
 
 namespace KatsisVJam.Fishing
 {
@@ -19,6 +22,9 @@ namespace KatsisVJam.Fishing
         private Transform _spear;
         private CircleCollider2D _spearColl;
 
+        [SerializeField]
+        private TMP_Text _fishLeftText;
+
         private PlayerInput _pInput;
 
         private Camera _cam;
@@ -29,7 +35,10 @@ namespace KatsisVJam.Fishing
         private float _throwTimer;
         private bool _isThrowing;
         private Vector2 _throwPos;
+        private GameObject _fishCaught;
         #endregion SpearThrow
+
+        private int _fishLeft = 5;
 
         private void Awake()
         {
@@ -37,6 +46,7 @@ namespace KatsisVJam.Fishing
             _cam = Camera.main;
             _spearBasePos = _spear.position;
             _spearColl = _spear.GetComponent<CircleCollider2D>();
+            _fishLeftText.text = _fishLeft.ToString();
             StartCoroutine(ThrowFishesCoroutine());
         }
 
@@ -52,14 +62,29 @@ namespace KatsisVJam.Fishing
                         _isThrowing = false;
                         _throwTimer = 1f;
 
-                        var fish = Physics2D.OverlapCircle((Vector2)_spear.position + _spearColl.offset, _spearColl.radius, LayerMask.GetMask("Fish"));
-                        if (fish != null)
+                        var target = Physics2D.OverlapCircle((Vector2)_spear.position + _spearColl.offset, _spearColl.radius, LayerMask.GetMask("Fish"));
+                        if (target != null)
                         {
-                            fish.GetComponent<Fish>().Catch(_spear);
+                            target.GetComponent<Fish>().Catch(_spear);
+                            _fishCaught = target.gameObject;
                         }
                     }
                     else
                     {
+                        if (_fishCaught != null)
+                        {
+                            _fishCaught = null;
+                            Destroy(_fishCaught);
+
+                            _fishLeft--;
+                            _fishLeftText.text = _fishLeft.ToString();
+
+                            if (_fishLeft <= 0)
+                            {
+                                StaticGameState.State = GameState.FromMinigame;
+                                SceneManager.LoadScene("Main");
+                            }
+                        }
                         _canThrow = true;
                     }
                 }
