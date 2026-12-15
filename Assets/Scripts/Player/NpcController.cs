@@ -1,4 +1,6 @@
 ﻿using KatsisVJam.Poney;
+using Sketch.VN;
+using Sketch.VN.InkleInk;
 using UnityEngine;
 
 namespace KatsisVJam.Player
@@ -51,7 +53,13 @@ namespace KatsisVJam.Player
 
         public void Speak()
         {
+            VNManager.Instance.ShowStory(new InkStory(_info.Story, (state) =>
+            {
 
+            }), onTags: (name, content) =>
+            {
+                return false;
+            });
         }
     }
 }
