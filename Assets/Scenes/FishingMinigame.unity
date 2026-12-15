@@ -418,7 +418,6 @@ MonoBehaviour:
   _fishSpawnerLeft: {fileID: 1874700585}
   _fishSpawnerRight: {fileID: 1529538359}
   _spear: {fileID: 2098641921}
-  _pInput: {fileID: 0}
 --- !u!1 &1103706935
 GameObject:
   m_ObjectHideFlags: 0

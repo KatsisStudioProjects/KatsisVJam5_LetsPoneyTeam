@@ -10,11 +10,13 @@ namespace KatsisVJam.Fishing
         private bool _isStuck;
 
         private Rigidbody2D _rb;
+        private SpriteRenderer _sr;
 
         private void Awake()
         {
             Destroy(gameObject, 10f);
             _rb = GetComponent<Rigidbody2D>();
+            _sr = GetComponent<SpriteRenderer>();
         }
 
         private void FixedUpdate()
@@ -31,6 +33,7 @@ namespace KatsisVJam.Fishing
         {
             _isStuck = true;
             transform.parent = spear;
+            _sr.sortingOrder = 10;
         }
     }
 }

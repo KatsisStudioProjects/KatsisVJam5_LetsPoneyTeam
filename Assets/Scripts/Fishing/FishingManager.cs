@@ -99,7 +99,7 @@ namespace KatsisVJam.Fishing
                 if (pos is { } p)
                 {
                     _canThrow = false;
-                    _throwPos = _cam.ScreenToWorldPoint(p);
+                    _throwPos = (Vector2)_cam.ScreenToWorldPoint(p) - _spearColl.offset;
                     _isThrowing = true;
                     _throwTimer = 1f;
                 }
