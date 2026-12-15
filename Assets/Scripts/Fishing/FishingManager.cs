@@ -1,15 +1,23 @@
 ﻿using System.Collections;
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 namespace KatsisVJam.Fishing
 {
     public class FishingManager : MonoBehaviour
     {
+        public static FishingManager Instance { private set; get; }
+
         [SerializeField]
         private GameObject _fishPrefab;
 
         [SerializeField]
         private Transform _fishSpawnerLeft, _fishSpawnerRight;
+
+        [SerializeField]
+        private Transform _spear;
+
+        private bool _canThrow = true;
 
         private void Awake()
         {
@@ -36,6 +44,14 @@ namespace KatsisVJam.Fishing
             var angle = Random.Range(Mathf.PI / 4f, (Mathf.PI / 4f) + (Mathf.PI / 8f));
             fish.FallSpeed = Random.Range(3f, 8f);
             fish.Dir = new Vector2(Mathf.Cos(angle) * (isLeft ? -1f : 1f), Mathf.Sin(angle)) * Random.Range(10f, 20f);
+        }
+
+        public void ThrowSpear(InputAction.CallbackContext value)
+        {
+            if (value.phase == InputActionPhase.Started && _canThrow)
+            {
+                _canThrow = false;
+            }
         }
     }
 }

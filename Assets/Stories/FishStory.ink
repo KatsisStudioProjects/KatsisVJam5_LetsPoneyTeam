@@ -18,7 +18,7 @@ Oh I know, would you like to come fish with me?
 
 === Meet3  ===
 Yesyesyes that's a great idea! Okay so we need spears and-
-Oh, but I'm out of those, do you think you could get me some sticks?
+Oh, but I only have one, do you think you could get me a stick?
 * [Spears?]
 To catch fishes you silly! It would be too sleepery with our hooves
 I will start working on the rest, come back here when you have some!

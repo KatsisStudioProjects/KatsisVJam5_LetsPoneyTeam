@@ -11,6 +11,7 @@ namespace KatsisVJam.Fishing
 
         private void Awake()
         {
+            Destroy(gameObject, 10f);
             _rb = GetComponent<Rigidbody2D>();
         }
 
