@@ -207,7 +207,7 @@ GameObject:
   - component: {fileID: 191729125}
   - component: {fileID: 191729124}
   m_Layer: 0
-  m_Name: EventSystem
+  m_Name: Image
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2005,7 +2005,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3103667417149782046, guid: 8000d895413fc424d8213008a7670f7d, type: 3}
       propertyPath: m_Name
-      value: NPC
+      value: FishNPC
       objectReference: {fileID: 0}
     - target: {fileID: 8667465710883818894, guid: 8000d895413fc424d8213008a7670f7d, type: 3}
       propertyPath: m_IsTrigger
