@@ -2,7 +2,8 @@ VAR firstMeet = true
 VAR beforeMinigame = true
 VAR haveMinigameReq = false
 
-{ firstMeet:
+{
+    - firstMeet:
         -> Meet
     - beforeMinigame:
         -> BeforeMinigame
@@ -22,10 +23,11 @@ Heya! You're new around here aren't you? #event meet
 }
 
 === MinigameIntro ===
-You found one? Great, follow me! #start minigame
+You found one? Great, follow me! #minigame
+-> END
 
 === AfterMinigame ===
-
+-> END
 
 === Meet2 ===
 Nice to meet you too, my name is Swift Shot, if you're looking for someone that know about fishes, I'm your poney!

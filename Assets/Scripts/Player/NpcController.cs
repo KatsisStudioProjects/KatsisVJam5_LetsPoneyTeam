@@ -2,6 +2,7 @@
 using Sketch.VN;
 using Sketch.VN.InkleInk;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 namespace KatsisVJam.Player
 {
@@ -19,6 +20,8 @@ namespace KatsisVJam.Player
         private int _filledIndex;
 
         public bool IsHypnotised => _filledIndex >= 4;
+
+        private bool firstMeet = true;
 
         private void Awake()
         {
@@ -53,11 +56,26 @@ namespace KatsisVJam.Player
 
         public void Speak()
         {
+            var isMinigame = true;
             VNManager.Instance.ShowStory(new InkStory(_info.Story, (state) =>
             {
-
-            }), onTags: (name, content) =>
+                state["firstMeet"] = firstMeet;
+                state["beforeMinigame"] = true;
+                state["haveMinigameReq"] = isMinigame;
+            }), onDone: () =>
             {
+                if (isMinigame)
+                {
+                    VNManager.Instance.ShowStory(new InkStory(_info.Story, (state) => { state["firstMeet"] = false; state["beforeMinigame"] = false; }));
+                }
+                firstMeet = false;
+            }, onTags: (name, content) =>
+            {
+                if (name == "minigame" && content == "start")
+                {
+                    SceneManager.LoadScene(_info.MinigameScene);
+                    return true;
+                }
                 return false;
             });
         }

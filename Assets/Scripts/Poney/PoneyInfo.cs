@@ -8,6 +8,7 @@ namespace KatsisVJam.Poney
     public class PoneyInfo : VNCharacterInfo
     {
         public InkFile Story;
+        public string MinigameScene;
 
         [Header("Sprites")]
         public Sprite FIdle;
