@@ -21,7 +21,13 @@ namespace KatsisVJam.World
 
         public void OnWorldClick(InputAction.CallbackContext value)
         {
-            if (VNManager.Instance.IsStoryOngoing) return;
+            if (value.phase != InputActionPhase.Started) return;
+
+            if (VNManager.Instance.IsStoryOngoing)
+            {
+                VNManager.Instance.DisplayNextDialogue();
+                return;
+            }
 
             var pos = CursorUtils.GetPosition(_pInput);
             if (pos is { } p)
