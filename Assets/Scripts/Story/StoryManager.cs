@@ -9,7 +9,7 @@ namespace KatsisVJam.Story
         public static StoryManager Instance { set; get; }
 
         [SerializeField]
-        private Image _cg;
+        private Image _cg, _cgTop;
 
         [SerializeField]
         private TMP_Text _vnText;
@@ -18,6 +18,7 @@ namespace KatsisVJam.Story
         {
             Instance = this;
             _cg.gameObject.SetActive(false);
+            _cgTop.gameObject.SetActive(false);
         }
 
         public void ShowCG(Sprite sprite)
