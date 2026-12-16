@@ -1,4 +1,6 @@
 ﻿using KatsisVJam.World;
+using Sketch.VN;
+using TMPro;
 using UnityEngine;
 
 namespace KatsisVJam.Player
@@ -16,6 +18,9 @@ namespace KatsisVJam.Player
         [SerializeField]
         private float _speed;
 
+        [SerializeField]
+        private TextDisplay _quickInfo;
+
         private Rigidbody2D _rb;
         private Animator _anim;
         private Vector2? _movTarget;
@@ -28,6 +33,8 @@ namespace KatsisVJam.Player
 
             _rb = GetComponent<Rigidbody2D>();
             _anim = GetComponent<Animator>();
+
+            _quickInfo.ToDisplay = string.Empty;
         }
 
         private void FixedUpdate()
@@ -53,6 +60,12 @@ namespace KatsisVJam.Player
             transform.localScale = new Vector3(dir.x > 0f ? -1f : 1f, 1f, 1f);
             _movTarget = pos;
             _location = location;
+            _quickInfo.ToDisplay = string.Empty;
+        }
+
+        public void ShowQuickInfo(string text)
+        {
+            _quickInfo.ToDisplay = text;
         }
     }
 }

@@ -40,6 +40,15 @@ You know the idea now, try to catch a few
 -> END
 
 === AfterMinigameSex1 ===
+You're nearly a pro, now!
+I have been expecting this you know, both the fishing and what come after
+As she turned her back on you, she raised her leg, giving you a glimpse of her impatiance #text narration
+The walk to the clearing was hasty and as soon as you arrived, Swift Shot was already on you
+I have been so pent up since our last time #text default
+As she pushed you on the floor, her snout was already between your legs #text narration
+I have been talking about you to Puff you know, I'm sure she would also very enjoy spending time with you #text default
+Swift Shot was slowly licking your sheath
+
 -> END
 
 === AfterMinigameSex0 ===

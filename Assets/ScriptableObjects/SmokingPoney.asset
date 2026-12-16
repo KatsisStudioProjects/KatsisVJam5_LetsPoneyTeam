@@ -17,7 +17,6 @@ MonoBehaviour:
   Image: {fileID: 0}
   Overlays: []
   Story: {fileID: 6231892579173505729, guid: b7cdf13a51b88bc43abdc7cb375e9fcc, type: 3}
-  MinigameScene: 
   FIdle: {fileID: 21300000, guid: 1b77ae7975c3ce54ea3d913ec650ec65, type: 3}
   FWalk1: {fileID: 21300000, guid: 0e0a0c8dabcc2cd47a3ba9d8a7b5ba1f, type: 3}
   FWalk2: {fileID: 21300000, guid: a4baeed04e3e8c440b64d394af171a80, type: 3}
@@ -31,8 +30,9 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 6112ab1b97027f04ab3db15f0dfe3cae, type: 3}
   Eyes:
   - {fileID: 21300000, guid: 1bd1eea0fde8bd54c98198ecde0b1400, type: 3}
-  - {fileID: 21300000, guid: 2e71bec9df9c651438b360ee11942cd7, type: 3}
-  - {fileID: 21300000, guid: 30603dd7871571340a51485d97373ed4, type: 3}
-  - {fileID: 21300000, guid: 53a14cc313af38146b26225007bda2e0, type: 3}
+  - {fileID: 21300000, guid: e1631e99399743643bd1e790658cc995, type: 3}
+  - {fileID: 21300000, guid: efff5f6070cb6b245a3743a12656c830, type: 3}
+  - {fileID: 21300000, guid: cdb14f8b0a078ac4c90e2117fa709d5e, type: 3}
   BodyTop: {fileID: 21300000, guid: 95d516628937eee43a3e53c098035c61, type: 3}
   Quest: 2
+  CG: {fileID: 0}

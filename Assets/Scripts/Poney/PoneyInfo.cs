@@ -20,5 +20,6 @@ namespace KatsisVJam.Poney
         [Header("Quest")]
         public QuestType Quest;
         public Sprite CG;
+        public Sprite[] Bellies;
     }
 }
