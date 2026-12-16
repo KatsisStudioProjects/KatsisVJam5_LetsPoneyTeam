@@ -46,7 +46,7 @@ namespace KatsisVJam.Fishing
         private GameObject _fishCaught;
         #endregion SpearThrow
 
-        private int _fishLeft = 1;
+        private int _fishLeft;
 
         private NpcController _npc;
 
@@ -67,7 +67,7 @@ namespace KatsisVJam.Fishing
             _npc = npc;
             _spearBasePos = _spear.position;
             _container.SetActive(true);
-            _fishLeft = 5;
+            _fishLeft = 1;
             _fishLeftText.text = _fishLeft.ToString();
         }
 
@@ -104,7 +104,12 @@ namespace KatsisVJam.Fishing
 
                             if (_fishLeft <= 0)
                             {
-                                VNManager.Instance.ShowStory(new InkStory(_npc.Info.Story, (state) => { state["firstMeet"] = false; state["beforeMinigame"] = false; }),
+                                VNManager.Instance.ShowStory(new InkStory(_npc.Info.Story, (state) => {
+                                    state["firstMeet"] = false;
+                                    state["beforeMinigame"] = false;
+                                    state["haveMinigameReq"] = true;
+                                    state["sexCount"] = _npc.FilledIndex;
+                                }),
                                     onDone: () =>
                                     {
                                         _npc.CumInside();

@@ -16,6 +16,7 @@ namespace KatsisVJam.Story
 
         private void Awake()
         {
+            Instance = this;
             _cg.gameObject.SetActive(false);
         }
 
@@ -33,7 +34,7 @@ namespace KatsisVJam.Story
         public void SetTextNarration()
         {
             _vnText.fontStyle = FontStyles.Italic;
-            _vnText.color = Color.darkGray;
+            _vnText.color = new(.9f, .9f, .9f);
         }
 
         public void SetTextNormal()

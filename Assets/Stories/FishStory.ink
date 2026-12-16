@@ -6,17 +6,12 @@ VAR sexCount = 0
 {
     - firstMeet:
         -> Meet
-    - beforeMinigame:
-        -> BeforeMinigame
-    - else:
-        -> NothingNew
-}
-
-=== BeforeMinigame ===
-{ haveMinigameReq:
+    - beforeMinigame && haveMinigameReq:
         -> MinigameIntro
-    - else:
+    - beforeMinigame && not haveMinigameReq:
         -> NothingNew
+    - else:
+        -> AfterMinigame
 }
 
 === MinigameIntro ===

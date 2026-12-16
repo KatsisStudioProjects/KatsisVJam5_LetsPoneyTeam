@@ -20,9 +20,9 @@ namespace KatsisVJam.Player
         private SpriteRenderer[] _renderers;
         protected override SpriteRenderer[] Renderers => _renderers;
 
-        private int _filledIndex;
+        public int FilledIndex { private set; get; }
 
-        public bool IsHypnotised => _filledIndex >= 4;
+        public bool IsHypnotised => FilledIndex >= 4;
 
         private bool firstMeet = true;
 
@@ -54,9 +54,9 @@ namespace KatsisVJam.Player
 
         public void CumInside()
         {
-            _filledIndex = Mathf.Clamp(_filledIndex + 1, 0, _info.Bodies.Length - 1);
-            _bodySprite.sprite = _info.Bodies[_filledIndex];
-            _eyesSprite.sprite = _info.Eyes[_filledIndex];
+            FilledIndex = Mathf.Clamp(FilledIndex + 1, 0, _info.Bodies.Length - 1);
+            _bodySprite.sprite = _info.Bodies[FilledIndex];
+            _eyesSprite.sprite = _info.Eyes[FilledIndex];
         }
 
         public void Speak()
@@ -67,7 +67,7 @@ namespace KatsisVJam.Player
                 state["firstMeet"] = firstMeet;
                 state["beforeMinigame"] = true;
                 state["haveMinigameReq"] = hasMinigameReq;
-                state["sexCount"] = _filledIndex;
+                state["sexCount"] = FilledIndex;
             }),
             onTags: (name, content) =>
             {
