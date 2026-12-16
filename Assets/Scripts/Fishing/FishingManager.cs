@@ -1,11 +1,11 @@
-﻿using KatsisVJam.Game;
+﻿using KatsisVJam.Poney;
 using Sketch.Common;
+using Sketch.VN;
+using Sketch.VN.InkleInk;
 using System.Collections;
 using TMPro;
 using UnityEngine;
 using UnityEngine.InputSystem;
-using UnityEngine.SceneManagement;
-using UnityEngineInternal;
 
 namespace KatsisVJam.Fishing
 {
@@ -46,18 +46,25 @@ namespace KatsisVJam.Fishing
 
         private int _fishLeft = 5;
 
+        private PoneyInfo _info;
+
         private void Awake()
         {
+            Instance = this;
+
             _pInput = GetComponentInChildren<PlayerInput>();
             _cam = Camera.main;
             _spearBasePos = _spear.position;
             _spearColl = _spear.GetComponent<CircleCollider2D>();
             _fishLeftText.text = _fishLeft.ToString();
+
+            _container.SetActive(false);
             StartCoroutine(ThrowFishesCoroutine());
         }
 
-        public void StartMinigame()
+        public void StartMinigame(PoneyInfo info)
         {
+            _info = info;
             _container.SetActive(true);
         }
 
@@ -96,6 +103,8 @@ namespace KatsisVJam.Fishing
                             {
                                 _container.SetActive(false);
                                 _canThrow = true;
+
+                                VNManager.Instance.ShowStory(new InkStory(_info.Story, (state) => { state["firstMeet"] = false; state["beforeMinigame"] = false; }));
                                 return;
                             }
                         }
@@ -113,7 +122,7 @@ namespace KatsisVJam.Fishing
             while (true)
             {
                 yield return new WaitForSeconds(Random.Range(2f, 4f));
-                ThrowFish();
+                if (IsPlaying) ThrowFish();
             }
         }
 
@@ -130,9 +139,9 @@ namespace KatsisVJam.Fishing
             fish.Dir = new Vector2(Mathf.Cos(angle) * (isLeft ? 1f : -1f), Mathf.Sin(angle)) * Random.Range(10f, 20f);
         }
 
-        public void ThrowSpear(InputAction.CallbackContext value)
+        public void ThrowSpear()
         {
-            if (value.phase == InputActionPhase.Started && _canThrow)
+            if (_canThrow)
             {
                 var pos = CursorUtils.GetPosition(_pInput);
                 if (pos is { } p)

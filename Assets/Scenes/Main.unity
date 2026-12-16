@@ -639,7 +639,6 @@ Transform:
   - {fileID: 1367965802}
   - {fileID: 1874700585}
   - {fileID: 1529538359}
-  - {fileID: 942101802}
   - {fileID: 2098641921}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -1631,56 +1630,6 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0, y: 0}
---- !u!1 &942101801
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 942101802}
-  - component: {fileID: 942101803}
-  m_Layer: 0
-  m_Name: FishManager
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &942101802
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 942101801}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 554637005}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &942101803
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 942101801}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0055b9833b8d5fb459d88b9f6d04f80f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::KatsisVJam.Fishing.FishingManager
-  _fishPrefab: {fileID: 69408460771147735, guid: d070efc8f04f71f45a58235fd7f3c074, type: 3}
-  _fishSpawnerLeft: {fileID: 1874700585}
-  _fishSpawnerRight: {fileID: 1529538359}
-  _spear: {fileID: 2098641921}
-  _fishLeftText: {fileID: 1881872866}
-  _pInput: {fileID: 1186141538}
 --- !u!1 &1022674982
 GameObject:
   m_ObjectHideFlags: 0
@@ -2914,6 +2863,7 @@ GameObject:
   - component: {fileID: 1569646076}
   - component: {fileID: 1569646077}
   - component: {fileID: 1569646078}
+  - component: {fileID: 1569646079}
   m_Layer: 0
   m_Name: GameManager
   m_TagString: Untagged
@@ -3022,6 +2972,24 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e4caeb02f1933cd45987820cfbbe7108, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KatsisVJam.Quest.QuestManager
+--- !u!114 &1569646079
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1569646071}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0055b9833b8d5fb459d88b9f6d04f80f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::KatsisVJam.Fishing.FishingManager
+  _container: {fileID: 554637004}
+  _fishPrefab: {fileID: 69408460771147735, guid: d070efc8f04f71f45a58235fd7f3c074, type: 3}
+  _fishSpawnerLeft: {fileID: 1874700585}
+  _fishSpawnerRight: {fileID: 1529538359}
+  _spear: {fileID: 2098641921}
+  _fishLeftText: {fileID: 1881872866}
 --- !u!1 &1645475255
 GameObject:
   m_ObjectHideFlags: 0

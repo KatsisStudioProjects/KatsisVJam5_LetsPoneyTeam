@@ -1,4 +1,5 @@
-﻿using KatsisVJam.Poney;
+﻿using KatsisVJam.Fishing;
+using KatsisVJam.Poney;
 using KatsisVJam.Quest;
 using Sketch.VN;
 using Sketch.VN.InkleInk;
@@ -68,16 +69,12 @@ namespace KatsisVJam.Player
                 state["sexCount"] = _filledIndex;
             }), onDone: () =>
             {
-                if (hasMinigameReq)
-                {
-                    VNManager.Instance.ShowStory(new InkStory(_info.Story, (state) => { state["firstMeet"] = false; state["beforeMinigame"] = false; }));
-                }
                 firstMeet = false;
             }, onTags: (name, content) =>
             {
                 if (name == "minigame" && content == "start")
                 {
-                    SceneManager.LoadScene(_info.MinigameScene, LoadSceneMode.Additive);
+                    FishingManager.Instance.StartMinigame(_info);
                     return true;
                 }
                 return false;

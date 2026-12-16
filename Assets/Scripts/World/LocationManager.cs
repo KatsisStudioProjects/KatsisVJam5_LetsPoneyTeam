@@ -1,5 +1,4 @@
 ﻿using Ink.UnityIntegration;
-using KatsisVJam.Game;
 using Sketch.VN;
 using Sketch.VN.InkleInk;
 using UnityEngine;
@@ -19,21 +18,18 @@ namespace KatsisVJam.World
         private void Awake()
         {
             Instance = this;
-            _forestContainer.SetActive(StaticGameState.State == GameState.FromIntro);
+            _forestContainer.SetActive(true);
         }
 
         private void Start()
         {
-            if (StaticGameState.State == GameState.FromIntro)
+            VNManager.Instance.ShowStory(new InkStory(_forestStory, (state) =>
             {
-                VNManager.Instance.ShowStory(new InkStory(_forestStory, (state) =>
-                {
-                    state["isIntro"] = true;
-                }), onDone: () =>
-                {
-                    _forestContainer.SetActive(false);
-                });
-            }
+                state["isIntro"] = true;
+            }), onDone: () =>
+            {
+                _forestContainer.SetActive(false);
+            });
         }
 
         public void GoInForest()

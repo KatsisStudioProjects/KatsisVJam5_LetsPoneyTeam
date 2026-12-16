@@ -26,7 +26,7 @@ namespace KatsisVJam.World
         {
             if (IsPlayingMinigame)
             {
-                //FishingManager.Instance.ThrowSpear(value);
+                FishingManager.Instance.ThrowSpear();
                 return;
             }
 
