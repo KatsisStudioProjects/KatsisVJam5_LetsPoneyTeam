@@ -11,6 +11,7 @@ namespace KatsisVJam.Player
     {
         [SerializeField]
         private PoneyInfo _info;
+        public PoneyInfo Info => _info;
 
         [SerializeField]
         private SpriteRenderer _bodySprite, _eyesSprite, _legsFIdle, _legsFWalk1, _legsFWalk2, _legsBIdle, _legsBWalk1, _legsBWalk2, _front;
@@ -70,14 +71,7 @@ namespace KatsisVJam.Player
             {
                 firstMeet = false;
 
-                if (hasMinigameReq) FishingManager.Instance.StartMinigame(_info);
-            }, onTags: (name, content) =>
-            {
-                if (name == "cg")
-                {
-                    return true;
-                }
-                return false;
+                if (hasMinigameReq) FishingManager.Instance.StartMinigame(this);
             });
         }
     }

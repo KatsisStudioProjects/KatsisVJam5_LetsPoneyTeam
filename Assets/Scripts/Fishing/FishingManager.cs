@@ -1,4 +1,6 @@
-﻿using KatsisVJam.Poney;
+﻿using KatsisVJam.Player;
+using KatsisVJam.Poney;
+using KatsisVJam.Story;
 using Sketch.Common;
 using Sketch.VN;
 using Sketch.VN.InkleInk;
@@ -46,7 +48,7 @@ namespace KatsisVJam.Fishing
 
         private int _fishLeft = 5;
 
-        private PoneyInfo _info;
+        private NpcController _npc;
 
         private void Awake()
         {
@@ -60,9 +62,9 @@ namespace KatsisVJam.Fishing
             StartCoroutine(ThrowFishesCoroutine());
         }
 
-        public void StartMinigame(PoneyInfo info)
+        public void StartMinigame(NpcController npc)
         {
-            _info = info;
+            _npc = npc;
             _spearBasePos = _spear.position;
             _container.SetActive(true);
             _fishLeft = 5;
@@ -102,10 +104,22 @@ namespace KatsisVJam.Fishing
 
                             if (_fishLeft <= 0)
                             {
-                                _container.SetActive(false);
-                                _canThrow = true;
-
-                                VNManager.Instance.ShowStory(new InkStory(_info.Story, (state) => { state["firstMeet"] = false; state["beforeMinigame"] = false; }));
+                                VNManager.Instance.ShowStory(new InkStory(_npc.Info.Story, (state) => { state["firstMeet"] = false; state["beforeMinigame"] = false; }),
+                                    onDone: () =>
+                                    {
+                                        _npc.CumInside();
+                                        _container.SetActive(false);
+                                        _canThrow = true;
+                                    },
+                                    onTags: (name, content) =>
+                                    {
+                                        if (name == "cg")
+                                        {
+                                            if (content == "show") StoryManager.Instance.ShowCG(_npc.Info.CG);
+                                            else StoryManager.Instance.HideCG();
+                                        }
+                                        return false;
+                                    });
                                 return;
                             }
                         }

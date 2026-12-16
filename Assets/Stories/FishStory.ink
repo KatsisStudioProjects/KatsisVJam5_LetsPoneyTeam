@@ -20,10 +20,13 @@ VAR sexCount = 0
 }
 
 === MinigameIntro ===
-You found one? Great, follow me!
+You found one? Great, follow me! The lake isn't far from here
+You will see it's easy as pie, just aim where you fish will jump and throw!
+Try to get a few ones, you'll quickly get the hang of it
 -> END
 
 === AfterMinigame ===
+You did great for your first time!
 -> END
 
 
