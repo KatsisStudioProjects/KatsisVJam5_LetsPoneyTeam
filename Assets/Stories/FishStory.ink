@@ -20,7 +20,7 @@ VAR sexCount = 0
 }
 
 === MinigameIntro ===
-You found one? Great, follow me! #minigame start
+You found one? Great, follow me!
 -> END
 
 === AfterMinigame ===

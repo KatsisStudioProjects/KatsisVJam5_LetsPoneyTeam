@@ -13,8 +13,6 @@ namespace KatsisVJam.World
         private Camera _cam;
         private int _clickTarget;
 
-        public bool IsPlayingMinigame { set; get; }
-
         private void Awake()
         {
             _pInput = GetComponentInChildren<PlayerInput>();
@@ -24,36 +22,37 @@ namespace KatsisVJam.World
 
         public void OnWorldClick(InputAction.CallbackContext value)
         {
-            if (IsPlayingMinigame)
+            if (VNManager.Instance.IsStoryOngoing)
+            {
+                if (value.phase != InputActionPhase.Started) VNManager.Instance.DisplayNextDialogue();
+                return;
+            }
+
+            if (FishingManager.Instance.IsPlaying)
             {
                 FishingManager.Instance.ThrowSpear();
                 return;
             }
 
-            if (value.phase != InputActionPhase.Started) return;
-
-            if (VNManager.Instance.IsStoryOngoing)
+            if (value.phase == InputActionPhase.Started)
             {
-                VNManager.Instance.DisplayNextDialogue();
-                return;
-            }
-
-            var pos = CursorUtils.GetPosition(_pInput);
-            if (pos is { } p)
-            {
-                var hit = Physics2D.Raycast(_cam.ScreenToWorldPoint(p), Vector2.zero, 100f, _clickTarget);
-                if (hit.collider != null)
+                var pos = CursorUtils.GetPosition(_pInput);
+                if (pos is { } p)
                 {
+                    var hit = Physics2D.Raycast(_cam.ScreenToWorldPoint(p), Vector2.zero, 100f, _clickTarget);
+                    if (hit.collider != null)
+                    {
 #if UNITY_EDITOR
-                    Debug.Log($"[MOV] Clicked on {hit.collider.name}");
+                        Debug.Log($"[MOV] Clicked on {hit.collider.name}");
 #endif
-                    if (hit.collider.TryGetComponent<ALocationTrigger>(out var loc))
-                    {
-                        PlayerController.Instance.GoTo(loc.RelatedPosition.position, loc);
-                    }
-                    else
-                    {
-                        PlayerController.Instance.GoTo(_cam.ScreenToWorldPoint(p), null);
+                        if (hit.collider.TryGetComponent<ALocationTrigger>(out var loc))
+                        {
+                            PlayerController.Instance.GoTo(loc.RelatedPosition.position, loc);
+                        }
+                        else
+                        {
+                            PlayerController.Instance.GoTo(_cam.ScreenToWorldPoint(p), null);
+                        }
                     }
                 }
             }

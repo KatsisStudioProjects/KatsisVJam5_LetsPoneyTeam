@@ -54,9 +54,7 @@ namespace KatsisVJam.Fishing
 
             _pInput = GetComponentInChildren<PlayerInput>();
             _cam = Camera.main;
-            _spearBasePos = _spear.position;
             _spearColl = _spear.GetComponent<CircleCollider2D>();
-            _fishLeftText.text = _fishLeft.ToString();
 
             _container.SetActive(false);
             StartCoroutine(ThrowFishesCoroutine());
@@ -65,7 +63,10 @@ namespace KatsisVJam.Fishing
         public void StartMinigame(PoneyInfo info)
         {
             _info = info;
+            _spearBasePos = _spear.position;
             _container.SetActive(true);
+            _fishLeft = 5;
+            _fishLeftText.text = _fishLeft.ToString();
         }
 
         private void Update()

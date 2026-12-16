@@ -4,7 +4,6 @@ using KatsisVJam.Quest;
 using Sketch.VN;
 using Sketch.VN.InkleInk;
 using UnityEngine;
-using UnityEngine.SceneManagement;
 
 namespace KatsisVJam.Player
 {
@@ -70,11 +69,12 @@ namespace KatsisVJam.Player
             }), onDone: () =>
             {
                 firstMeet = false;
+
+                if (hasMinigameReq) FishingManager.Instance.StartMinigame(_info);
             }, onTags: (name, content) =>
             {
-                if (name == "minigame" && content == "start")
+                if (name == "cg")
                 {
-                    FishingManager.Instance.StartMinigame(_info);
                     return true;
                 }
                 return false;
