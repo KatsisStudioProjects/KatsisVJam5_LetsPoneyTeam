@@ -56,6 +56,9 @@ TagManager:
   - name: PoneyLayer4
     uniqueID: 3088414799
     locked: 0
+  - name: Minigame
+    uniqueID: 1229360421
+    locked: 0
   m_RenderingLayers:
   - Default
   m_MigratedRenderPipelines: []

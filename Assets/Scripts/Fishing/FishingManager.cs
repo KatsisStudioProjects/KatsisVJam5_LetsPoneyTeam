@@ -5,12 +5,16 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
+using UnityEngineInternal;
 
 namespace KatsisVJam.Fishing
 {
     public class FishingManager : MonoBehaviour
     {
         public static FishingManager Instance { private set; get; }
+
+        [SerializeField]
+        private GameObject _container;
 
         [SerializeField]
         private GameObject _fishPrefab;
@@ -26,6 +30,8 @@ namespace KatsisVJam.Fishing
         private TMP_Text _fishLeftText;
 
         private PlayerInput _pInput;
+
+        public bool IsPlaying => _container.activeInHierarchy;
 
         private Camera _cam;
         private Vector2 _spearBasePos;
@@ -50,8 +56,15 @@ namespace KatsisVJam.Fishing
             StartCoroutine(ThrowFishesCoroutine());
         }
 
+        public void StartMinigame()
+        {
+            _container.SetActive(true);
+        }
+
         private void Update()
         {
+            if (!IsPlaying) return;
+
             if (!_canThrow)
             {
                 _throwTimer -= Time.deltaTime * 3f;
@@ -81,8 +94,9 @@ namespace KatsisVJam.Fishing
 
                             if (_fishLeft <= 0)
                             {
-                                StaticGameState.State = GameState.FromMinigame;
-                                StartCoroutine(UnloadSceneCoroutine());
+                                _container.SetActive(false);
+                                _canThrow = true;
+                                return;
                             }
                         }
                         _canThrow = true;
@@ -92,11 +106,6 @@ namespace KatsisVJam.Fishing
                 if (_isThrowing) _spear.position = Vector2.Lerp(_throwPos, _spearBasePos, _throwTimer);
                 else _spear.position = Vector2.Lerp(_spearBasePos, _throwPos, _throwTimer);
             }
-        }
-
-        private IEnumerator UnloadSceneCoroutine()
-        {
-            yield return SceneManager.UnloadSceneAsync("FishingMinigame");
         }
 
         public IEnumerator ThrowFishesCoroutine()

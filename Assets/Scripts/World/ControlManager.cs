@@ -1,4 +1,5 @@
-﻿using KatsisVJam.Player;
+﻿using KatsisVJam.Fishing;
+using KatsisVJam.Player;
 using Sketch.Common;
 using Sketch.VN;
 using UnityEngine;
@@ -12,6 +13,8 @@ namespace KatsisVJam.World
         private Camera _cam;
         private int _clickTarget;
 
+        public bool IsPlayingMinigame { set; get; }
+
         private void Awake()
         {
             _pInput = GetComponentInChildren<PlayerInput>();
@@ -21,6 +24,12 @@ namespace KatsisVJam.World
 
         public void OnWorldClick(InputAction.CallbackContext value)
         {
+            if (IsPlayingMinigame)
+            {
+                //FishingManager.Instance.ThrowSpear(value);
+                return;
+            }
+
             if (value.phase != InputActionPhase.Started) return;
 
             if (VNManager.Instance.IsStoryOngoing)
