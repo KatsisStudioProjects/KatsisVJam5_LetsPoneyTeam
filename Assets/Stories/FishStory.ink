@@ -21,7 +21,9 @@ Try to get a few ones, you'll quickly get the hang of it
 -> END
 
 === AfterMinigame ===
-You did great for your first time! Come on, follow me, I know a great detour before we go back
+Nice throw, you did great for your first time!
+Let's stop here for now, I want to show you something next
+Come on, follow me, it's a small detour but it'll be worth the walk!
 You followed her a few dozen minutes, listening her speaking non-stop, before reaching a reaching a small clearing #text narration
 Ta-dah! This is usually where I come to have a bit of tranquility, come on, come sit! #text default
 She trotted a few meters before laying down on the grass #text narration
