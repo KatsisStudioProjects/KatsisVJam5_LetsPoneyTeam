@@ -10,7 +10,6 @@ namespace KatsisVJam.Poney
     {
         [Header("Story")]
         public InkFile Story;
-        public string MinigameScene;
 
         [Header("Sprites")]
         public Sprite FIdle;
@@ -20,5 +19,6 @@ namespace KatsisVJam.Poney
 
         [Header("Quest")]
         public QuestType Quest;
+        public Sprite CG;
     }
 }

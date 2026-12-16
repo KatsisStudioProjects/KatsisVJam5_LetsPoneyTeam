@@ -17,7 +17,6 @@ MonoBehaviour:
   Image: {fileID: 0}
   Overlays: []
   Story: {fileID: 6231892579173505729, guid: 66eebc15195eba2458c1be9071c9b5ad, type: 3}
-  MinigameScene: FishingMinigame
   FIdle: {fileID: 21300000, guid: 7f705d343a69327478117b3afc2f3fb3, type: 3}
   FWalk1: {fileID: 21300000, guid: 07732a2f851176c40a3e51c4a11a3be2, type: 3}
   FWalk2: {fileID: 21300000, guid: c489e3cd1a3ca924e8d2497e7c709576, type: 3}
@@ -36,3 +35,4 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 53a14cc313af38146b26225007bda2e0, type: 3}
   BodyTop: {fileID: 0}
   Quest: 1
+  CG: {fileID: 21300000, guid: f4db1d2e709cbbf41b8bf674cb013fb0, type: 3}
