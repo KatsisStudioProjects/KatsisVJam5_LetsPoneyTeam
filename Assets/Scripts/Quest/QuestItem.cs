@@ -1,4 +1,5 @@
-﻿using KatsisVJam.World;
+﻿using KatsisVJam.Player;
+using KatsisVJam.World;
 using UnityEngine;
 
 namespace KatsisVJam.Quest
@@ -10,8 +11,20 @@ namespace KatsisVJam.Quest
 
         public override void EnterLocation()
         {
-            QuestManager.Instance.ProgressQuest(_type);
-            Destroy(gameObject);
+            var poney = QuestManager.Instance.GetPoney(_type);
+            if (poney.FirstMeet)
+            {
+                PlayerController.Instance.ShowQuickInfo(poney.Info.QuestItemDenySentence);
+            }
+            else if (QuestManager.Instance.GetQuestProgress(_type) >= poney.Info.RequirementCount)
+            {
+                PlayerController.Instance.ShowQuickInfo("I think I have enough of that for now");
+            }
+            else
+            {
+                QuestManager.Instance.ProgressQuest(_type);
+                Destroy(gameObject);
+            }
         }
     }
 }

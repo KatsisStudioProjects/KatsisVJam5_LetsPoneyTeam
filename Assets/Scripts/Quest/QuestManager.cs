@@ -1,4 +1,4 @@
-﻿using KatsisVJam.Poney;
+﻿using KatsisVJam.Player;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Assertions;
@@ -16,9 +16,9 @@ namespace KatsisVJam.Quest
             Instance = this;
         }
 
-        public void RegisterQuest(PoneyInfo poney)
+        public void RegisterQuest(NpcController poney)
         {
-            _questProgress.Add(poney.Quest, new() { Progress = 0, Info = poney });
+            _questProgress.Add(poney.Info.Quest, new() { Progress = 0, Poney = poney });
         }
 
         public void ProgressQuest(QuestType type)
@@ -33,11 +33,13 @@ namespace KatsisVJam.Quest
         }
 
         public int GetQuestProgress(QuestType type) => _questProgress.TryGetValue(type, out var value) ? value.Progress : 0;
+
+        public NpcController GetPoney(QuestType type) => _questProgress[type].Poney;
     }
 
     public class Quest
     {
         public int Progress { set; get; }
-        public PoneyInfo Info { set; get; }
+        public NpcController Poney { set; get; }
     }
 }

@@ -24,7 +24,7 @@ namespace KatsisVJam.Player
 
         public bool IsHypnotised => FilledIndex >= 4;
 
-        private bool firstMeet = true;
+        public bool FirstMeet { private set; get; } = true;
 
         private void Awake()
         {
@@ -56,7 +56,7 @@ namespace KatsisVJam.Player
         {
             base.Start();
 
-            QuestManager.Instance.RegisterQuest(_info);
+            QuestManager.Instance.RegisterQuest(this);
         }
 
         public void CumInside()
@@ -73,7 +73,7 @@ namespace KatsisVJam.Player
             var hasMinigameReq = QuestManager.Instance.GetQuestProgress(_info.Quest) > _info.RequirementCount;
             VNManager.Instance.ShowStory(new InkStory(_info.Story, (state) =>
             {
-                state["firstMeet"] = firstMeet;
+                state["firstMeet"] = FirstMeet;
                 state["beforeMinigame"] = true;
                 state["haveMinigameReq"] = hasMinigameReq;
                 state["sexCount"] = FilledIndex;
@@ -89,7 +89,7 @@ namespace KatsisVJam.Player
                 return false;
             }, onDone: () =>
             {
-                firstMeet = false;
+                FirstMeet = false;
 
                 if (hasMinigameReq) FishingManager.Instance.StartMinigame(this);
             });
