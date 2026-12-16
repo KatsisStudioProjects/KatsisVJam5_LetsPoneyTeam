@@ -70,7 +70,7 @@ namespace KatsisVJam.Player
 
         public void Speak()
         {
-            var hasMinigameReq = QuestManager.Instance.GetQuestProgress(_info.Quest) > _info.RequirementCount;
+            var hasMinigameReq = QuestManager.Instance.GetQuestProgress(_info.Quest) >= _info.RequirementCount;
             VNManager.Instance.ShowStory(new InkStory(_info.Story, (state) =>
             {
                 state["firstMeet"] = FirstMeet;
