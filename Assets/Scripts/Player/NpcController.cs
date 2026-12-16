@@ -52,16 +52,25 @@ namespace KatsisVJam.Player
             else _front.sprite = _info.BodyTop;
         }
 
+        protected override void Start()
+        {
+            base.Start();
+
+            QuestManager.Instance.RegisterQuest(_info);
+        }
+
         public void CumInside()
         {
             FilledIndex = Mathf.Clamp(FilledIndex + 1, 0, _info.Bodies.Length - 1);
             _bodySprite.sprite = _info.Bodies[FilledIndex];
             _eyesSprite.sprite = _info.Eyes[FilledIndex];
+
+            QuestManager.Instance.ResetQuestProgress(_info.Quest);
         }
 
         public void Speak()
         {
-            var hasMinigameReq = QuestManager.Instance.GetQuestProgress(_info.Quest) > 0;
+            var hasMinigameReq = QuestManager.Instance.GetQuestProgress(_info.Quest) > _info.RequirementCount;
             VNManager.Instance.ShowStory(new InkStory(_info.Story, (state) =>
             {
                 state["firstMeet"] = firstMeet;

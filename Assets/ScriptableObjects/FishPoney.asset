@@ -35,6 +35,7 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 53a14cc313af38146b26225007bda2e0, type: 3}
   BodyTop: {fileID: 0}
   Quest: 1
+  RequirementCount: 1
   CG: {fileID: 21300000, guid: f4db1d2e709cbbf41b8bf674cb013fb0, type: 3}
   Bellies:
   - {fileID: 21300000, guid: c29aad36aab3480439e071521234b3a7, type: 3}

@@ -1,4 +1,5 @@
-﻿using System.Collections.Generic;
+﻿using KatsisVJam.Poney;
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Assertions;
 
@@ -8,21 +9,35 @@ namespace KatsisVJam.Quest
     {
         public static QuestManager Instance { private set; get; }
 
-        private readonly Dictionary<QuestType, int> _questProgress = new();
+        private readonly Dictionary<QuestType, Quest> _questProgress = new();
 
         private void Awake()
         {
             Instance = this;
         }
 
+        public void RegisterQuest(PoneyInfo poney)
+        {
+            _questProgress.Add(poney.Quest, new() { Progress = 0, Info = poney });
+        }
+
         public void ProgressQuest(QuestType type)
         {
             Assert.IsFalse(type == QuestType.None, "Tried to progress a quest with quest type none");
-
-            if (_questProgress.ContainsKey(type)) _questProgress[type]++;
-            else _questProgress.Add(type, 1);
+            _questProgress[type].Progress++;
         }
 
-        public int GetQuestProgress(QuestType type) => _questProgress.TryGetValue(type, out var value) ? value : 0;
+        public void ResetQuestProgress(QuestType type)
+        {
+            _questProgress[type].Progress = 0;
+        }
+
+        public int GetQuestProgress(QuestType type) => _questProgress.TryGetValue(type, out var value) ? value.Progress : 0;
+    }
+
+    public class Quest
+    {
+        public int Progress { set; get; }
+        public PoneyInfo Info { set; get; }
     }
 }

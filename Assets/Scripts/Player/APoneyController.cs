@@ -8,7 +8,7 @@ namespace KatsisVJam.Player
 
         protected virtual void Start()
         {
-            PoneyLayerManager.Instance.Register(this);
+            PoneyManager.Instance.Register(this);
         }
 
         public void ApplyLayer(int value)

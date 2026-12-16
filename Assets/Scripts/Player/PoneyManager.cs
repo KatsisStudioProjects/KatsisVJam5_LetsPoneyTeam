@@ -4,9 +4,9 @@ using UnityEngine;
 
 namespace KatsisVJam.Player
 {
-    public class PoneyLayerManager : MonoBehaviour
+    public class PoneyManager : MonoBehaviour
     {
-        public static PoneyLayerManager Instance { set; get; }
+        public static PoneyManager Instance { set; get; }
 
         private readonly List<APoneyController> _ponies = new();
         private int[] _layers;
