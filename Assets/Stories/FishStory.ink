@@ -10,17 +10,39 @@ VAR sexCount = 0
         -> MinigameIntro
     - beforeMinigame && not haveMinigameReq:
         -> NothingNew
+    - sexCount == 0:
+        -> AfterMinigameSex0
+    - sexCount == 1:
+        -> AfterMinigameSex1
     - else:
-        -> AfterMinigame
+        -> AfterMinigameSex2
 }
 
 === MinigameIntro ===
+{ - sexCount == 0:
+        -> MinigameIntroFirst
+    - else:
+        -> MinigameIntroRepeat
+}
+
+=== MinigameIntroFirst ===
 You found one? Great, follow me! The lake isn't far from here
 You will see it's easy as pie, just aim where you fish will jump and throw!
-Try to get a few ones, you'll quickly get the hang of it
+Try to get one, you'll quickly get the hang of it
 -> END
 
-=== AfterMinigame ===
+=== MinigameIntroRepeat ===
+You have one? Great, let's get some more fish!
+You know the idea now, try to catch a few
+-> END
+
+=== AfterMinigameSex2 ===
+-> END
+
+=== AfterMinigameSex1 ===
+-> END
+
+=== AfterMinigameSex0 ===
 Nice throw, you did great for your first time!
 Let's stop here for now, I want to show you something next
 Come on, follow me, it's a small detour but it'll be worth the walk!
