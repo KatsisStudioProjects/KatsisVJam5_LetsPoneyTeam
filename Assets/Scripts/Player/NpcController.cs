@@ -1,6 +1,7 @@
 ﻿using KatsisVJam.Fishing;
 using KatsisVJam.Poney;
 using KatsisVJam.Quest;
+using KatsisVJam.Story;
 using Sketch.VN;
 using Sketch.VN.InkleInk;
 using UnityEngine;
@@ -67,7 +68,17 @@ namespace KatsisVJam.Player
                 state["beforeMinigame"] = true;
                 state["haveMinigameReq"] = hasMinigameReq;
                 state["sexCount"] = _filledIndex;
-            }), onDone: () =>
+            }),
+            onTags: (name, content) =>
+            {
+                if (name == "text")
+                {
+                    if (content == "narration") StoryManager.Instance.SetTextNarration();
+                    else StoryManager.Instance.SetTextNormal();
+                    return true;
+                }
+                return false;
+            }, onDone: () =>
             {
                 firstMeet = false;
 

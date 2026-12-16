@@ -24,7 +24,7 @@ namespace KatsisVJam.World
         {
             if (VNManager.Instance.IsStoryOngoing)
             {
-                if (value.phase != InputActionPhase.Started) VNManager.Instance.DisplayNextDialogue();
+                if (value.phase == InputActionPhase.Started) VNManager.Instance.DisplayNextDialogue();
                 return;
             }
 

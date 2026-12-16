@@ -1,4 +1,5 @@
-﻿using UnityEngine;
+﻿using TMPro;
+using UnityEngine;
 using UnityEngine.UI;
 
 namespace KatsisVJam.Story
@@ -9,6 +10,9 @@ namespace KatsisVJam.Story
 
         [SerializeField]
         private Image _cg;
+
+        [SerializeField]
+        private TMP_Text _vnText;
 
         private void Awake()
         {
@@ -24,6 +28,18 @@ namespace KatsisVJam.Story
         public void HideCG()
         {
             _cg.gameObject.SetActive(false);
+        }
+
+        public void SetTextNarration()
+        {
+            _vnText.fontStyle = FontStyles.Italic;
+            _vnText.color = Color.darkGray;
+        }
+
+        public void SetTextNormal()
+        {
+            _vnText.fontStyle = FontStyles.Normal;
+            _vnText.color = Color.black;
         }
     }
 }

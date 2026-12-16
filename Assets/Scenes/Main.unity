@@ -3026,6 +3026,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KatsisVJam.Story.StoryManager
   _cg: {fileID: 1088771585}
+  _vnText: {fileID: 712560217}
 --- !u!114 &1569646077
 MonoBehaviour:
   m_ObjectHideFlags: 0

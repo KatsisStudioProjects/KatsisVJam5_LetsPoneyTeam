@@ -46,7 +46,7 @@ namespace KatsisVJam.Fishing
         private GameObject _fishCaught;
         #endregion SpearThrow
 
-        private int _fishLeft = 5;
+        private int _fishLeft = 1;
 
         private NpcController _npc;
 
@@ -96,8 +96,8 @@ namespace KatsisVJam.Fishing
                     {
                         if (_fishCaught != null)
                         {
-                            _fishCaught = null;
                             Destroy(_fishCaught);
+                            _fishCaught = null;
 
                             _fishLeft--;
                             _fishLeftText.text = _fishLeft.ToString();
@@ -117,6 +117,13 @@ namespace KatsisVJam.Fishing
                                         {
                                             if (content == "show") StoryManager.Instance.ShowCG(_npc.Info.CG);
                                             else StoryManager.Instance.HideCG();
+                                            return true;
+                                        }
+                                        else if (name == "text")
+                                        {
+                                            if (content == "narration") StoryManager.Instance.SetTextNarration();
+                                            else StoryManager.Instance.SetTextNormal();
+                                            return true;
                                         }
                                         return false;
                                     });

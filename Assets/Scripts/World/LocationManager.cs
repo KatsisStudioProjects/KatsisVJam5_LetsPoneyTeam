@@ -1,4 +1,5 @@
 ﻿using Ink.UnityIntegration;
+using KatsisVJam.Story;
 using Sketch.VN;
 using Sketch.VN.InkleInk;
 using UnityEngine;
@@ -26,7 +27,17 @@ namespace KatsisVJam.World
             VNManager.Instance.ShowStory(new InkStory(_forestStory, (state) =>
             {
                 state["isIntro"] = true;
-            }), onDone: () =>
+            }),
+            onTags: (name, content) =>
+            {
+                if (name == "text")
+                {
+                    if (content == "narration") StoryManager.Instance.SetTextNarration();
+                    else StoryManager.Instance.SetTextNormal();
+                    return true;
+                }
+                return false;
+            }, onDone: () =>
             {
                 _forestContainer.SetActive(false);
             });
@@ -38,7 +49,17 @@ namespace KatsisVJam.World
             VNManager.Instance.ShowStory(new InkStory(_forestStory, (state) =>
             {
                 state["isIntro"] = false;
-            }), onDone: () =>
+            }),
+            onTags: (name, content) =>
+            {
+                if (name == "text")
+                {
+                    if (content == "narration") StoryManager.Instance.SetTextNarration();
+                    else StoryManager.Instance.SetTextNormal();
+                    return true;
+                }
+                return false;
+            }, onDone: () =>
             {
                 _forestContainer.SetActive(false);
             });
