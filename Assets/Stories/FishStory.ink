@@ -46,17 +46,17 @@ You know the idea now, try to catch a few
 Nice throw, you did great for your first time!
 Let's stop here for now, I want to show you something next
 Come on, follow me, it's a small detour but it'll be worth the walk!
-You followed her a few dozen minutes, listening her speaking non-stop, before reaching a reaching a small clearing #text narration
+You followed her a few dozen minutes, listening her speaking about everything, before reaching a small clearing #text narration
 Ta-dah! This is usually where I come to have a bit of tranquility, come on, come sit! #text default
 She trotted a few meters before laying down on the grass #text narration
-This is a great place, nobody know it apart from Puff Nut! #text default
-As she continued speaking, her legs spread, you couldn't help yourself from throwing a look between them #text narration
-There, Swift Shot private parts were barely visible, half hidden between her thigh
-You tried to keep yourself from looking, but could feel your arousal slowly growing within you as she was continuying to speak without a care in the world
+This is a great place, nobody know about it from Puff! #text default
+As she continued speaking, you couldn't help looking toward her legs, slightly spreaded #text narration
+There, Swift Shot private parts were barely visible, half hidden behind her thigh
+You tried to keep yourself from looking, but you could feel your arousal slowly rising within you as she was speaking without a care in the world
 But after a few instants you realized that Swift Shot had stop speaking, a lewd smile on her face, looking at your throbbing boner
 Before you had time to say anything, she was already on you
-Found something at your taste? #text default
-Swift Shot was locking her eyes into yours while slowly rubbing herself against yourself #text narration #cg show
+Saw something at your taste? #text default
+Swift Shot  was locking her eyes into yours while slowly rubbing herself on you #text narration #cg show
 Let me take the lead #text default
 As she said that, she placed herself on her you are started pushing yourself inside her #text narration
 Ngh- You're bigger than Puff- #text default
