@@ -54,25 +54,25 @@ As she continued speaking, you couldn't help looking toward her legs, slightly s
 There, Swift Shot private parts were barely visible, half hidden behind her thigh
 You tried to keep yourself from looking, but you could feel your arousal slowly rising within you as she was speaking without a care in the world
 But after a few instants you realized that Swift Shot had stop speaking, a lewd smile on her face, looking at your throbbing boner
-Before you had time to say anything, she was already on you
 Saw something at your taste? #text default
-Swift Shot  was locking her eyes into yours while slowly rubbing herself on you #text narration #cg show
-Let me take the lead #text default
-As she said that, she placed herself on her you are started pushing yourself inside her #text narration
+Before you had time to say anything, she was already on you, slowly rubbing herself on you #text narration #cg show
+I hope you don't mind me taking the lead #text default
+And as she said that, she moved your penis toward her entrance, slowly pushing yourself inside her #text narration
 Ngh- You're bigger than Puff- #text default
-As you started speaking, Swift Shot pushed her body against her, locking her tongue with yours #text narration
+As you tried to answer, Swift Shot pushed her body against yours, locking both of your tongues #text narration
 And as she was exploring every nook of your mouth, she started moving up and down
-She continue moving, with more and more assurance and as she was done kissing you, she was back to her full confidence
-So, ahn- How is that? #text default
-Not letting time to answer, she started moving even more forcefully, never removing her eyes from yours #text narration
-After a bit her rhythm became more erratic, her voice more ragged, and as you felt yourself building inside you, you saw her grinning at you
-Come on, I feel you getting close, fill my inside! #text default
-And as to let you no choice she began to move even more violently until your mind flashed, you started feeling the power of the gem as you emptied yourself inside her #text narration
-As Swift Shot was cumming, something felt different, as if for a bit she was not really herself for a bit
+First slowly, then with more and more assurance and as she was done kissing you, she was back to her full confidence
+So, ahn- How is that? Not bad isn't it? #text default
+Not letting time to answer, she started moving even more forcefully, her eyes full of confidence locked into yours #text narration
+After a bit her movements became more erratic, her voice more ragged, and as you felt something building inside you, you saw her grinning
+Come on, just let it go, fill my inside! #text default
+And as to let you no choice she began to move even more violently until your mind flashed as you started feeling the power of the gem, you emptied yourself inside her at the same time #text narration
+As Swift Shot was cumming, something felt different, as if for a bit she was not really herself
 But after a bit, the light in her eyes came back #cg hide
+She took a few seconds to recover and then, as it was nothing, stand back on the ground
 Phew, that sure was something! We should get back before it get too late #text default
 If you find another stick don't hesitate to come back for more fishing, reward included of course!
-You joyfully went back to the village, listening to Swift Shot speaking about all and nothing, once there she gave you a little peck and slowly trotted toward her house #text narration
+You cheerfully went back to the village, listening to Swift Shot speaking about all and nothing, once there she gave you a little peck and slowly trotted toward her house #text narration
 -> END
 
 === Meet ===
