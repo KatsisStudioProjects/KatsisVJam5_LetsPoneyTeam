@@ -34,7 +34,7 @@ namespace KatsisVJam.Story
         public void SetTextNarration()
         {
             _vnText.fontStyle = FontStyles.Italic;
-            _vnText.color = new(.9f, .9f, .9f);
+            _vnText.color = new(.1f, .1f, .1f);
         }
 
         public void SetTextNormal()
