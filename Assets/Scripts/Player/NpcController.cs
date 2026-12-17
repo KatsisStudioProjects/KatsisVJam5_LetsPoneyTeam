@@ -2,6 +2,7 @@
 using KatsisVJam.Poney;
 using KatsisVJam.Quest;
 using KatsisVJam.Story;
+using NUnit.Framework.Interfaces;
 using Sketch.VN;
 using Sketch.VN.InkleInk;
 using UnityEngine;
@@ -57,6 +58,24 @@ namespace KatsisVJam.Player
             base.Start();
 
             QuestManager.Instance.RegisterQuest(this);
+            DayManager.Instance.OnDayChange.AddListener(CheckDay);
+            CheckDay();
+        }
+
+        private void CheckDay()
+        {
+            // Hardcoded, should be good enough for the jam
+            var day = DayManager.Instance.CurrentDay;
+            if (day % 2 == 0)
+            {
+                if (_info.Quest == QuestType.Stick) gameObject.SetActive(true);
+                else if (_info.Quest == QuestType.Cigarette) gameObject.SetActive(false);
+            }
+            else
+            {
+                if (_info.Quest == QuestType.Stick) gameObject.SetActive(false);
+                else if (_info.Quest == QuestType.Cigarette) gameObject.SetActive(true);
+            }
         }
 
         public void CumInside()
@@ -66,6 +85,7 @@ namespace KatsisVJam.Player
             _eyesSprite.sprite = _info.Eyes[FilledIndex];
 
             QuestManager.Instance.ResetQuestProgress(_info.Quest);
+            DayManager.Instance.CurrentDay++;
         }
 
         public void Speak()

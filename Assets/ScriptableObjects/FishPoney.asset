@@ -39,6 +39,7 @@ MonoBehaviour:
   QuestItemDenySentence: A nice piece of wood
   CG: {fileID: 21300000, guid: f4db1d2e709cbbf41b8bf674cb013fb0, type: 3}
   Bellies:
-  - {fileID: 21300000, guid: c29aad36aab3480439e071521234b3a7, type: 3}
+  - {fileID: 21300000, guid: daaa522a6dd63c04284020aefc274095, type: 3}
   - {fileID: 21300000, guid: 4a0cdcd279b82b541a88b6ad79887950, type: 3}
+  - {fileID: 21300000, guid: c29aad36aab3480439e071521234b3a7, type: 3}
   - {fileID: 21300000, guid: e7891ed04e793884cb66975fed544661, type: 3}
