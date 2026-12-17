@@ -2,7 +2,6 @@
 using KatsisVJam.Poney;
 using KatsisVJam.Quest;
 using KatsisVJam.Story;
-using NUnit.Framework.Interfaces;
 using Sketch.VN;
 using Sketch.VN.InkleInk;
 using UnityEngine;

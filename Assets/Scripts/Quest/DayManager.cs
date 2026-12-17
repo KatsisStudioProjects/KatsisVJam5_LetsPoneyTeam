@@ -14,7 +14,7 @@ namespace KatsisVJam.Quest
         {
             set
             {
-                CurrentDay = value;
+                _currentDay = value;
                 OnDayChange?.Invoke();
             }
             get => _currentDay;

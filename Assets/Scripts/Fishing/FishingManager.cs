@@ -164,7 +164,7 @@ namespace KatsisVJam.Fishing
             var fish = go.GetComponent<Fish>();
             var angle = Random.Range(Mathf.PI / 4f, (Mathf.PI / 4f) + (Mathf.PI / 8f));
             fish.FallSpeed = Random.Range(3f, 8f);
-            fish.Dir = new Vector2(Mathf.Cos(angle) * (isLeft ? 1f : -1f), Mathf.Sin(angle)) * Random.Range(10f, 20f);
+            fish.Dir = new Vector2(Mathf.Cos(angle) * (isLeft ? 1f : -1f), Mathf.Sin(angle)) * Random.Range(15f, 20f);
         }
 
         public void ThrowSpear()
