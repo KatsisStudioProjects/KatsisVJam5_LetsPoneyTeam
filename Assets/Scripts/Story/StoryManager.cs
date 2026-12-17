@@ -21,15 +21,17 @@ namespace KatsisVJam.Story
             _cgTop.gameObject.SetActive(false);
         }
 
-        public void ShowCG(Sprite sprite)
+        public void ShowCG(Sprite sprite, Sprite top)
         {
             _cg.gameObject.SetActive(true);
             _cg.sprite = sprite;
+            _cgTop.gameObject.SetActive(true);
         }
 
         public void HideCG()
         {
             _cg.gameObject.SetActive(false);
+            _cgTop.gameObject.SetActive(false);
         }
 
         public void SetTextNarration()

@@ -4,7 +4,7 @@ VAR isIntro = true
 {
     - isIntro:
         -> Intro
-    - has_poney == 1
+    - has_poney == 1:
         -> EatPoney1
     - else:
         -> NothingNew

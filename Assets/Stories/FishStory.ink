@@ -47,7 +47,7 @@ She continued to move faster and faster, stronger and stronger, never getting en
 It didn't take long for her to cum, but she kept moving, seemingly exausted, as if this was her only duty
 The impact of her body against yours was no longer the one of pleasure, but neither of you could stop, the gem wouldn't let you
 And after some more effort, it finally started lighting up and heat raised inside you
-You could feel yourself spurting even more than before, her belly expanding as she let a cry of pleasure
+You could feel yourself spurting even more than before, her belly expanding as she let a cry of pleasure #cg cum
 She then felt on you, her eyes on a daze #cg hide
 You waited a few minutes, but she didn't seem decided to move
 * [Are you okay? Should we go?]
@@ -72,7 +72,7 @@ I have been craving this so much #text default
 Moans filled the air as Swift Shot was grinding on you, her body rearing up under the pleasure #text narration
 You could slowly feel the gem beginning to shine as something was building inside you
 Until suddenly, it flashed even brighter than before as you lost all control of yourself
-Her eyes turned white as cum filled her insides
+Her eyes turned white as cum filled her insides #cg cum
 She felt on your body, panting, her eyes entranced
 I feel so full... #text default
 She stayed a few minutes laying on you before struggling to stand up, wobbling a bit before speaking #text narration #cg hide
@@ -103,8 +103,7 @@ First slowly, then with more and more assurance and as she was done kissing you,
 So, ahn- How is that? Not bad isn't it? #text default
 Not letting time to answer, she started moving even more forcefully, her eyes full of confidence locked into yours #text narration
 After a bit her movements became more erratic, her voice more ragged, and as you felt something building inside you, you saw her grinning
-Come on, just let it go, fill my inside! #text default
-And as to let you no choice she began to move even more violently until your mind flashed as you started feeling the power of the gem, you emptied yourself inside her at the same time #text narration
+And as to let you no choice she began to move even more violently until your mind flashed as you started feeling the power of the gem, you emptied yourself inside her at the same time #cg cum
 As Swift Shot was cumming, something felt different, as if for a bit she was not really herself
 But after a bit, the light in her eyes came back #cg hide
 She took a few seconds to recover and then, as it was nothing, stand back on the ground
