@@ -38,31 +38,31 @@ You know the idea now, try to catch a few
 
 === AfterMinigameSex2 ===
 As you were still trying to catch a fish, Swift Shot jumped onto you #text narration
-I can't wait anymore, come inside me already #text default
-Not waiting for an answer, she started rubbing herself, spreading herself on you #text narration
+I can't wait anymore, put yourself inside me #text default
+Not waiting for an answer, she pushed you on the floor and started rubbing herself, spreading her dampness on your body #text narration
+
 -> END
 
 === AfterMinigameSex1 ===
 You're nearly a pro, now!
-I have been expecting this you know, both the fishing and what come after
+I have been expecting this you know, both the fishing... and what come after
 As she turned her back on you, she raised her leg, giving you a glimpse of her impatiance #text narration
 The walk to the clearing was hasty and as soon as you arrived, Swift Shot was already on you
-I have been so pent up since our last time #text default
-As she pushed you on the floor, her snout was already between your legs #text narration
-I have been talking about you to Puff you know, I'm sure she would also very enjoy spending time with you #text default
-Swift Shot started licking your sheath, running her tongue inside as you slowly grew inside her mouth #text narration #cg show
-Once fully grown, she looked at you, satisfied, before climbing on top
+I have been so pent up since our last time, you know #text default
+She pushed you on the floor, her snout already between your legs #text narration
+I have been talking about you to Puff, I'm sure she would also very enjoy spending time with you #text default
+Swift Shot started licking your sheath, running her tongue around as you slowly grew inside her mouth #text narration #cg show
+Once fully grown, she gave you a satisfying look, before climbing on top on your body
 After positionning herself she stared in your eyes with a grinned and pushed herself down
-Moans filled the clearing as Swift Shot wasn't letting you a moment of respite, her body rearing up under the pleasure
+Moans filled the air as Swift Shot was grinding on you, her body rearing up under the pleasure
 You could slowly feel the gem beginning to shine as something was building inside you
-Suddenly, you lost all control of yourself as the gem flashed even brighter than before
-As you emptied yourself inside Swift Shot, you could see her eyes turning white as a belly slowly filled with your cum
+Until suddenly, it flashed even brighter than before as you lost all control of yourself
+Her eyes turned white as cum filled her insides
 She felt on your body, panting, her eyes entranced
-I am so full, feels so good #text default
-She stayed a few minutes laying on you before struggling to stand up #text narration
-She wobbled for a bit before speaking
+I feel so full... #text default
+She stayed a few minutes laying on you before struggling to stand up, wobbling a bit before speaking #text narration
 We should go back to the village, I can barely stand #text default
-But you will come back right? To fish with me, and then to fill me up even more
+But you will come back right? To fish with me, and then to fill me even more
 -> END
 
 === AfterMinigameSex0 ===
