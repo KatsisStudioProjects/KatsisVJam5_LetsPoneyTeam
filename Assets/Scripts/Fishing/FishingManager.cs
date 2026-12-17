@@ -112,7 +112,6 @@ namespace KatsisVJam.Fishing
                                 }),
                                     onDone: () =>
                                     {
-                                        _npc.CumInside();
                                         _container.SetActive(false);
                                         _canThrow = true;
                                     },
@@ -121,7 +120,11 @@ namespace KatsisVJam.Fishing
                                         if (name == "cg")
                                         {
                                             if (content == "show") StoryManager.Instance.ShowCG(_npc.Info.CG, _npc.Info.Bellies[_npc.FilledIndex]);
-                                            else if (content == "cum") StoryManager.Instance.ShowCG(_npc.Info.CG, _npc.Info.Bellies[_npc.FilledIndex + 1]);
+                                            else if (content == "cum")
+                                            {
+                                                StoryManager.Instance.ShowCG(_npc.Info.CG, _npc.Info.Bellies[_npc.FilledIndex + 1]);
+                                                _npc.CumInside();
+                                            }
                                             else if (content == "hide") StoryManager.Instance.HideCG();
                                             return true;
                                         }

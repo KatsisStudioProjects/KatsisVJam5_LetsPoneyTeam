@@ -25,8 +25,8 @@ namespace KatsisVJam.Story
         {
             _cg.gameObject.SetActive(true);
             _cg.sprite = sprite;
-            _cgTop.gameObject.SetActive(true);
-            _cgTop.sprite = top;
+            _cgTop.gameObject.SetActive(top != null);
+            if (top != null) _cgTop.sprite = top;
         }
 
         public void HideCG()

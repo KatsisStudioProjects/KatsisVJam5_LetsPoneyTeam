@@ -99,7 +99,17 @@ namespace KatsisVJam.Player
             }),
             onTags: (name, content) =>
             {
-                if (name == "text")
+                if (name == "cg") // Hardcoded for Puff,, Swift Shot use the one in FishingManager
+                {
+                    if (content == "show") StoryManager.Instance.ShowCG(Info.CG, null);
+                    else if (content == "cum")
+                    {
+                        CumInside();
+                    }
+                    else if (content == "hide") StoryManager.Instance.HideCG();
+                    return true;
+                }
+                else if (name == "text")
                 {
                     if (content == "narration") StoryManager.Instance.SetTextNarration();
                     else StoryManager.Instance.SetTextNormal();
