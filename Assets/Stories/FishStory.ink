@@ -39,8 +39,22 @@ You know the idea now, try to catch a few
 === AfterMinigameSex2 ===
 As you were still trying to catch a fish, Swift Shot jumped onto you #text narration
 I can't wait anymore, put yourself inside me #text default
-Not waiting for an answer, she pushed you on the floor and started rubbing herself, spreading her dampness on your body #text narration
-
+Not waiting for an answer, she pushed you on the floor and started rubbing herself, spreading her dampness on your body #text narration #cg show
+Her belly was still full from last time, rubbing against your belly as Swift Shot seemed to look at a point far behind you
+As soon as your erection started poking her body, Swift Shot climed on it, barely acknowledging it
+As she started moving, you could barely see a trace of concience left in her eyes, droll falling from her mouth as she tried to speak incoherently
+She continued to move faster and faster, stronger and stronger, never getting enough of it
+It didn't take long for her to cum, but she kept moving, seemingly exausted, as if this was her only duty
+The impact of her body against yours was no longer the one of pleasure, but neither of you could stop, the gem wouldn't let you
+And after some more effort, it finally started lighting up and heat raised inside you
+You could feel yourself spurting even more than before, her belly expanding as she let a cry of pleasure
+She then felt on you, her eyes on a daze #cg hide
+You waited a few minutes, but she didn't seem decided to move
+* [Are you okay? Should we go?]
+Her voice was bland, expressionless as she answered
+Yes of course, thank you for filling me with your cum #text default
+She slowly standed up, moving her body with difficulty before staring at you #text narration
+(She seems totally hypnotized, I should bring her to the forest)
 -> END
 
 === AfterMinigameSex1 ===
@@ -54,15 +68,16 @@ I have been talking about you to Puff, I'm sure she would also very enjoy spendi
 Swift Shot started licking your sheath, running her tongue around as you slowly grew inside her mouth #text narration #cg show
 Once fully grown, she gave you a satisfying look, before climbing on top on your body
 After positionning herself she stared in your eyes with a grinned and pushed herself down
-Moans filled the air as Swift Shot was grinding on you, her body rearing up under the pleasure
+I have been craving this so much #text default
+Moans filled the air as Swift Shot was grinding on you, her body rearing up under the pleasure #text narration
 You could slowly feel the gem beginning to shine as something was building inside you
 Until suddenly, it flashed even brighter than before as you lost all control of yourself
 Her eyes turned white as cum filled her insides
 She felt on your body, panting, her eyes entranced
 I feel so full... #text default
-She stayed a few minutes laying on you before struggling to stand up, wobbling a bit before speaking #text narration
+She stayed a few minutes laying on you before struggling to stand up, wobbling a bit before speaking #text narration #cg hide
 We should go back to the village, I can barely stand #text default
-But you will come back right? To fish with me, and then to fill me even more
+But you will come back right? But also impregnate Puff, fill her like you filled me
 -> END
 
 === AfterMinigameSex0 ===

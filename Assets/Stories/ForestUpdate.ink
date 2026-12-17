@@ -1,11 +1,23 @@
-VAR poney_id = -1
+VAR has_poney = 0
 VAR isIntro = true
 
-{ isIntro:
+{
+    - isIntro:
         -> Intro
+    - has_poney == 1
+        -> EatPoney1
     - else:
         -> NothingNew
 }
+
+=== EatPoney1 ===
+Such a charming submissive poney you're bringing me here, what is your name my little?
+Swift Shot was looking ahead, not reacting the slighest #text narration
+- [She is named Swift Shot]
+A shiver of pleasure went through Swift Shot body as you said her name #text default
+She did a few steps toward Dainty Trance, whom suddenly opened her mouth wide, wider than you could ever expect her to
+TODO
+-> END
 
 === Intro ===
 Oh my, what a charming-looking poney you are, what is your name, little one
@@ -26,5 +38,5 @@ You will then bring them back to me, now go
 -> END
 
 === NothingNew ===
-Sentence before player go back to village
+TODO: sentences depending of progress
 -> END
