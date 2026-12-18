@@ -12,6 +12,8 @@ namespace KatsisVJam.Player
 
         public static PlayerController Instance { private set; get; }
 
+        protected override float Speed => 5f;
+
         [SerializeField]
         private TextDisplay _quickInfo;
 

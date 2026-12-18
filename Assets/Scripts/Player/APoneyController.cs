@@ -7,7 +7,7 @@ namespace KatsisVJam.Player
     {
         protected abstract SpriteRenderer[] Renderers { get; }
 
-        private const float Speed = 5f;
+        protected abstract float Speed { get; }
 
         private Rigidbody2D _rb;
         private Animator _anim;

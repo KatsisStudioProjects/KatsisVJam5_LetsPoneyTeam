@@ -27,6 +27,8 @@ namespace KatsisVJam.Player
 
         public bool IsHypnotised => FilledIndex >= 4;
 
+        protected override float Speed => 2f;
+
         public bool FirstMeet { private set; get; } = true;
 
         protected override void Awake()
@@ -84,7 +86,6 @@ namespace KatsisVJam.Player
                 x: _moveArea.transform.position.x + _moveArea.offset.x + Random.Range(-xHalf, xHalf),
                 y: _moveArea.transform.position.y + _moveArea.offset.y + Random.Range(-yHalf, yHalf)
             );
-            Debug.Log($"{name} is going to {p}");
             GoTo(p, null);
         }
 
