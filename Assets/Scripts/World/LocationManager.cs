@@ -17,6 +17,10 @@ namespace KatsisVJam.World
         [SerializeField]
         private InkFile _forestStory;
 
+        public GameObject FollowingPoney { set; get; }
+
+        private int _poneyCount = 0;
+
         private void Awake()
         {
             Instance = this;
@@ -46,12 +50,21 @@ namespace KatsisVJam.World
 
         public void GoInForest()
         {
+            var isBringingPony = FollowingPoney != null;
+
+            if (FollowingPoney != null)
+            {
+                _poneyCount++;
+                Destroy(FollowingPoney);
+                FollowingPoney = null;
+            }
+
             _forestContainer.SetActive(true);
             VNManager.Instance.ShowStory(new InkStory(_forestStory, (state) =>
             {
                 state["isIntro"] = false;
                 state["day"] = DayManager.Instance.CurrentDay;
-                state["has_poney"] = 0; // TODO: change when someone is with the player
+                state["has_poney"] = isBringingPony ? _poneyCount : 0;
             }),
             onTags: (name, content) =>
             {

@@ -2,6 +2,7 @@
 using KatsisVJam.Poney;
 using KatsisVJam.Quest;
 using KatsisVJam.Story;
+using KatsisVJam.World;
 using Sketch.VN;
 using Sketch.VN.InkleInk;
 using UnityEngine;
@@ -116,6 +117,7 @@ namespace KatsisVJam.Player
             if (true)
             {
                 FollowTarget(PlayerController.Instance.transform);
+                LocationManager.Instance.FollowingPoney = gameObject;
             }
             else
             {

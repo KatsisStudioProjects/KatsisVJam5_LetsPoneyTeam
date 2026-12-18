@@ -4,7 +4,7 @@ VAR haveMinigameReq = false
 VAR sexCount = 0
 
 {
-    - isIntro:
+    - firstMeet:
         -> Intro
     - else:
         -> Deny
@@ -13,9 +13,12 @@ VAR sexCount = 0
 === Intro ===
 ...
 * [Hello, my name is Enchanting Charm, I'm new around here!]
+    -> Intro2
+
+=== Intro2 ===
 I'm Remedy, that gem on your body... I'm watching you
+-> END
 
 === Deny ===
 No, I'm good
-
 -> END
