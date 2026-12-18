@@ -37,5 +37,5 @@ MonoBehaviour:
   Quest: 2
   RequirementCount: 3
   QuestItemDenySentence: It's quite dirty around here
-  CG: {fileID: 0}
+  CG: {fileID: 21300000, guid: fb5ce10db6f376c4e90c96aef7e67825, type: 3}
   Bellies: []
