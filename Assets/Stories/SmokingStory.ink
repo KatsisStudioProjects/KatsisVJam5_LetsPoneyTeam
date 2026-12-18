@@ -49,7 +49,7 @@ I haven't been smoking since our last time but I can hardly focus now #text defa
 Swift Shot hasn't been herself too so... I was hoping you could take care of me
 Her precum was already leaking, staining the sofa #text narration
 As you went on top of her, Puff Nut breathing grew ragged, already impatient of what would come next
-The view of this lustful poney made quick effect on you and you soon grew to be ready, your penis stiff against her behind #cg show
+The view of this lustful pony made quick effect on you and you soon grew to be ready, your penis stiff against her behind #cg show
 You raised your hips and moved them in position
 Come on already, what are you waiting for #text default
 As you slided inside her, Puff Nut let a moan of relief #text narration

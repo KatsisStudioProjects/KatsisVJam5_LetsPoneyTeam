@@ -118,7 +118,7 @@ Heya! You're new around here aren't you?
 * [I'm from the east, my name is Enchanting Charm, nice to meet you!] -> Meet2
 
 === Meet2 ===
-Nice to meet you too, my name is Swift Shot, if you're looking for someone that know about fishes, I'm your poney!
+Nice to meet you too, my name is Swift Shot, if you're looking for someone that know about fishes, I'm your pony!
 Oh I know, would you like to come fish with me?
 * [Sure why n-] -> Meet3
 * [I don't real-] -> Meet3
