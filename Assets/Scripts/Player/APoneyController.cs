@@ -1,5 +1,6 @@
 ﻿using KatsisVJam.World;
 using UnityEngine;
+using static UnityEditor.PlayerSettings;
 
 namespace KatsisVJam.Player
 {
@@ -12,6 +13,8 @@ namespace KatsisVJam.Player
         private Rigidbody2D _rb;
         private Animator _anim;
         private Vector2? _movTarget;
+
+        private Transform _targetFollow;
 
         private static readonly int IsWalkingHash = Animator.StringToHash("IsWalking");
 
@@ -28,11 +31,30 @@ namespace KatsisVJam.Player
 
         protected virtual void FixedUpdate()
         {
-            if (_movTarget is { } tar && Vector2.Distance(transform.position, tar) < .1f)
+            if (_targetFollow)
+            {
+                if (Vector2.Distance(transform.position, _targetFollow.position) < 3f)
+                {
+                    _rb.linearVelocity = Vector2.zero;
+                    _anim.SetBool(IsWalkingHash, false);
+                }
+                else
+                {
+                    var dir = ((Vector2)_targetFollow.position - (Vector2)transform.position).normalized;
+                    transform.localScale = new Vector3(dir.x > 0f ? -1f : 1f, 1f, 1f);
+                    _rb.linearVelocity = dir * 5f;
+                    _anim.SetBool(IsWalkingHash, true);
+                }
+            }
+            else if (_movTarget is { } tar && Vector2.Distance(transform.position, tar) < .1f)
             {
                 ReachTarget();
+                _anim.SetBool(IsWalkingHash, false);
             }
-            _anim.SetBool(IsWalkingHash, _movTarget.HasValue);
+            else
+            {
+                _anim.SetBool(IsWalkingHash, _movTarget.HasValue);
+            }
         }
 
         public virtual void GoTo(Vector2 pos, ALocationTrigger location)
@@ -41,6 +63,11 @@ namespace KatsisVJam.Player
             _rb.linearVelocity = dir * Speed;
             transform.localScale = new Vector3(dir.x > 0f ? -1f : 1f, 1f, 1f);
             _movTarget = pos;
+        }
+
+        public void FollowTarget(Transform t)
+        {
+            _targetFollow = t;
         }
 
         public void Stop()

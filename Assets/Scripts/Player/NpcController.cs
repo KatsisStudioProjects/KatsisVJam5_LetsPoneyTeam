@@ -112,12 +112,20 @@ namespace KatsisVJam.Player
             _eyesSprite.sprite = _info.Eyes[FilledIndex];
 
             QuestManager.Instance.ResetQuestProgress(_info.Quest);
-            DayManager.Instance.CurrentDay++;
+
+            if (true)
+            {
+                FollowTarget(PlayerController.Instance.transform);
+            }
+            else
+            {
+                DayManager.Instance.CurrentDay++;
+            }
         }
 
         public void Speak()
         {
-            var hasMinigameReq = QuestManager.Instance.GetQuestProgress(_info.Quest) >= _info.RequirementCount;
+            var hasMinigameReq = _info.Quest != QuestType.None && QuestManager.Instance.GetQuestProgress(_info.Quest) >= _info.RequirementCount;
             VNManager.Instance.ShowStory(new InkStory(_info.Story, (state) =>
             {
                 state["firstMeet"] = FirstMeet;
