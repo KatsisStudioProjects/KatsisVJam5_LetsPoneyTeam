@@ -39,25 +39,23 @@ Help me clean around and I'll give you a reward okay?
 
 === AfterMinigameSex0 ===
 As you approched, Puff Nut was finishing her smoke #text narration
-You're back, I saw you running all around #text default
-As she let a small sight you noticed her looking far away, there behind a tree you noticed Swift Shot hiding away #text narration
-Shall we go inside my house? #text default
-Puff Nut didn't want for an answer, her house was quite simple, the living room consisting of just a sofa and a table
+You're back, was seeing you running all around #text default
+As she let a small sight you noticed her looking far away, there behind a tree Swift Shot is smiling at her, quickly hiding away once noticing your gaze #text narration
+Shall we go inside then? #text default
+Without waiting an answer, Puff Nut went inside your house. The insides were quite simple, the living room consisting of just a sofa and a table
 Feel free to sit anywhere, I'll bring water #text default
 You went to sit on the sofa, it was quite comfy but a lingering smell of smoke was hanging in the hair #text narration
-After a bit, Puff Nut came back with a tray, posing it in front of you before joining you on the sofa
-Swift Shot told me about you, sounds like you had quite some fun with her #text default
-She seamed a bit flustered, clearly avoiding your gaze #text narration
-As she rubs her legs, you noticed something growing under them
-Puff Nut, noticing your gaze, rolled to her side, revealing her fully erected penis
-You looked at her while she avoided your gaze, her face flushed
-You approched a bit closer to her, Puff Nut face in awe looking at your penis
-Wait, I'm not sure I can- #text default
-But before she had any time to protest, you were already on her #cg show #text narration
-Pinned against the sofa, you started rubbing your tip against her hole, wetting her entrance
-You slowly bit her ear as soft moans escaped her lips
-As precum started flowing from your tip, you slowly started to insert yourself inside her
-
+After a bit, Puff Nut came back with a tray, posing it in front of you before sitting down next to you
+Swift Shot told me about you, sounds like she really enjoy your company #text default
+She somehow seamed a bit flustered, clearly avoiding your gaze; and as you were looking down you noticed something growing under her legs #text narration
+Puff Nut didn't take long to notice your gaze and sheepingly rolled on her size, revealing her fully erected penis
+Her face was now beet red, Puff Nut struggling to articulate a full sentence
+You came for that right..? Swift Shot is usually the one leading so... #text default
+But as you standed up to get closer to her, Puff Nut suddenly went back on her belly #text narration
+Ah nevermind this is so embarrassing, maybe we can- #text default
+But before she had any time to protest, you were already on her, pushing her against the sofa #cg show #text narration
+Pinned against the sofa, you slowly positionned yourself while bitting her ear
+And as soft moans escaped her mouse, you started slowly pushing yourself inside her
 -> END
 
 === NothingNew ===
