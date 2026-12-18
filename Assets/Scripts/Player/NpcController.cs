@@ -26,8 +26,10 @@ namespace KatsisVJam.Player
 
         public bool FirstMeet { private set; get; } = true;
 
-        private void Awake()
+        protected override void Awake()
         {
+            base.Awake();
+
             _renderers = new SpriteRenderer[]
             {
                 _bodySprite,
