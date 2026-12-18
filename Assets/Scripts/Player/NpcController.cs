@@ -117,7 +117,7 @@ namespace KatsisVJam.Player
             if (true)
             {
                 FollowTarget(PlayerController.Instance.transform);
-                LocationManager.Instance.FollowingPoney = gameObject;
+                LocationManager.Instance.FollowingPoney = this;
             }
             else
             {

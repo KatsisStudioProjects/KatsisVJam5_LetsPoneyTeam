@@ -1,4 +1,5 @@
 ﻿using Ink.UnityIntegration;
+using KatsisVJam.Player;
 using KatsisVJam.Quest;
 using KatsisVJam.Story;
 using Sketch.VN;
@@ -17,7 +18,7 @@ namespace KatsisVJam.World
         [SerializeField]
         private InkFile _forestStory;
 
-        public GameObject FollowingPoney { set; get; }
+        public APoneyController FollowingPoney { set; get; }
 
         private int _poneyCount = 0;
 
@@ -55,6 +56,7 @@ namespace KatsisVJam.World
             if (FollowingPoney != null)
             {
                 _poneyCount++;
+                PoneyManager.Instance.Unregister(FollowingPoney);
                 Destroy(FollowingPoney);
                 FollowingPoney = null;
             }

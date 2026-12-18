@@ -38,5 +38,11 @@ namespace KatsisVJam.Player
         {
             _ponies.Add(poney);
         }
+
+
+        public void Unregister(APoneyController poney)
+        {
+            _ponies.Remove(poney);
+        }
     }
 }
