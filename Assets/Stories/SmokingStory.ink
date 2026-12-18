@@ -75,27 +75,26 @@ Swift Shot told me about you, sounds like she really enjoy your company #text de
 She somehow seamed a bit flustered, clearly avoiding your gaze; and as you were looking down you noticed something growing under her legs #text narration
 Puff Nut didn't take long to notice your gaze and sheepingly rolled on her size, revealing her fully erected penis
 Her face was now beet red, Puff Nut struggling to articulate a full sentence
-You came for that right..? Swift Shot is usually the one leading so... #text default
-But as you standed up to get closer to her, Puff Nut suddenly went back on her belly #text narration
+Y-you came for that right..? Swift Shot is usually the one leading so... #text default
+As you approched, Puff Nut suddenly moved back on her belly #text narration
 Ah nevermind this is so embarrassing, maybe we can- #text default
 But before she had any time to protest, you were already on her, pushing her against the sofa #cg show #text narration
-Pinned against the sofa, you slowly positionned yourself while bitting her ear
-And as soft moans escaped her mouse, you started slowly pushing yourself inside her
-Puff Nut was apparently struggling with the new found sensation, panting while swinging her wings, and as you decided to let her rest a bit she exclaimed
-No, don't stop, push harder inside me! #text default
-Reassuring your position on top of her, you continued pushing yourself, until you finally reached her deepest point #text narration
-Once there you slowly moved your pelvis up then suddenly slammed it down against hers
-A long moan escaped her mouth as you slowly repeatted the operation, first slowly, then with more vigor, the sounds of your bodies colling barely hiding her voice
+You slowly positionned yourself while bitting her ear and as soft moans escaped her mouth, you started pushing yourself inside her
+Puff Nut was apparently struggling with the new found sensation, swinging her wings in all directions, and as you stopped to let her rest a bit she exclaimed
+No, don't stop! #text default
+Reassuring your position on top of her, you continued making you way in, until you finally reached her deepest point #text narration
+Once there you slowly moved your pelvis up then suddenly slammed it down
+A long moan escaped her mouth as you slowly repeatted the operation, first slowly, then with more vigor, the sounds of your bodies colliding barely hiding her voice
 Puff Nut was spreaded on the sofa, unable to move as you continued pushing against her
 As you continue, you started feeling something building up inside you, as the gem started slowly glowing
 You started moving more strongly, Puff Nut moans increasing in intensity
 Until suddenly you felt something coming inside of you, you raised your pelvis one final time before pushing yourself all the way inside her
-You filled her inside as Puff Nut ejaculated behind you on the sofa, before letting your body fall on hers #cg cum
-You then slowly removed herself from her, letting cum drip on her body, Puff Nut took a few minutes before she finally sat back #cg hide
+You filled her inside as Puff Nut ejaculated on the sofa behind you, before letting your body fall on hers #cg cum
+After a few instants, you slowly removed herself, letting cum drip on her body. Puff Nut took a few minutes before she finally sat back #cg hide
 Swift Shot is intense but you are something else #text default
 She slowly wobbled toward the table where she grabbed a smoke #text narration
-She hesitated a bit, still panting but finally decided against it
-Maybe I need to slow down a bit on that if I want to keep up with both of you, after all #text default
+She hesitated a bit, still exhausted, but finally decided against it
+Maybe I need to slow down a bit on that if I want to keep up with both of you #text default
 -> END
 
 === NothingNew ===
