@@ -165,7 +165,7 @@ namespace KatsisVJam.Fishing
             go.transform.localScale = new Vector3(go.transform.localScale.x * (isLeft ? -1f : 1f), go.transform.localScale.y, go.transform.localScale.z);
 
             var fish = go.GetComponent<Fish>();
-            var angle = Random.Range(Mathf.PI / 4f, (Mathf.PI / 4f) + (Mathf.PI / 8f));
+            var angle = Random.Range((Mathf.PI / 4f) + (Mathf.PI / 16f), (Mathf.PI / 4f) + (Mathf.PI / 8f));
             fish.FallSpeed = Random.Range(3f, 8f);
             fish.Dir = new Vector2(Mathf.Cos(angle) * (isLeft ? 1f : -1f), Mathf.Sin(angle)) * Random.Range(15f, 20f);
         }

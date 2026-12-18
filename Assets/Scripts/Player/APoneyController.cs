@@ -43,10 +43,15 @@ namespace KatsisVJam.Player
             _movTarget = pos;
         }
 
-        protected virtual void ReachTarget()
+        public void Stop()
         {
             _rb.linearVelocity = Vector2.zero;
             _movTarget = null;
+        }
+
+        protected virtual void ReachTarget()
+        {
+            Stop();
         }
 
         public void ApplyLayer(int value)

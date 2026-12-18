@@ -17,6 +17,9 @@ namespace KatsisVJam.Player
         [SerializeField]
         private SpriteRenderer _bodySprite, _eyesSprite, _legsFIdle, _legsFWalk1, _legsFWalk2, _legsBIdle, _legsBWalk1, _legsBWalk2, _front;
 
+        [SerializeField]
+        private BoxCollider2D _moveArea;
+
         private SpriteRenderer[] _renderers;
         protected override SpriteRenderer[] Renderers => _renderers;
 
@@ -52,6 +55,8 @@ namespace KatsisVJam.Player
             _legsBWalk2.sprite = _info.BWalk2;
             if (_info.BodyTop == null) _front.gameObject.SetActive(false);
             else _front.sprite = _info.BodyTop;
+
+            MoveRandomly();
         }
 
         protected override void Start()
@@ -61,6 +66,22 @@ namespace KatsisVJam.Player
             QuestManager.Instance.RegisterQuest(this);
             DayManager.Instance.OnDayChange.AddListener(CheckDay);
             CheckDay();
+        }
+
+        protected override void ReachTarget()
+        {
+            base.ReachTarget();
+
+            MoveRandomly();
+        }
+
+        public void MoveRandomly()
+        {
+            var p = new Vector2(
+                x: _moveArea.transform.position.x + _moveArea.offset.x + Random.Range(0f, _moveArea.size.x),
+                y: _moveArea.transform.position.y + _moveArea.offset.y + Random.Range(0f, _moveArea.size.y)
+            );
+            GoTo(p, null);
         }
 
         private void CheckDay()
@@ -123,6 +144,7 @@ namespace KatsisVJam.Player
                 FirstMeet = false;
 
                 if (hasMinigameReq) FishingManager.Instance.StartMinigame(this);
+                else MoveRandomly();
             });
         }
     }

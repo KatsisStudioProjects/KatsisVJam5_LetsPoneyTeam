@@ -43,6 +43,11 @@ namespace KatsisVJam.Player
 
             _location = location;
             _quickInfo.ToDisplay = string.Empty;
+
+            if (location != null && location.CompareTag("NPC"))
+            {
+                location.GetComponent<NpcController>().Stop();
+            }
         }
 
         public void ShowQuickInfo(string text)

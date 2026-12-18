@@ -2267,6 +2267,10 @@ PrefabInstance:
       propertyPath: _info
       value: 
       objectReference: {fileID: 11400000, guid: 4e2ae6b296ed7eb4999e3798c19b7174, type: 2}
+    - target: {fileID: 6860761704252055428, guid: 8000d895413fc424d8213008a7670f7d, type: 3}
+      propertyPath: _moveArea
+      value: 
+      objectReference: {fileID: 670402570}
     - target: {fileID: 8667465710883818894, guid: 8000d895413fc424d8213008a7670f7d, type: 3}
       propertyPath: m_IsTrigger
       value: 1
@@ -2577,6 +2581,10 @@ PrefabInstance:
       propertyPath: _info
       value: 
       objectReference: {fileID: 11400000, guid: f65d775bfe6fccb4f8a2e8152f18245d, type: 2}
+    - target: {fileID: 6860761704252055428, guid: 8000d895413fc424d8213008a7670f7d, type: 3}
+      propertyPath: _moveArea
+      value: 
+      objectReference: {fileID: 670402570}
     - target: {fileID: 8667465710883818894, guid: 8000d895413fc424d8213008a7670f7d, type: 3}
       propertyPath: m_IsTrigger
       value: 1
@@ -4124,7 +4132,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::KatsisVJam.Player.PlayerController
   _bodySprite:
   - {fileID: 729432325}
-  _speed: 5
   _quickInfo: {fileID: 1431764984}
 --- !u!50 &2005388827
 Rigidbody2D:
@@ -4696,6 +4703,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: FishNPC
       objectReference: {fileID: 0}
+    - target: {fileID: 6860761704252055428, guid: 8000d895413fc424d8213008a7670f7d, type: 3}
+      propertyPath: _moveArea
+      value: 
+      objectReference: {fileID: 670402570}
     - target: {fileID: 8667465710883818894, guid: 8000d895413fc424d8213008a7670f7d, type: 3}
       propertyPath: m_IsTrigger
       value: 1
