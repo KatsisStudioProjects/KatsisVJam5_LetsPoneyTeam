@@ -1,4 +1,5 @@
 ﻿using Ink.UnityIntegration;
+using KatsisVJam.Quest;
 using KatsisVJam.Story;
 using Sketch.VN;
 using Sketch.VN.InkleInk;
@@ -49,6 +50,8 @@ namespace KatsisVJam.World
             VNManager.Instance.ShowStory(new InkStory(_forestStory, (state) =>
             {
                 state["isIntro"] = false;
+                state["day"] = DayManager.Instance.CurrentDay;
+                state["has_poney"] = 0; // TODO: change when someone is with the player
             }),
             onTags: (name, content) =>
             {

@@ -1,11 +1,16 @@
 VAR has_poney = 0
 VAR isIntro = true
+VAR day = 0
 
 {
     - isIntro:
         -> Intro
     - has_poney == 1:
         -> EatPoney1
+    - day == 0:
+        -> NothingNewDay0
+    - day == 1:
+        -> NothingNewDay1
     - else:
         -> NothingNew
 }
@@ -37,6 +42,16 @@ Just go back to your village and get close to a few poneys, once you had your wa
 You will then bring them back to me, now go
 -> END
 
+=== NothingNewDay0 ===
+Already back? Listen, I will be clear, just go speak with the others you meet, listen to what they want, befriend them
+Once you are alone, use what you have between your legs, the gem I gave you will do the rest
+-> END
+
+=== NothingNewDay1 ===
+I can feel the gem got activated, its power harnessed
+Continue this way, it will get stronger and stronger each time you use it
+-> END
+
 === NothingNew ===
-TODO: sentences depending of progress
+We are getting there, continue using the gem then bring me back the poneys
 -> END
