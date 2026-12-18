@@ -77,10 +77,14 @@ namespace KatsisVJam.Player
 
         public void MoveRandomly()
         {
+            var xHalf = _moveArea.size.x / 2f;
+            var yHalf = _moveArea.size.y / 2f;
+
             var p = new Vector2(
-                x: _moveArea.transform.position.x + _moveArea.offset.x + Random.Range(0f, _moveArea.size.x),
-                y: _moveArea.transform.position.y + _moveArea.offset.y + Random.Range(0f, _moveArea.size.y)
+                x: _moveArea.transform.position.x + _moveArea.offset.x + Random.Range(-xHalf, xHalf),
+                y: _moveArea.transform.position.y + _moveArea.offset.y + Random.Range(-yHalf, yHalf)
             );
+            Debug.Log($"{name} is going to {p}");
             GoTo(p, null);
         }
 
