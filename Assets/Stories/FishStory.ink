@@ -84,32 +84,33 @@ But you will come back right? But also impregnate Puff, fill her like you filled
 Nice throw, you did great for your first time!
 Let's stop here for now, I want to show you something next
 Come on, follow me, it's a small detour but it'll be worth the walk!
-You followed her a few dozen minutes, listening her speaking about everything, before reaching a small clearing #text narration
+You followed her, listening her speaking about everything, walking for awhile before reaching a small clearing #text narration
 Ta-dah! This is usually where I come to have a bit of tranquility, come on, come sit! #text default
 She trotted a few meters before laying down on the grass #text narration
-This is a great place, nobody know about it from Puff! #text default
-As she continued speaking, you couldn't help looking toward her legs, slightly spreaded #text narration
-There, Swift Shot private parts were barely visible, half hidden behind her thigh
+This is a great place, nopony knows about it aside from Puff! #text default
+As she continued speaking, you couldn't help looking her legs, slightly spread #text narration
+There, Swift Shot's private parts were barely visible, half hidden behind her thigh
 You tried to keep yourself from looking, but you could feel your arousal slowly rising within you as she was speaking without a care in the world
-But after a few instants you realized that Swift Shot had stop speaking, a lewd smile on her face, looking at your throbbing boner
-Saw something at your taste? #text default
+But after a few instants you realized that Swift Shot had stopped speaking, a lewd smile on her face, looking at your throbbing boner
+Saw something at your liking? #text default
 Before you had time to say anything, she was already on you, slowly rubbing herself on you #text narration #cg show
 I hope you don't mind me taking the lead #text default
-And as she said that, she moved your penis toward her entrance, slowly pushing yourself inside her #text narration
+As she said that, she moved your penis toward her entrance, slowly pushing you inside her #text narration
 Ngh- You're bigger than Puff- #text default
 As you tried to answer, Swift Shot pushed her body against yours, locking both of your tongues #text narration
-And as she was exploring every nook of your mouth, she started moving up and down
-First slowly, then with more and more assurance and as she was done kissing you, she was back to her full confidence
+And as she was exploring every nook and cranny of your mouth, she started moving up and down
+First slowly, then with more and more haste and intent and as she was done kissing you, she was back to her full confidence
 So, ahn- How is that? Not bad isn't it? #text default
-Not letting time to answer, she started moving even more forcefully, her eyes full of confidence locked into yours #text narration
+Not giving time for an answer, she started moving even more forcefully, her eyes full of confidence locked into yours #text narration
 After a bit her movements became more erratic, her voice more ragged, and as you felt something building inside you, you saw her grinning
-And as to let you no choice she began to move even more violently until your mind flashed as you started feeling the power of the gem, you emptied yourself inside her at the same time #cg cum
+Come on, just let it go, fill me up inside! #text default
+And as to leave you no choice she began to move even more erratically until your mind flashed as you started feeling the power of the gem, you emptied yourself inside her at the same time #cg cum #text narration
 As Swift Shot was cumming, something felt different, as if for a bit she was not really herself
 But after a bit, the light in her eyes came back #cg hide
 She took a few seconds to recover and then, as it was nothing, stand back on the ground
 Phew, that sure was something! We should get back before it get too late #text default
 If you find another stick don't hesitate to come back for more fishing, reward included of course!
-You cheerfully went back to the village, listening to Swift Shot speaking about all and nothing, once there she gave you a little peck and slowly trotted toward her house #text narration
+You cheerfully went back to the village, listening to Swift Shot talking about everything and nothing at all, once there she gave you a little peck and slowly trotted toward her house #text narration
 -> END
 
 === Meet ===
