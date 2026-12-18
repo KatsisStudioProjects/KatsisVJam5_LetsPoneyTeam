@@ -24,6 +24,10 @@ She did a few steps toward Dainty Trance, whom suddenly opened her mouth wide, w
 TODO
 -> END
 
+=== EatPoney2 ===
+Close game here #game end
+-> END
+
 === Intro ===
 Oh my, what a charming-looking poney you are, what is your name, little one
 * [Enchanting Charm] -> Intro2

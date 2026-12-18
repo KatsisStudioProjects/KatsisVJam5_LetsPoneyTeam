@@ -21,6 +21,9 @@ namespace KatsisVJam.Player
         [SerializeField]
         private BoxCollider2D _moveArea;
 
+        [SerializeField]
+        private bool _isMenu;
+
         private SpriteRenderer[] _renderers;
         protected override SpriteRenderer[] Renderers => _renderers;
 
@@ -59,11 +62,13 @@ namespace KatsisVJam.Player
             if (_info.BodyTop == null) _front.gameObject.SetActive(false);
             else _front.sprite = _info.BodyTop;
 
-            MoveRandomly();
+            if (!_isMenu) MoveRandomly();
         }
 
         protected override void Start()
         {
+            if (_isMenu) return;
+
             base.Start();
 
             QuestManager.Instance.RegisterQuest(this);
