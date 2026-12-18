@@ -26,7 +26,7 @@ namespace KatsisVJam.Player
 
         public int FilledIndex { private set; get; }
 
-        public bool IsHypnotised => FilledIndex >= 4;
+        public bool IsHypnotised => FilledIndex >= 3;
 
         protected override float Speed => 2f;
 
@@ -114,7 +114,7 @@ namespace KatsisVJam.Player
 
             QuestManager.Instance.ResetQuestProgress(_info.Quest);
 
-            if (true)
+            if (IsHypnotised)
             {
                 FollowTarget(PlayerController.Instance.transform);
                 LocationManager.Instance.FollowingPoney = this;
