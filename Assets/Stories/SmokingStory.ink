@@ -32,9 +32,34 @@ Help me clean around and I'll give you a reward okay?
 -> END
 
 === AfterMinigameSex2 ===
+As Puff Nutt approched you, she was already panting, already fully erected despite being on the street
+Seeing Remedy giving you a disapproving glance from far away, you quickly let Puff Nut to her house
+As you entered the room, a strong smell of cum entered your nostrils, the sofa still being covered by it from your last time
+Despite that, Puff Nut jumped on it, her member throbbing from her impatience
+Hurry, fill me up already #text default
 -> END
 
 === AfterMinigameSex1 ===
+As you approched, Puff Nut had a smoke in her mouse, it was however off as she simply was chewing on it #text narration
+You're doing well cleaning around, how about a small break #text default
+You went to Puff Nut house with her, a slight sent of smoke was still lingering in the hair #text narration
+You were expecting her to bring you a glass but she was already lying on the sofa, already fully erected
+I haven't been smoking since our last time but I can hardly focus now #text default
+Swift Shot hasn't been herself either so... I was hoping you could take care of me
+Her precum was already leaking on the sofa as you came closer to her #text narration
+As you went on top of her, Puff Nut breathing grew ragged, already impatient of what would come next
+The view of this lustful poney made quick effect on you and you soon grew to be ready, your penis stiff against her behind #cg show
+You raised your hips and moved it in position
+Come on already, push yourself inside me #text default
+Following her words, you slided inside her, Puff Nut letting a moan of relief #text narration
+You started moving, the sound of your bodies colliding ecchoing in the room once again
+You continued moving your hips with more and more intent, the gem of your body glowing a bit more at each movement
+Until a familiar feeling grew inside you, increasing the intensity of your thrusts
+The feeling continued to rise and you felt like you couldn't contain it anymore, you raised your hips once again and strongly pushed them down against Puff Nut
+Puff Nut let another big moan as you both released yourself, filling her up to the brim #cg cum
+You slowly removed yourself, glancing at the sofa now covered by cum #cg hide
+Puff Nut was lying there, exhausted
+I think I will stay there just a bit... I will see you later...
 -> END
 
 === AfterMinigameSex0 ===
