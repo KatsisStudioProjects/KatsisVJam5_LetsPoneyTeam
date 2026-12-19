@@ -30,6 +30,7 @@ namespace KatsisVJam.Player
         public int FilledIndex { private set; get; }
 
         public bool IsHypnotised => FilledIndex >= 3;
+        public bool IsLastSexScene => FilledIndex == 2;
 
         protected override float Speed => 2f;
 

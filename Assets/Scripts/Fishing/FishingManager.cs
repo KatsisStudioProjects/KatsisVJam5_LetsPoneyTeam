@@ -67,8 +67,45 @@ namespace KatsisVJam.Fishing
             _npc = npc;
             _spearBasePos = _spear.position;
             _container.SetActive(true);
-            _fishLeft = npc.FilledIndex == 0 ? 1 : 5;
+            _fishLeft = npc.FilledIndex == 0 ? 1 : (npc.FilledIndex * 5);
             _fishLeftText.text = _fishLeft.ToString();
+        }
+
+        private void EndMinigame()
+        {
+            _canThrow = true;
+            VNManager.Instance.ShowStory(new InkStory(_npc.Info.Story, (state) => {
+                state["firstMeet"] = false;
+                state["beforeMinigame"] = false;
+                state["haveMinigameReq"] = true;
+                state["sexCount"] = _npc.FilledIndex;
+            }),
+                onDone: () =>
+                {
+                    _container.SetActive(false);
+                    _canThrow = true;
+                },
+                onTags: (name, content) =>
+                {
+                    if (name == "cg")
+                    {
+                        if (content == "show") StoryManager.Instance.ShowCG(_npc.Info.CG, _npc.Info.Bellies[_npc.FilledIndex]);
+                        else if (content == "cum")
+                        {
+                            StoryManager.Instance.ShowCG(_npc.Info.CG, _npc.Info.Bellies[_npc.FilledIndex + 1]);
+                            _npc.CumInside();
+                        }
+                        else if (content == "hide") StoryManager.Instance.HideCG();
+                        return true;
+                    }
+                    else if (name == "text")
+                    {
+                        if (content == "narration") StoryManager.Instance.SetTextNarration();
+                        else StoryManager.Instance.SetTextNormal();
+                        return true;
+                    }
+                    return false;
+                });
         }
 
         private void Update()
@@ -90,6 +127,12 @@ namespace KatsisVJam.Fishing
                         {
                             target.GetComponent<Fish>().Catch(_spear);
                             _fishCaught = target.gameObject;
+
+                            if (_npc.IsLastSexScene)
+                            {
+                                EndMinigame();
+                                return;
+                            }
                         }
                     }
                     else
@@ -104,38 +147,7 @@ namespace KatsisVJam.Fishing
 
                             if (_fishLeft <= 0)
                             {
-                                VNManager.Instance.ShowStory(new InkStory(_npc.Info.Story, (state) => {
-                                    state["firstMeet"] = false;
-                                    state["beforeMinigame"] = false;
-                                    state["haveMinigameReq"] = true;
-                                    state["sexCount"] = _npc.FilledIndex;
-                                }),
-                                    onDone: () =>
-                                    {
-                                        _container.SetActive(false);
-                                        _canThrow = true;
-                                    },
-                                    onTags: (name, content) =>
-                                    {
-                                        if (name == "cg")
-                                        {
-                                            if (content == "show") StoryManager.Instance.ShowCG(_npc.Info.CG, _npc.Info.Bellies[_npc.FilledIndex]);
-                                            else if (content == "cum")
-                                            {
-                                                StoryManager.Instance.ShowCG(_npc.Info.CG, _npc.Info.Bellies[_npc.FilledIndex + 1]);
-                                                _npc.CumInside();
-                                            }
-                                            else if (content == "hide") StoryManager.Instance.HideCG();
-                                            return true;
-                                        }
-                                        else if (name == "text")
-                                        {
-                                            if (content == "narration") StoryManager.Instance.SetTextNarration();
-                                            else StoryManager.Instance.SetTextNormal();
-                                            return true;
-                                        }
-                                        return false;
-                                    });
+                                EndMinigame();
                                 return;
                             }
                         }
