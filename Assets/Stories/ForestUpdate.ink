@@ -20,13 +20,43 @@ Such a charming submissive poney you're bringing me here, what is your name my l
 Swift Shot was looking ahead, not reacting the slighest #text narration
 - [She is named Swift Shot]
 A shiver of pleasure went through Swift Shot body as you said her name
-She did a few steps toward Dainty Trance, whom suddenly opened her mouth wide, wider than you could ever expect her to
-TODO
+She did a few steps toward Dainty Trance, whom suddenly opened her mouth wide, wider than you could ever imagine her to #cg vore
+Swift Shot approched head first, as if she was inspecting the interior, Dainty Trance moved swiftly and a few instants after, Swift Shot was already half inside her
+She raised her head back up and fully absorbed, Swift Shot body slowly going through her neck until falling in her belly, forming a sudden big jump #eat poney
+Delicious, she will stay there a bit, the time to learn about her new duties #text default
+Your work is not done yet, bring me another poney and I shall regain my powers
 -> END
 
 === EatPoney2 ===
-Close game here #game end
+You arrived in the forest, Dainty Trance was still lying there, the lump from her belly still present #text narration
+There you are, Swift Shot told me about you #text default
+At the mention of Swift Shot, the eyes of Puff Nut seemed to briefly light up, before loosing their shine once more #text narration
+She weakly wobbled toward Dainty Trance whom opened her mouth once again and moved toward her
+Puff Nut let herself be absorbed without any hint of resistance, slowly moving through Dainty Trance body before you could see her falling in her belly, doubling in size #eat poney
+Ah yes, my powers they are nearly there, now come closer, I will grant you your reward #text default
+* [Wait, can-] -> EatPoneyEnd
+* [I don't th-]  -> EatPoneyEnd
 -> END
+
+=== EatPoneyEnd ===
+Ah, the illusion of choice
+On your body, the gem suddenly began to shine, stronger and stronger until you couldn't see anything
+Once your vision came back, the pony in front of you was nothing life before, showing her real form #eat poney
+Now, come closer #text default
+* [Yes my lady]
+    -> EatPoneyEnd2
+
+=== EatPoneyEnd2 ===
+As you spoke, your spoke didn't seem to come out of your body, you realized that you were now nothing than a beholder #text narration
+Your body moved on its own, getting closer as Dainty Trance opened her mouth toward you
+Suddenly you felt your hooves leaving the floor darkness surrounding you
+Your body was covered by some sticky substance, a wall of flesh pushing you through the pony throat despite you
+Once you felt there, it took you a few instants to get used of your dim surroundings #background meat
+TODO: CG?
+You could perceive Swift Shot and Puff Nut, but before you could say anything, you felt yourself being raised from the ground and suddenly lost conciousness
+You never knew what happened to you next, sometimes images flashed in your mind, a lone castle in a forest, a blue unicorn in armor, these things didn't matter now
+They will never again 
+Thanks for playing #game end
 
 === Intro ===
 Oh my, what a charming-looking poney you are, what is your name, little one #text default

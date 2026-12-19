@@ -47,12 +47,12 @@ She continued to move faster and faster, stronger and stronger, never getting en
 It didn't take long for her to cum, but she kept moving, seemingly exausted, as if this wasn't her choice anymore
 The continued moving her body against yours, driven by the power of the gem
 And after some more effort, it finally started lighting up, its heat filling your body
-You could feel yourself spurting even more than before, her belly expanding as she let a cry of pleasure #cg cum
+Your mind flashed as you emptied yourself inside her, her belly expanding as she let a cry of pleasure #cg cum
 She then felt on you, her eyes on a daze #cg hide
 You waited a few minutes, but she didn't seem decided to move
 * [Are you okay? Should we go?]
 Her voice was bland, expressionless as she answered
-Yes of course, thank you for filling me with your cum #text default
+Yes, if you desire so #text default
 She slowly standed up, moving her body with difficulty before staring at you #text narration
 (She seems totally hypnotized, I should bring her to the forest)
 -> END
