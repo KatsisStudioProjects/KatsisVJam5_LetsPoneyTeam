@@ -48,7 +48,8 @@ namespace KatsisVJam.Player
                 _legsFWalk2,
                 _legsBIdle,
                 _legsBWalk1,
-                _legsBWalk2
+                _legsBWalk2,
+                _front
             };
 
             _bodySprite.sprite = _info.Bodies[0];
@@ -132,7 +133,7 @@ namespace KatsisVJam.Player
 
         public void Speak()
         {
-            var hasMinigameReq = _info.Quest != QuestType.None && QuestManager.Instance.GetQuestProgress(_info.Quest) >= _info.RequirementCount;
+            var hasMinigameReq = _info.Quest != QuestType.None && QuestManager.Instance.GetQuestProgress(_info.Quest) >= _info.RequirementCount && _info.Quest == QuestType.Stick;
             VNManager.Instance.ShowStory(new InkStory(_info.Story, (state) =>
             {
                 state["firstMeet"] = FirstMeet;

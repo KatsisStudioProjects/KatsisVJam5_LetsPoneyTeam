@@ -1,6 +1,5 @@
 ﻿using KatsisVJam.World;
 using UnityEngine;
-using static UnityEditor.PlayerSettings;
 
 namespace KatsisVJam.Player
 {

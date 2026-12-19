@@ -67,7 +67,7 @@ namespace KatsisVJam.Fishing
             _npc = npc;
             _spearBasePos = _spear.position;
             _container.SetActive(true);
-            _fishLeft = 1;
+            _fishLeft = npc.FilledIndex == 0 ? 1 : 5;
             _fishLeftText.text = _fishLeft.ToString();
         }
 
