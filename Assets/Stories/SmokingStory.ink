@@ -34,10 +34,26 @@ Help me clean around and I'll give you a reward okay?
 === AfterMinigameSex2 ===
 As Puff Nutt approched you, she was already panting, fully erected despite being on the street #text narration
 Seeing Remedy giving you a disapproving glance from far away, you quickly let Puff Nut to her house
-As you entered the room, a strong smell of cum entered your nostrils, the sofa still being covered by it from your last time
-Despite that, Puff Nut jumped on it, her member throbbing from her impatience
+As you entered the room, a strong smell of cum entered your nostrils, despite that, Puff Nut jumped on the sofa, her member throbbing from impatience
 Hurry, fill me up already #text default
-TODO
+You climbed on her to take your usual position on top #cg show
+Puff Nut was slowly shaking her behind, expectantly
+You positionned yourself and pushed yourself inside, slowly starting your usual back and forth
+As you moved inside her, Puff Nut was emitting guttural moans, her droll dripping on the sofa
+Foccussing on the sensation of her inside, you continued moving inside her, slowly increasing your force
+You could feel the familiar warth of the gem on your body, as something was growing inside you, stronger than ever before
+Under you, Puff Nut body was convulsing with pleasure but you couldn't stop, and so kept moving
+Until the heat of the gem became unbereable, used of the feeling you raised your pelvis once more and slammed it down against her
+Your mind became blank as you filled her belly, but the gem was still burning inside you, your body moving without your control
+You continued moving, Puff Nut voice was now only a rattle against the sofa
+You came inside her once again, once, twice, without an end in sight
+The gem was getting stronger, its heat unbearable until suddenly you felt something stronger than even before
+You felt your insides bursting as you came inside her one last time, cum overflowing into the sofa #cg cum
+Once done you felt on her body, exhausted, you waited a few minutes before speaking #cg hide
+- [Puff Nut?]
+But no voice answered you, only her horsecock twitching hearing her voice
+You removed yourself from her, cum flowing out of her hole
+(She seems totally hypnotized, I should bring her to the forest)
 -> END
 
 === AfterMinigameSex1 ===

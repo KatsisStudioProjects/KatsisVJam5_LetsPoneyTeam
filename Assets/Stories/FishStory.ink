@@ -44,9 +44,9 @@ Her belly was still full from last time, rubbing against your belly as Swift Sho
 As soon as your erection started poking her body, Swift Shot climed on it, barely acknowledging it
 As she started moving, you could barely see a trace of concience left in her eyes, droll falling from her mouth as she tried to speak incoherently
 She continued to move faster and faster, stronger and stronger, never getting enough of it
-It didn't take long for her to cum, but she kept moving, seemingly exausted, as if this was her only duty
-The impact of her body against yours was no longer the one of pleasure, but neither of you could stop, the gem wouldn't let you
-And after some more effort, it finally started lighting up and heat raised inside you
+It didn't take long for her to cum, but she kept moving, seemingly exausted, as if this wasn't her choice anymore
+The continued moving her body against yours, driven by the power of the gem
+And after some more effort, it finally started lighting up, its heat filling your body
 You could feel yourself spurting even more than before, her belly expanding as she let a cry of pleasure #cg cum
 She then felt on you, her eyes on a daze #cg hide
 You waited a few minutes, but she didn't seem decided to move
