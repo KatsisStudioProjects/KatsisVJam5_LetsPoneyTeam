@@ -145,7 +145,7 @@ namespace KatsisVJam.Player
 
         public void Speak()
         {
-            var hasMinigameReq = _info.Quest != QuestType.None && QuestManager.Instance.GetQuestProgress(_info.Quest) >= _info.RequirementCount && _info.Quest == QuestType.Stick;
+            var hasMinigameReq = _info.Quest != QuestType.None && QuestManager.Instance.GetQuestProgress(_info.Quest) >= _info.RequirementCount;
             VNManager.Instance.ShowStory(new InkStory(_info.Story, (state) =>
             {
                 state["firstMeet"] = FirstMeet;
@@ -176,7 +176,7 @@ namespace KatsisVJam.Player
             {
                 FirstMeet = false;
 
-                if (hasMinigameReq) FishingManager.Instance.StartMinigame(this);
+                if (hasMinigameReq && _info.Quest == QuestType.Stick) FishingManager.Instance.StartMinigame(this);
                 else MoveRandomly();
             });
         }

@@ -195,7 +195,7 @@ namespace KatsisVJam.Fishing
                     _canThrow = false;
                     _throwPos = clickPos - _spearColl.offset;
                     _isThrowing = true;
-                    _throwTimer = Vector2.Distance(clickPos, _spearColl.offset) / 30f;
+                    _throwTimer = Vector2.Distance(clickPos, _spearColl.offset) / 20f;
                     _dist = _throwTimer;
                 }
             }

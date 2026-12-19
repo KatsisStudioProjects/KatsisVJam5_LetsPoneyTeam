@@ -18,6 +18,7 @@ namespace KatsisVJam.Player
         private TextDisplay _quickInfo;
 
         private ALocationTrigger _location;
+        private NpcController _npc;
 
         protected override void Awake()
         {
@@ -43,12 +44,19 @@ namespace KatsisVJam.Player
         {
             base.GoTo(pos, location);
 
+            if (_npc != null)
+            {
+                _npc.MoveRandomly();
+                _npc = null;
+            }
+
             _location = location;
             _quickInfo.ToDisplay = string.Empty;
 
             if (location != null && location.CompareTag("NPC"))
             {
-                location.GetComponent<NpcController>().Stop();
+                _npc = location.GetComponent<NpcController>();
+                _npc.Stop();
             }
         }
 

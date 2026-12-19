@@ -83,6 +83,7 @@ namespace KatsisVJam.Player
         {
             _rb.linearVelocity = Vector2.zero;
             _movTarget = null;
+            _anim.SetBool(IsWalkingHash, false);
         }
 
         protected virtual void ReachTarget()
