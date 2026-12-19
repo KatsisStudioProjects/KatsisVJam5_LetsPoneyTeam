@@ -1,4 +1,5 @@
 ﻿using Ink.UnityIntegration;
+using KatsisVJam.Menu;
 using KatsisVJam.Player;
 using KatsisVJam.Quest;
 using KatsisVJam.Story;
@@ -105,6 +106,7 @@ namespace KatsisVJam.World
                 }
                 else if (name == "game" && content == "end")
                 {
+                    MenuManager.HideEnd = true;
                     SceneManager.LoadScene("Menu");
                     return true;
                 }

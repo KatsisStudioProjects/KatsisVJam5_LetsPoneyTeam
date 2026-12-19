@@ -267,6 +267,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 48dde899cf0bca14f8e1ecfc746554c6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KatsisVJam.Menu.MenuManager
+  _toHide:
+  - {fileID: 1885242445}
+  - {fileID: 1680804317}
 --- !u!1 &583244704
 GameObject:
   m_ObjectHideFlags: 0
@@ -692,6 +695,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 8000d895413fc424d8213008a7670f7d, type: 3}
+--- !u!1 &1680804317 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3103667417149782046, guid: 8000d895413fc424d8213008a7670f7d, type: 3}
+  m_PrefabInstance: {fileID: 1680804316}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1751860238
 GameObject:
   m_ObjectHideFlags: 0
@@ -836,6 +844,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 8000d895413fc424d8213008a7670f7d, type: 3}
+--- !u!1 &1885242445 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3103667417149782046, guid: 8000d895413fc424d8213008a7670f7d, type: 3}
+  m_PrefabInstance: {fileID: 1885242444}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &2015392301
 GameObject:
   m_ObjectHideFlags: 0
