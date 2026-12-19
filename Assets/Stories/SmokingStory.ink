@@ -17,7 +17,7 @@ VAR sexCount = 0
 }
 
 === Meet ===
-Hm? What'you're looking at?
+Hm? What'you're looking at? #text default
 * [I'm new around here, my name is Enchanting Charm!] -> Meet2
 
 === Meet2 ===
@@ -32,7 +32,7 @@ Help me clean around and I'll give you a reward okay?
 -> END
 
 === AfterMinigameSex2 ===
-As Puff Nutt approched you, she was already panting, fully erected despite being on the street
+As Puff Nutt approched you, she was already panting, fully erected despite being on the street #text narration
 Seeing Remedy giving you a disapproving glance from far away, you quickly let Puff Nut to her house
 As you entered the room, a strong smell of cum entered your nostrils, the sofa still being covered by it from your last time
 Despite that, Puff Nut jumped on it, her member throbbing from her impatience
@@ -99,5 +99,5 @@ Maybe I need to slow down a bit on that if I want to keep up with both of you #t
 -> END
 
 === NothingNew ===
-Let me finish my smoke, should let you plenty of time to finish cleaning
+Let me finish my smoke, should let you plenty of time to finish cleaning #text default
 -> END

@@ -5,6 +5,7 @@ using KatsisVJam.Story;
 using Sketch.VN;
 using Sketch.VN.InkleInk;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
 namespace KatsisVJam.World
@@ -92,10 +93,20 @@ namespace KatsisVJam.World
                 else if (name == "eat")
                 {
                     _forestPony.sprite = _forestBellies[_poneyCount];
+                    return true;
                 }
                 else if (name == "background")
                 {
-                    if (content == "meat") _forestBackground.sprite = _meatBackground;
+                    if (content == "meat")
+                    {
+                        _forestBackground.sprite = _meatBackground;
+                        return true;
+                    }
+                }
+                else if (name == "game" && content == "end")
+                {
+                    SceneManager.LoadScene("Menu");
+                    return true;
                 }
                 return false;
             }, onDone: () =>

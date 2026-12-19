@@ -26,7 +26,7 @@ VAR sexCount = 0
 }
 
 === MinigameIntroFirst ===
-You found one? Great, follow me! The lake isn't far from here
+You found one? Great, follow me! The lake isn't far from here #text default
 You will see it's easy as pie, just aim where you fish will jump and throw!
 Try to get one, you'll quickly get the hang of it
 -> END
@@ -58,7 +58,7 @@ She slowly standed up, moving her body with difficulty before staring at you #te
 -> END
 
 === AfterMinigameSex1 ===
-You're nearly a pro, now!
+You're nearly a pro, now! #text default
 I have been expecting this you know, both the fishing... and what come after
 As she turned her back on you, she raised her leg, giving you a glimpse of her impatiance #text narration
 The walk to the clearing was hasty and as soon as you arrived, Swift Shot was already on you
@@ -81,7 +81,7 @@ But you will come back right? But also impregnate Puff, fill her like you filled
 -> END
 
 === AfterMinigameSex0 ===
-Nice throw, you did great for your first time!
+Nice throw, you did great for your first time! #text default
 Let's stop here for now, I want to show you something next
 Come on, follow me, it's a small detour but it'll be worth the walk!
 You followed her, listening her speaking about everything, walking for awhile before reaching a small clearing #text narration
@@ -114,7 +114,7 @@ You cheerfully went back to the village, listening to Swift Shot talking about e
 -> END
 
 === Meet ===
-Heya! You're new around here aren't you?
+Heya! You're new around here aren't you? #text default
 * [I'm from the east, my name is Enchanting Charm, nice to meet you!] -> Meet2
 
 === Meet2 ===
@@ -132,6 +132,6 @@ I will start working on the rest, come back here when you have some!
 -> END
 
 === NothingNew ===
-Found any stick yet?
+Found any stick yet? #text default
 Take your time, I'll be here all day!
 -> END

@@ -11,7 +11,7 @@ VAR sexCount = 0
 }
 
 === Intro ===
-...
+... #text default
 * [Hello, my name is Enchanting Charm, I'm new around here!]
     -> Intro2
 
@@ -20,5 +20,5 @@ I'm Remedy, that gem on your body... I'm watching you
 -> END
 
 === Deny ===
-No, I'm good
+No, I'm good #text default
 -> END

@@ -16,10 +16,10 @@ VAR day = 0
 }
 
 === EatPoney1 ===
-Such a charming submissive poney you're bringing me here, what is your name my little?
+Such a charming submissive poney you're bringing me here, what is your name my little? #text default
 Swift Shot was looking ahead, not reacting the slighest #text narration
 - [She is named Swift Shot]
-A shiver of pleasure went through Swift Shot body as you said her name #text default
+A shiver of pleasure went through Swift Shot body as you said her name
 She did a few steps toward Dainty Trance, whom suddenly opened her mouth wide, wider than you could ever expect her to
 TODO
 -> END
@@ -29,7 +29,7 @@ Close game here #game end
 -> END
 
 === Intro ===
-Oh my, what a charming-looking poney you are, what is your name, little one
+Oh my, what a charming-looking poney you are, what is your name, little one #text default
 * [Enchanting Charm] -> Intro2
 
 === Intro2 ===
