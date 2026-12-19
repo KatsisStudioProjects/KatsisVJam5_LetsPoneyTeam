@@ -38,6 +38,8 @@ namespace KatsisVJam.Fishing
         private Camera _cam;
         private Vector2 _spearBasePos;
 
+        private float _dist;
+
         #region SpearThrow
         private bool _canThrow = true;
         private float _throwTimer;
@@ -155,7 +157,7 @@ namespace KatsisVJam.Fishing
                     }
                 }
 
-                if (_isThrowing) _spear.position = Vector2.Lerp(_throwPos, _spearBasePos, _throwTimer);
+                if (_isThrowing) _spear.position = Vector2.Lerp(_throwPos, _spearBasePos, _throwTimer / _dist);
                 else _spear.position = Vector2.Lerp(_spearBasePos, _throwPos, _throwTimer);
             }
         }
@@ -193,7 +195,8 @@ namespace KatsisVJam.Fishing
                     _canThrow = false;
                     _throwPos = clickPos - _spearColl.offset;
                     _isThrowing = true;
-                    _throwTimer = Vector2.Distance(clickPos, _spearColl.offset);
+                    _throwTimer = Vector2.Distance(clickPos, _spearColl.offset) / 30f;
+                    _dist = _throwTimer;
                 }
             }
         }
