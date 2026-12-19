@@ -2,6 +2,7 @@
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Assertions;
+using UnityEngine.Events;
 
 namespace KatsisVJam.Quest
 {
@@ -10,6 +11,8 @@ namespace KatsisVJam.Quest
         public static QuestManager Instance { private set; get; }
 
         private readonly Dictionary<QuestType, Quest> _questProgress = new();
+
+        public UnityEvent OnQuestProgression { get; } = new();
 
         private void Awake()
         {
@@ -25,6 +28,7 @@ namespace KatsisVJam.Quest
         {
             Assert.IsFalse(type == QuestType.None, "Tried to progress a quest with quest type none");
             _questProgress[type].Progress++;
+            OnQuestProgression.Invoke();
         }
 
         public void ResetQuestProgress(QuestType type)

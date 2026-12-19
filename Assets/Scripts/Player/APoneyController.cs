@@ -1,4 +1,5 @@
 ﻿using KatsisVJam.World;
+using System;
 using UnityEngine;
 
 namespace KatsisVJam.Player
@@ -14,6 +15,8 @@ namespace KatsisVJam.Player
         private Vector2? _movTarget;
 
         private Transform _targetFollow;
+
+        private Action _onTargetReached;
 
         private static readonly int IsWalkingHash = Animator.StringToHash("IsWalking");
 
@@ -36,6 +39,12 @@ namespace KatsisVJam.Player
                 {
                     _rb.linearVelocity = Vector2.zero;
                     _anim.SetBool(IsWalkingHash, false);
+
+                    if (_onTargetReached != null)
+                    {
+                        _onTargetReached();
+                        _onTargetReached = null;
+                    }
                 }
                 else
                 {
@@ -64,9 +73,10 @@ namespace KatsisVJam.Player
             _movTarget = pos;
         }
 
-        public void FollowTarget(Transform t)
+        public void FollowTarget(Transform t, Action onTargetReached)
         {
             _targetFollow = t;
+            _onTargetReached = onTargetReached;
         }
 
         public void Stop()

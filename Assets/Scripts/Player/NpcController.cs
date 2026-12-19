@@ -64,6 +64,17 @@ namespace KatsisVJam.Player
             if (_info.BodyTop == null) _front.gameObject.SetActive(false);
             else _front.sprite = _info.BodyTop;
 
+            if (_info.Quest == QuestType.Cigarette)
+            {
+                QuestManager.Instance.OnQuestProgression.AddListener(() =>
+                {
+                    if (IsLastSexScene && QuestManager.Instance.GetQuestProgress(_info.Quest) == _info.RequirementCount - 1)
+                    {
+                        FollowTarget(PlayerController.Instance.transform, Speak);
+                    }
+                });
+            }
+
             if (!_isMenu) MoveRandomly();
         }
 
@@ -123,7 +134,7 @@ namespace KatsisVJam.Player
 
             if (IsHypnotised)
             {
-                FollowTarget(PlayerController.Instance.transform);
+                FollowTarget(PlayerController.Instance.transform, null);
                 LocationManager.Instance.FollowingPoney = this;
             }
             else
