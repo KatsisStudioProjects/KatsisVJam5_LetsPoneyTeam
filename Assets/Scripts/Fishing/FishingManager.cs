@@ -189,10 +189,11 @@ namespace KatsisVJam.Fishing
                 var pos = CursorUtils.GetPosition(_pInput);
                 if (pos is { } p)
                 {
+                    var clickPos = (Vector2)_cam.ScreenToWorldPoint(p);
                     _canThrow = false;
-                    _throwPos = (Vector2)_cam.ScreenToWorldPoint(p) - _spearColl.offset;
+                    _throwPos = clickPos - _spearColl.offset;
                     _isThrowing = true;
-                    _throwTimer = 1f;
+                    _throwTimer = Vector2.Distance(clickPos, _spearColl.offset);
                 }
             }
         }
