@@ -3307,6 +3307,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::KatsisVJam.World.LocationManager
   _forestContainer: {fileID: 1402770143}
   _forestStory: {fileID: 6231892579173505729, guid: ece22545e38b00d47a4aa6f106b43522, type: 3}
+  _forestBackground: {fileID: 1529045641}
+  _meatBackground: {fileID: 21300000, guid: 910a025bf4a999742b53e9a284517af8, type: 3}
+  _forestPony: {fileID: 1103144727}
+  _forestBellies:
+  - {fileID: 21300000, guid: ff5a21de5d4d32344945f04da55b3ac7, type: 3}
+  - {fileID: 21300000, guid: 54bef48731d5850478b28fc56c487762, type: 3}
+  - {fileID: 21300000, guid: eb52af540bf37584d882405a568c0b4f, type: 3}
+  - {fileID: 21300000, guid: 678370cddd535c442aa55ee74303ac88, type: 3}
 --- !u!114 &1569646074
 MonoBehaviour:
   m_ObjectHideFlags: 0

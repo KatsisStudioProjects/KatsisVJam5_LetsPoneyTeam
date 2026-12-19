@@ -5,6 +5,7 @@ using KatsisVJam.Story;
 using Sketch.VN;
 using Sketch.VN.InkleInk;
 using UnityEngine;
+using UnityEngine.UI;
 
 namespace KatsisVJam.World
 {
@@ -17,6 +18,18 @@ namespace KatsisVJam.World
 
         [SerializeField]
         private InkFile _forestStory;
+
+        [SerializeField]
+        private Image _forestBackground;
+
+        [SerializeField]
+        private Sprite _meatBackground;
+
+        [SerializeField]
+        private Image _forestPony;
+
+        [SerializeField]
+        private Sprite[] _forestBellies;
 
         public APoneyController FollowingPoney { set; get; }
 
@@ -75,6 +88,14 @@ namespace KatsisVJam.World
                     if (content == "narration") StoryManager.Instance.SetTextNarration();
                     else StoryManager.Instance.SetTextNormal();
                     return true;
+                }
+                else if (name == "eat")
+                {
+                    _forestPony.sprite = _forestBellies[_poneyCount];
+                }
+                else if (name == "background")
+                {
+                    if (content == "meat") _forestBackground.sprite = _meatBackground;
                 }
                 return false;
             }, onDone: () =>
