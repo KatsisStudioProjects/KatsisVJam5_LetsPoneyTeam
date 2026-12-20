@@ -145,7 +145,7 @@ namespace KatsisVJam.Player
 
         private void OnEnable()
         {
-            MoveRandomly();
+            if (!_isMenu) MoveRandomly();
         }
 
         public void Speak()
