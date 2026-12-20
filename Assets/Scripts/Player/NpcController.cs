@@ -143,6 +143,11 @@ namespace KatsisVJam.Player
             }
         }
 
+        private void OnEnable()
+        {
+            MoveRandomly();
+        }
+
         public void Speak()
         {
             var hasMinigameReq = _info.Quest != QuestType.None && QuestManager.Instance.GetQuestProgress(_info.Quest) >= _info.RequirementCount;
