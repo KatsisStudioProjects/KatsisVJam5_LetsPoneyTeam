@@ -36,7 +36,7 @@ MonoBehaviour:
   BodyTop: {fileID: 0}
   Quest: 1
   RequirementCount: 1
-  QuestItemDenySentence: A nice piece of wood
+  QuestItemDenySentence: A fine piece of wood
   CG: {fileID: 21300000, guid: f4db1d2e709cbbf41b8bf674cb013fb0, type: 3}
   Bellies:
   - {fileID: 21300000, guid: daaa522a6dd63c04284020aefc274095, type: 3}
