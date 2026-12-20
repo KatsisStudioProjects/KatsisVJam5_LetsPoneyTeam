@@ -105,6 +105,10 @@ namespace KatsisVJam.World
                 return false;
             }, onDone: () =>
             {
+                if (isBringingPony)
+                {
+                    DayManager.Instance.CurrentDay++;
+                }
                 _forestContainer.SetActive(false);
             });
         }

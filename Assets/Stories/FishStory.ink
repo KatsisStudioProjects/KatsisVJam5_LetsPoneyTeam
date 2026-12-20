@@ -27,7 +27,7 @@ VAR sexCount = 0
 
 === MinigameIntroFirst ===
 You found one? Great, follow me! The lake isn't far from here #text default
-You will see it's easy as pie, just aim where you fish will jump and throw!
+You will see it's easy as pie, just aim where you think the fish will jump and throw!
 Try to get one, you'll quickly get the hang of it
 -> END
 
@@ -39,7 +39,7 @@ You know the idea now, try to catch a few
 === AfterMinigameSex2 ===
 As you were still trying to catch a fish, Swift Shot jumped onto you #text narration
 I can't wait anymore, put yourself inside me #text default
-Not waiting for an answer, she pushed you on the floor and started rubbing herself, spreading her dampness on your body #text narration #cg show #background lake
+Not waiting for an answer, she pushed you to the floor and started rubbing herself, spreading her dampness on your body #text narration #cg show #background lake
 Her belly was still full from last time, rubbing against your belly as Swift Shot seemed to look at a point far behind you
 As soon as your erection started poking her body, Swift Shot climed on it, barely acknowledging it
 As she started moving, you could barely see a trace of concience left in her eyes, droll falling from her mouth as she tried to speak incoherently
@@ -48,8 +48,8 @@ It didn't take long for her to cum, but she kept moving, seemingly exausted, as 
 The continued moving her body against yours, driven by the power of the gem
 And after some more effort, it finally started lighting up, its heat filling your body
 Your mind flashed as you emptied yourself inside her, her belly expanding as she let a cry of pleasure #cg cum
-She then felt on you, her eyes on a daze #cg hide
-You waited a few minutes, but she didn't seem decided to move
+She then fell on you, her eyes seemingly in a daze #cg hide
+You waited a few minutes, but she didn't seem willing to move
 * [Are you okay? Should we go?]
 Her voice was bland, expressionless as she answered
 Yes, if you desire so #text default
@@ -67,7 +67,7 @@ She pushed you on the floor, her snout already between your legs #text narration
 I have been talking about you to Puff, I'm sure she would also very enjoy spending time with you #text default
 Swift Shot started licking your sheath, running her tongue around as you slowly grew inside her mouth #text narration #cg show
 Once fully grown, she gave you a satisfying look, before climbing on top on your body
-After positionning herself she stared in your eyes with a grinned and pushed herself down
+After positionning herself she starred in to your eyes with a grin and pushed herself down
 I have been craving this so much #text default
 Moans filled the air as Swift Shot was grinding on you, her body rearing up under the pleasure #text narration
 You could slowly feel the gem beginning to shine as something was building inside you
@@ -88,11 +88,11 @@ You followed her, listening her speaking about everything, walking for awhile be
 Ta-dah! This is usually where I come to have a bit of tranquility, come on, come sit! #text default
 She trotted a few meters before laying down on the grass #text narration
 This is a great place, nopony knows about it aside from Puff! #text default
-As she continued speaking, you couldn't help looking her legs, slightly spread #text narration
+As she continued speaking, you couldn't help looking at her legs, slightly spread #text narration
 There, Swift Shot's private parts were barely visible, half hidden behind her thigh
 You tried to keep yourself from looking, but you could feel your arousal slowly rising within you as she was speaking without a care in the world
 But after a few instants you realized that Swift Shot had stopped speaking, a lewd smile on her face, looking at your throbbing boner
-Saw something at your liking? #text default
+Saw something to your liking? #text default
 Before you had time to say anything, she was already on you, slowly rubbing herself on you #text narration #cg show
 I hope you don't mind me taking the lead #text default
 As she said that, she moved your penis toward her entrance, slowly pushing you inside her #text narration
@@ -102,7 +102,7 @@ And as she was exploring every nook and cranny of your mouth, she started moving
 First slowly, then with more and more haste and intent and as she was done kissing you, she was back to her full confidence
 So, ahn- How is that? Not bad isn't it? #text default
 Not giving time for an answer, she started moving even more forcefully, her eyes full of confidence locked into yours #text narration
-After a bit her movements became more erratic, her voice more ragged, and as you felt something building inside you, you saw her grinning
+After a bit her movements became more erratic, her voice more ragged, and as you fell something building inside you, you saw her grinning
 Come on, just let it go, fill me up inside! #text default
 And as to leave you no choice she began to move even more erratically until your mind flashed as you started feeling the power of the gem, you emptied yourself inside her at the same time #cg cum #text narration
 As Swift Shot was cumming, something felt different, as if for a bit she was not really herself

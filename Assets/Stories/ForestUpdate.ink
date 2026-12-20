@@ -16,14 +16,17 @@ VAR day = 0
 }
 
 === EatPoney1 ===
-Such a charming submissive poney you're bringing me here, what is your name my little? #text default
+Such a charming submissive poney you're bringing me here, what is your name little one? #text default
 Swift Shot was looking ahead, not reacting the slighest #text narration
-- [She is named Swift Shot]
+* [She is named Swift Shot]
+    -> EatPoney1Part2
+
+=== EatPoney1Part2 ===
 A shiver of pleasure went through Swift Shot body as you said her name
-She did a few steps toward Dainty Trance, whom suddenly opened her mouth wide, wider than you could ever imagine her to #cg vore
+She steped toward Dainty Trance, whom suddenly opened her mouth wide, wider than you could ever imagine her to #cg vore
 Swift Shot approched head first, as if she was inspecting the interior, Dainty Trance moved swiftly and a few instants after, Swift Shot was already half inside her
-She raised her head back up and fully absorbed her, Swift Shot body slowly going through her neck before falling in her belly, forming a sudden big lump #eat poney
-She will stay there a bit, the time to learn about her new duties #text default
+She raised her head back up and fully swallowed her, Swift Shot's body slowly going through her neck before falling in her belly, forming a sudden big lump #eat poney
+She will need a bit of time to learn about her new duties #text default
 Now about you, your work is not done yet, bring me another poney and I shall reward you
 -> END
 
@@ -33,7 +36,7 @@ As before, Puff Nut did a few steps toward Dainty Trance, her eyes clouded in da
 There you are, Swift Shot told me about you #text default
 At the mention of Swift Shot, the eyes of Puff Nut quickly lighted up, before loosing their shine once more #text narration
 She weakly wobbled toward Dainty Trance whom opened her mouth once again, gobbling her up
-Puff Nut let herself be absorbed without any hint of resistance, slowly moving through Dainty Trance body before you could see her falling in her belly, doubling its size #eat poney
+Puff Nut let herself be absorbed without any hint of resistance, slowly moving through Dainty Trance body before you could see her falling in her belly, doubling its size #eat pony
 My powers... I can feel them. Now come, I will grant you a reward, you will be able to serve me too #text default
 * [Wait, can-] -> EatPoneyEnd
 * [I don't th-]  -> EatPoneyEnd
@@ -60,7 +63,7 @@ They will never again
 Thanks for playing #game end
 
 === Intro ===
-Oh my, what a charming-looking poney you are, what is your name, little one #text default
+Oh my, what a charming-looking pony you are, what is your name, little one #text default
 * [Enchanting Charm] -> Intro2
 
 === Intro2 ===
@@ -71,9 +74,9 @@ That's quite a pretty cutie mark you have, tell me more about it?
 * [I am very good at convincing others] -> Intro3
 
 === Intro3 ===
-Such a precious poney I have found, if you were to bring me, let's say 3... no, 2 ponies, I could make myself a few subjects
+Such a precious pony I have found, if you were to bring me, let's say 3... no, 2 ponies, I could make myself a few subjects
 To help you I shall grant you this gem, it'll amplify your powers using your ponyhood
-Just go back to your village and get close to a few poneys, once you had your way a few times with one of them, they will be more enclined to join you
+Just go back to your village and get close to a few ponies, once you had your way a few times with one of them, they will be more enclined to join you
 You will then bring them back to me, now go
 -> END
 
