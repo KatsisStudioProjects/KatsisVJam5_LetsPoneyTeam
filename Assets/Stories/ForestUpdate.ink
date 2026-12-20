@@ -38,7 +38,7 @@ As before, Puff Nut did a few steps toward Dainty Trance, her eyes clouded in da
 There you are, Swift Shot told me about you #text default
 At the mention of Swift Shot, the eyes of Puff Nut quickly lighted up, before loosing their shine once more #text narration
 She weakly wobbled toward Dainty Trance whom opened her mouth once again, gobbling her up
-Puff Nut let herself be absorbed without any hint of resistance, slowly moving through Dainty Trance body before you could see her falling in her belly, doubling its size #eat pony
+Puff Nut let herself be absorbed without any hint of resistance, slowly moving through Dainty Trance body before you could see her falling in her belly, doubling its size #eat poney
 My powers... I can feel them. Now come, I will grant you a reward, you will be able to serve me too #text default
 * [Wait, can-] -> EatPoneyEnd
 * [I don't th-]  -> EatPoneyEnd
