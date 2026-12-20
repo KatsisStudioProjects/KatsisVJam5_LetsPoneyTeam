@@ -57,9 +57,11 @@ As you spoke, your words didn't seem to come out of your body and you realized t
 Your body moved on its own, getting closer as Dainty Trance opened her mouth toward you
 Suddenly you felt your hooves leaving the floor, darkness surrounding you
 Your body was covered by some sticky substance, a wall of flesh pushing you through the pony throat
-Once you felt there, it took you a few instants to get used of your dim surroundings #background meat
-TODO: CG? More things?
-You could perceive Swift Shot and Puff Nut, but before you could say anything, you felt yourself being raised from the ground and suddenly lost conciousness
+Once you felt there, it took you a few instants to get used of your dim surroundings
+Before you could do anything, you suddenly felt something grabbing you by the legs #background porn
+As you let a cry, more tentacles began to assault you, exploting every inch on your body
+A few meters from you, you could see Puff Nut and Swift Shot surrounded by more tentacles
+Juice started pouring into you, until slowly you started loosing conciousness
 You never knew what happened to you next, sometimes images flashed in your mind, a lone castle in a forest, a blue unicorn in armor, these things didn't matter now
 They will never again 
 Thanks for playing #game end
