@@ -34,7 +34,7 @@ Help me clean around and I'll give you a reward okay?
 === AfterMinigameSex2 ===
 As Puff Nutt approched you, she was already panting, fully erected despite being on the street #text narration
 Seeing Remedy giving you a disapproving glance from far away, you quickly let Puff Nut to her house
-As you entered the room, a strong smell of cum entered your nostrils, despite that, Puff Nut jumped on the sofa, her member throbbing from impatience
+As you entered the room, a strong smell of cum entered your nostrils, despite that, Puff Nut jumped on the sofa, her member throbbing from impatience #background room
 Hurry, fill me up already #text default
 You climbed on her to take your usual position on top #cg show
 Puff Nut was slowly shaking her behind, expectantly
@@ -53,13 +53,13 @@ Once done you felt on her body, exhausted, you waited a few minutes before speak
 - [Puff Nut?]
 But no voice answered you, only her horsecock twitching hearing her voice
 You removed yourself from her, cum flowing out of her hole
-(She seems totally hypnotized, I should bring her to the forest)
+(She seems totally hypnotized, I should bring her to the forest) #background none
 -> END
 
 === AfterMinigameSex1 ===
 As you approched, Puff Nut had a smoke in her mouth, it however wasn't lighted up as she simply was chewing on it #text narration
 You're doing well cleaning around, how about a small break #text default
-You followed Puff Nut to her house, a slight sent of smoke was still lingering in the hair #text narration
+You followed Puff Nut to her house, a slight sent of smoke was still lingering in the hair #text narration #background room
 You were expecting her to bring you some water but she was already lying on the sofa, fully erected
 I haven't been smoking since our last time but I can hardly focus now #text default
 Swift Shot hasn't been herself too so... I was hoping you could take care of me
@@ -76,7 +76,7 @@ The feeling continued to rise and once felt like you couldn't contain it anymore
 Puff Nut let another big moan as you both relived yourself, filling her up to the brim #cg cum
 You slowly removed yourself, glancing at the sofa now covered by cum #cg hide
 Puff Nut was lying there, exhausted
-I think I will stay there just a bit... I will see you... later...
+I think I will stay there just a bit... I will see you... later... #background none
 -> END
 
 === AfterMinigameSex0 ===
@@ -84,7 +84,7 @@ As you approched, Puff Nut was finishing her smoke #text narration
 You're back, was seeing you running all around #text default
 As she let a small sight you noticed her looking far away, there behind a tree Swift Shot is smiling at her, quickly hiding away once noticing your gaze #text narration
 Shall we go inside then? #text default
-Without waiting an answer, Puff Nut went inside her house. The insides were quite simple, the living room consisting of just a sofa and a table
+Without waiting an answer, Puff Nut went inside her house. The insides were quite simple, the living room consisting of just a sofa and a table #background room
 Feel free to sit anywhere, I'll bring water #text default
 You went to sit on the sofa, it was quite comfy but a lingering smell of smoke was hanging in the hair #text narration
 After a bit, Puff Nut came back with a tray, posing it in front of you before sitting down next to you
@@ -111,7 +111,7 @@ After a few instants, you slowly removed yourself, letting cum drip on her body.
 Swift Shot is intense but you are something else #text default
 She slowly wobbled toward the table where she grabbed a smoke #text narration
 She hesitated a bit, still exhausted, but finally decided against it
-Maybe I need to slow down a bit on that if I want to keep up with both of you #text default
+Maybe I need to slow down a bit on that if I want to keep up with both of you #text default #background none
 -> END
 
 === NothingNew ===

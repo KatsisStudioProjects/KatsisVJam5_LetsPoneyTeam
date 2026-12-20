@@ -96,14 +96,6 @@ namespace KatsisVJam.World
                     _forestPony.sprite = _forestBellies[_poneyCount];
                     return true;
                 }
-                else if (name == "background")
-                {
-                    if (content == "meat")
-                    {
-                        _forestBackground.sprite = _meatBackground;
-                        return true;
-                    }
-                }
                 else if (name == "game" && content == "end")
                 {
                     MenuManager.HideEnd = true;
