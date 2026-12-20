@@ -1,4 +1,5 @@
 ﻿using Ink.UnityIntegration;
+using KatsisVJam.Audio;
 using KatsisVJam.Menu;
 using KatsisVJam.Player;
 using KatsisVJam.Quest;
@@ -61,6 +62,7 @@ namespace KatsisVJam.World
             }, onDone: () =>
             {
                 _forestContainer.SetActive(false);
+                BgmManager.Instance.PlayVillage();
             });
         }
 
@@ -77,6 +79,7 @@ namespace KatsisVJam.World
             }
 
             _forestContainer.SetActive(true);
+            BgmManager.Instance.PlayForest();
             VNManager.Instance.ShowStory(new InkStory(_forestStory, (state) =>
             {
                 state["isIntro"] = false;
@@ -111,6 +114,7 @@ namespace KatsisVJam.World
                     DayManager.Instance.CurrentDay++;
                 }
                 _forestContainer.SetActive(false);
+                BgmManager.Instance.PlayVillage();
             });
         }
     }

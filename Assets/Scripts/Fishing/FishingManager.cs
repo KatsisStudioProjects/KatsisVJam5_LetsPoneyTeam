@@ -1,4 +1,5 @@
-﻿using KatsisVJam.Player;
+﻿using KatsisVJam.Audio;
+using KatsisVJam.Player;
 using KatsisVJam.Poney;
 using KatsisVJam.Story;
 using Sketch.Common;
@@ -71,6 +72,7 @@ namespace KatsisVJam.Fishing
             _container.SetActive(true);
             _fishLeft = npc.FilledIndex == 0 ? 1 : (npc.FilledIndex * 5);
             _fishLeftText.text = _fishLeft.ToString();
+            BgmManager.Instance.PlayFishing();
         }
 
         private void EndMinigame()
@@ -86,6 +88,7 @@ namespace KatsisVJam.Fishing
                 {
                     _container.SetActive(false);
                     _canThrow = true;
+                    BgmManager.Instance.PlayVillage();
                 },
                 onTags: (name, content) =>
                 {
