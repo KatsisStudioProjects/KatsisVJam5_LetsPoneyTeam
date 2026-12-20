@@ -93,6 +93,7 @@ namespace KatsisVJam.World
                 }
                 else if (name == "eat")
                 {
+                    if (content == "increase") _poneyCount++;
                     _forestPony.sprite = _forestBellies[_poneyCount];
                     return true;
                 }

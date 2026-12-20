@@ -47,7 +47,7 @@ My powers... I can feel them. Now come, I will grant you a reward, you will be a
 === EatPoneyEnd ===
 Ah, the illusion of choice
 Suddenly, the gem on your body began to shine, stronger and stronger until your vision was totally blinded #text narration
-Once your vision came back, Dainty Trance had a totally different appearance #eat poney
+Once your vision came back, Dainty Trance had a totally different appearance #eat increase
 Now, manner up and come closer #text default
 * [Yes my lady]
     -> EatPoneyEnd2

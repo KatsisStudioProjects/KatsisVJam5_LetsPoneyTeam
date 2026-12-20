@@ -1,6 +1,4 @@
-﻿using UnityEngine;
-
-namespace KatsisVJam.World
+﻿namespace KatsisVJam.World
 {
     public class ForestLocationTrigger : ALocationTrigger
     {

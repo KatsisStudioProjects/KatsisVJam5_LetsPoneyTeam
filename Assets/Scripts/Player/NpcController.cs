@@ -81,7 +81,7 @@ namespace KatsisVJam.Player
             {
                 QuestManager.Instance.OnQuestProgression.AddListener(() =>
                 {
-                    if (IsLastSexScene && QuestManager.Instance.GetQuestProgress(_info.Quest) == _info.RequirementCount - 1)
+                    if (IsLastSexScene && QuestManager.Instance.GetQuestProgress(_info.Quest) == _info.RequirementCount)
                     {
                         FollowTarget(PlayerController.Instance.transform, () => { Speak(true); });
                     }
