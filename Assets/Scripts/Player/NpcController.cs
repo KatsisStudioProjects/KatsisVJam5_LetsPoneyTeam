@@ -27,7 +27,7 @@ namespace KatsisVJam.Player
         private SpriteRenderer[] _renderers;
         protected override SpriteRenderer[] Renderers => _renderers;
 
-        public int FilledIndex { private set; get; } = 2;
+        public int FilledIndex { private set; get; }
 
         public bool IsHypnotised => FilledIndex >= 3;
         public bool IsLastSexScene => FilledIndex == 2;
@@ -83,7 +83,7 @@ namespace KatsisVJam.Player
                 {
                     if (IsLastSexScene && QuestManager.Instance.GetQuestProgress(_info.Quest) == _info.RequirementCount - 1)
                     {
-                        FollowTarget(PlayerController.Instance.transform, Speak);
+                        FollowTarget(PlayerController.Instance.transform, () => { Speak(true); });
                     }
                 });
             }
@@ -148,14 +148,14 @@ namespace KatsisVJam.Player
             if (!_isMenu) MoveRandomly();
         }
 
-        public void Speak()
+        public void Speak(bool hasReq = false)
         {
             var hasMinigameReq = _info.Quest != QuestType.None && QuestManager.Instance.GetQuestProgress(_info.Quest) >= _info.RequirementCount;
             VNManager.Instance.ShowStory(new InkStory(_info.Story, (state) =>
             {
                 state["firstMeet"] = FirstMeet;
                 state["beforeMinigame"] = true;
-                state["haveMinigameReq"] = hasMinigameReq;
+                state["haveMinigameReq"] = hasReq || hasMinigameReq;
                 state["sexCount"] = FilledIndex;
             }),
             onTags: (name, content) =>

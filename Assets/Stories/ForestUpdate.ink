@@ -63,6 +63,7 @@ You could perceive Swift Shot and Puff Nut, but before you could say anything, y
 You never knew what happened to you next, sometimes images flashed in your mind, a lone castle in a forest, a blue unicorn in armor, these things didn't matter now
 They will never again 
 Thanks for playing #game end
+-> END
 
 === Intro ===
 Oh my, what a charming-looking pony you are, what is your name, little one #text default
