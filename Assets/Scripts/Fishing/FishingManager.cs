@@ -130,7 +130,7 @@ namespace KatsisVJam.Fishing
                             target.GetComponent<Fish>().Catch(_spear);
                             _fishCaught = target.gameObject;
 
-                            if (_npc.IsLastSexScene)
+                            if (_npc.IsLastSexScene && _fishLeft <= 5)
                             {
                                 EndMinigame();
                                 return;

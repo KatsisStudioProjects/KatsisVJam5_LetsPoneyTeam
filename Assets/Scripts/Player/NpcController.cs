@@ -27,7 +27,7 @@ namespace KatsisVJam.Player
         private SpriteRenderer[] _renderers;
         protected override SpriteRenderer[] Renderers => _renderers;
 
-        public int FilledIndex { private set; get; }
+        public int FilledIndex { private set; get; } = 2;
 
         public bool IsHypnotised => FilledIndex >= 3;
         public bool IsLastSexScene => FilledIndex == 2;

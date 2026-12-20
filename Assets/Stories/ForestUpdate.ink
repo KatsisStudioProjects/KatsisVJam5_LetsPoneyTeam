@@ -7,6 +7,8 @@ VAR day = 0
         -> Intro
     - has_poney == 1:
         -> EatPoney1
+    - has_poney == 2:
+        -> EatPoney2
     - day == 0:
         -> NothingNewDay0
     - day == 1:
