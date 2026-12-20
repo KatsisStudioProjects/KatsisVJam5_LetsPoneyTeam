@@ -22,7 +22,7 @@ Swift Shot was looking ahead, not reacting the slighest #text narration
 A shiver of pleasure went through Swift Shot body as you said her name
 She did a few steps toward Dainty Trance, whom suddenly opened her mouth wide, wider than you could ever imagine her to #cg vore
 Swift Shot approched head first, as if she was inspecting the interior, Dainty Trance moved swiftly and a few instants after, Swift Shot was already half inside her
-She raised her head back up and fully absorbed, Swift Shot body slowly going through her neck until falling in her belly, forming a sudden big jump #eat poney
+She raised her head back up and fully absorbed her, Swift Shot body slowly going through her neck until falling in her belly, forming a sudden big lump #eat poney
 Delicious, she will stay there a bit, the time to learn about her new duties #text default
 Your work is not done yet, bring me another poney and I shall regain my powers
 -> END

@@ -32,27 +32,26 @@ Help me clean around and I'll give you a reward okay?
 -> END
 
 === AfterMinigameSex2 ===
-As Puff Nutt approched you, she was already panting, fully erected despite being on the street #text narration
-Seeing Remedy giving you a disapproving glance from far away, you quickly let Puff Nut to her house
-As you entered the room, a strong smell of cum entered your nostrils, despite that, Puff Nut jumped on the sofa, her member throbbing from impatience #background room
+As Puff Nutt approched you, she was already panting, fully erected despite still being on the street #text narration
+Seeing Remedy giving you a disapproving glance from far away, you quickly took Puff Nut to her house
+As you entered the room, a strong smell of cum was lingering the place, despite that, Puff Nut jumped on the sofa, her member throbbing from impatience #background room
 Hurry, fill me up already #text default
-You climbed on her to take your usual position on top #cg show
+You climbed on her, taking your usual position on top #cg show
 Puff Nut was slowly shaking her behind, expectantly
 You positionned yourself and pushed yourself inside, slowly starting your usual back and forth
 As you moved inside her, Puff Nut was emitting guttural moans, her droll dripping on the sofa
-Foccussing on the sensation of her inside, you continued moving inside her, slowly increasing your force
-You could feel the familiar warth of the gem on your body, as something was growing inside you, stronger than ever before
-Under you, Puff Nut body was convulsing with pleasure but you couldn't stop, and so kept moving
-Until the heat of the gem became unbereable, used of the feeling you raised your pelvis once more and slammed it down against her
-Your mind became blank as you filled her belly, but the gem was still burning inside you, your body moving without your control
-You continued moving, Puff Nut voice was now only a rattle against the sofa
+Focussing on the sensation of her inside, you continued moving inside her, slowly increasing your thursts
+You could feel the familiar warmth of the gem on your body, as something was growing inside you, stronger than ever
+You continued moving inside Puff Nut, her body convulsing with pleasure, until the heat of the gem became unbearable
+You raised your pelvis once more and slammed it down against her, your mind became blank as you filled her belly
+But the gem was still burning inside you, your body moving without your control
+You continued pushing inside her, Puff Nut voice was now only a rattle against the sofa
 You came inside her once again, once, twice, without an end in sight
-The gem was getting stronger, its heat unbearable until suddenly you felt something stronger than even before
+The gem was getting stronger, its heat growing until suddenly you felt something stronger than even before
 You felt your insides bursting as you came inside her one last time, cum overflowing into the sofa #cg cum
-Once done you felt on her body, exhausted, you waited a few minutes before speaking #cg hide
+Once done you felt on her body, exhausted, waiting a few minutes before speaking #cg hide
 - [Puff Nut?]
-But no voice answered you, only her horsecock twitching hearing her voice
-You removed yourself from her, cum flowing out of her hole
+But no voice answered you, only her cock twitching to the sound of your voice
 (She seems totally hypnotized, I should bring her to the forest) #background none
 -> END
 
@@ -65,7 +64,7 @@ I haven't been smoking since our last time but I can hardly focus now #text defa
 Swift Shot hasn't been herself too so... I was hoping you could take care of me
 Her precum was already leaking, staining the sofa #text narration
 As you went on top of her, Puff Nut breathing grew ragged, already impatient of what would come next
-The view of this lustful pony made quick effect on you and you soon grew to be ready, your horsecock stiff against her behind #cg show
+The view of this lustful pony made quick effect on you and you soon grew to be ready, your cock stiff against her behind #cg show
 You raised your hips and moved them in position
 Come on already, what are you waiting for #text default
 As you slided inside her, Puff Nut let a moan of relief #text narration
@@ -90,7 +89,7 @@ You went to sit on the sofa, it was quite comfy but a lingering smell of smoke w
 After a bit, Puff Nut came back with a tray, posing it in front of you before sitting down next to you
 Swift Shot told me about you, sounds like she really enjoy your company #text default
 She somehow seamed a bit flustered, clearly avoiding your gaze; and as you were looking down you noticed something growing under her legs #text narration
-Puff Nut didn't take long to notice your gaze and sheepingly rolled on her size, revealing her fully erected horsecock
+Puff Nut didn't take long to notice your gaze and sheepingly rolled on her size, revealing her fully erected cock
 Her face was now beet red, Puff Nut struggling to articulate a full sentence
 Y-you came for that right..? Swift Shot is usually the one leading so... #text default
 As you approched, Puff Nut suddenly moved back on her belly #text narration
