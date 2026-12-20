@@ -33,24 +33,27 @@ Help me clean around and I'll give you a reward okay?
 
 === AfterMinigameSex2 ===
 As Puff Nutt approched you, she was already panting, fully erected despite still being on the street #text narration
-Seeing Remedy giving you a disapproving glance from far away, you quickly took Puff Nut to her house
+Seeing Remedy giving you a disapproving glance from far away, you quickly took her to her house
 As you entered the room, a strong smell of cum was lingering the place, despite that, Puff Nut jumped on the sofa, her member throbbing from impatience #background room
 Hurry, fill me up already #text default
 You climbed on her, taking your usual position on top #cg show
 Puff Nut was slowly shaking her behind, expectantly
-You positionned yourself and pushed yourself inside, slowly starting your usual back and forth
-As you moved inside her, Puff Nut was emitting guttural moans, her droll dripping on the sofa
-Focussing on the sensation of her inside, you continued moving inside her, slowly increasing your thursts
+You positionned yourself and pushed inside her, slowly starting your usual back and forth
+As you moved inside her, Puff Nut was letting guttural moans out, her droll dripping on the sofa
+Focussing on the sensation of her insides, you continued movings, slowly increasing your thursts
 You could feel the familiar warmth of the gem on your body, as something was growing inside you, stronger than ever
 You continued moving inside Puff Nut, her body convulsing with pleasure, until the heat of the gem became unbearable
-You raised your pelvis once more and slammed it down against her, your mind became blank as you filled her belly
+As you raised your pelvis once more and slammed it down against her, your mind became blank as you filled her belly
 But the gem was still burning inside you, your body moving without your control
-You continued pushing inside her, Puff Nut voice was now only a rattle against the sofa
-You came inside her once again, once, twice, without an end in sight
+Puff Nut voice was now only a rattle against the sofa, as you continued pushing inside her
+You came inside her once again, then twice, thrice, without an end in sight
 The gem was getting stronger, its heat growing until suddenly you felt something stronger than even before
 You felt your insides bursting as you came inside her one last time, cum overflowing into the sofa #cg cum
 Once done you felt on her body, exhausted, waiting a few minutes before speaking #cg hide
-- [Puff Nut?]
+* [Puff Nut?]
+    -> AfterMinigameSex2Part2
+
+=== AfterMinigameSex2Part2 ===
 But no voice answered you, only her cock twitching to the sound of your voice
 (She seems totally hypnotized, I should bring her to the forest) #background none
 -> END
