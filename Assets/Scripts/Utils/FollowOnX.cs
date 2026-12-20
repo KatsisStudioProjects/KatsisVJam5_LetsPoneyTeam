@@ -11,7 +11,7 @@ namespace KatsisVJam.Utils
         {
             transform.position = new(
                 _target.position.x,
-                transform.position.y,
+                _target.position.y,
                 transform.position.z
             );
         }
